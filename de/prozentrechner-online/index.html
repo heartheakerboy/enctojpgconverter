@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="canonical" href="https://enctojpgconverter.com/de/prozentrechner-online/">
+    <link rel="alternate" hreflang="en" href="https://enctojpgconverter.com/percentage-calculator-online/">
+    <link rel="alternate" hreflang="de" href="https://enctojpgconverter.com/de/prozentrechner-online/">
+    <link rel="alternate" hreflang="id" href="https://enctojpgconverter.com/id/kalkulator-persentase-online/">
+    <link rel="alternate" hreflang="x-default" href="https://enctojpgconverter.com/percentage-calculator-online/">
+    <title>Prozentrechner online – Notenprozentsatz kostenlos berechnen</title>
+    <meta name="title" content="Prozentrechner online – Notenprozentsatz kostenlos berechnen">
+    <meta name="description"
+        content="Kostenloser Prozentrechner für Noten der 10. und 12. Klasse, 5–7 Fächer, Semester und Notensysteme. Prozentsatz der Noten online sofort berechnen.">
+    <meta name="keywords"
+        content="prozentformel, prozentsatz der noten von 6 fächern berechnen, prozentsatz der noten der 12. klasse berechnen, notenprozentsatz rechner 10. klasse, prozentsatz der noten von 5 fächern berechnen, prozentsatz der noten von 7 fächern berechnen, prozentsatz von 6 semestern berechnen, prozentsatz der noten im notensystem berechnen">
+    <meta name="author" content="ENC Converter Tool">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:url" content="https://enctojpgconverter.com/de/prozentrechner-online/">
+    <meta property="og:title" content="Prozentrechner online – Notenprozentsatz kostenlos berechnen">
+    <meta property="og:description" content="Kostenloser Prozentrechner für Noten der 10. und 12. Klasse, 5–7 Fächer, Semester und Notensysteme.">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://enctojpgconverter.com/de/prozentrechner-online/">
+    <meta property="twitter:title" content="Prozentrechner online – Notenprozentsatz kostenlos berechnen">
+    <meta property="twitter:description" content="Kostenloser Prozentrechner für Noten der 10. und 12. Klasse, 5–7 Fächer, Semester und Notensysteme.">
+    <meta property="og:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="640">
+    <meta name="twitter:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
+
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <link rel="stylesheet" href="../../styles.css?v=7">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Prozentrechner online",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web Browser",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Kostenloser Online-Prozentrechner für Schüler. Notenprozentsatz für die 10. und 12. Klasse, Semester und Notensysteme sofort berechnen."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "Wie lautet die Prozentformel für Noten?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Prozentsatz = (Gesamt erreichte Punkte / Gesamt maximale Punkte) × 100. Wenn Sie zum Beispiel 450 von 600 Punkten erreicht haben, beträgt Ihr Prozentsatz (450/600) × 100 = 75 %." }
+      }, {
+        "@type": "Question",
+        "name": "Wie berechnet man den Prozentsatz der Noten von 6 Fächern?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Addieren Sie alle erreichten Punkte aller 6 Fächer, teilen Sie dann durch die maximalen Gesamtpunkte aller 6 Fächer und multiplizieren Sie mit 100. Beispiel: (80+75+90+85+70+88) / (6×100) × 100 = 81,33 %." }
+      }, {
+        "@type": "Question",
+        "name": "Wie berechnet man den Prozentsatz der Noten im Notensystem?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Wandeln Sie jede Note in ihren Notenpunkt um (A+=10, A=9, B+=8 usw.), berechnen Sie den durchschnittlichen CGPA und nutzen Sie dann die Formel: Prozentsatz = (CGPA × 9,5) für CBSE oder (CGPA − 0,75) × 10 für andere Behörden." }
+      }]
+    }
+    </script>
+
+    <style>
+        .calc-tabs { display: flex; gap: 0; border-radius: 10px; overflow: hidden; border: 1px solid var(--border-color); margin-bottom: 20px; flex-wrap: wrap; }
+        .calc-tab {
+            flex: 1; min-width: 120px; padding: 12px 10px; text-align: center; cursor: pointer; font-weight: 600; font-size: 0.85rem;
+            background: var(--bg-secondary); color: var(--text-secondary); border: none; transition: all 0.2s;
+        }
+        .calc-tab.active { background: linear-gradient(135deg, #6366F1, #A855F7); color: #fff; }
+        .calc-tab:hover:not(.active) { background: var(--bg-primary); }
+
+        .calc-panel { display: none; }
+        .calc-panel.active { display: block; }
+
+        .subject-row {
+            display: grid; grid-template-columns: 1fr 100px 100px; gap: 10px; align-items: center; margin-bottom: 10px;
+        }
+        @media (max-width: 500px) { .subject-row { grid-template-columns: 1fr 80px 80px; gap: 6px; } }
+        .subject-row label { font-weight: 500; font-size: 0.9rem; color: var(--text-primary); }
+        .subject-row input {
+            padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 0.9rem;
+            background: var(--bg-primary); color: var(--text-primary); box-sizing: border-box; text-align: center;
+        }
+        .subject-row-header { font-weight: 700; font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; }
+
+        .result-card {
+            margin-top: 20px; padding: 25px; border-radius: 12px; text-align: center;
+            background: linear-gradient(135deg, #6366F1, #A855F7); color: #fff; display: none;
+        }
+        .result-card .pct-value { font-size: 3rem; font-weight: 800; line-height: 1; }
+        .result-card .pct-label { font-size: 0.95rem; opacity: 0.85; margin-top: 6px; }
+        .result-card .grade-badge {
+            display: inline-block; margin-top: 12px; padding: 6px 18px; border-radius: 20px;
+            background: rgba(255,255,255,0.25); font-weight: 700; font-size: 1rem;
+        }
+        .add-remove-btns { display: flex; gap: 8px; margin-bottom: 15px; }
+        .add-remove-btns button {
+            padding: 6px 14px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-primary);
+            cursor: pointer; font-size: 0.85rem; color: var(--text-primary); transition: all 0.2s;
+        }
+        .add-remove-btns button:hover { background: #6366F1; color: #fff; border-color: #6366F1; }
+
+        .grade-row { display: grid; grid-template-columns: 1fr 120px 80px; gap: 10px; align-items: center; margin-bottom: 10px; }
+        .grade-row select, .grade-row input {
+            padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 0.9rem;
+            background: var(--bg-primary); color: var(--text-primary); box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="/de/" class="logo" aria-label="ENC to JPG Converter – Startseite">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="url(#logo-gradient)" />
+                        <path d="M20 10L28 15V25L20 30L12 25V15L20 10Z" stroke="white" stroke-width="2" stroke-linejoin="round" />
+                        <circle cx="20" cy="20" r="3" fill="white" />
+                        <defs><linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#6366F1" /><stop offset="1" stop-color="#A855F7" /></linearGradient></defs>
+                    </svg>
+                    <span>ENC Converter Tools</span>
+                </a>
+                <input type="checkbox" id="navToggle" class="nav-toggle-input"><label for="navToggle" class="nav-toggle" aria-label="Menü">&#9776;</label>
+                <nav class="nav">
+                    <a href="/de/">Startseite</a>
+                    <a href="#article">Anleitung</a>
+                    <a href="#faq">FAQ</a>
+                </nav>
+                <div class="lang-switcher"><input type="checkbox" id="langToggle" class="lang-toggle-input"><label for="langToggle" class="lang-btn">🌐 Deutsch ▾</label><div class="lang-menu"><a href="/percentage-calculator-online/">🇬🇧 English</a><a href="/de/prozentrechner-online/" class="active">🇩🇪 Deutsch</a><a href="/id/kalkulator-persentase-online/">🇮🇩 Bahasa Indonesia</a></div></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Prozent</span> Rechner
+                </h1>
+                <p class="hero-subtitle">
+                    Berechnen Sie sofort den Prozentsatz der Noten für die 10. und 12. Klasse, 5–7 Fächer, Semester und Notensysteme. <strong>100 % kostenlos</strong>.
+                </p>
+                <div class="hero-badges">
+                    <span class="badge">📐 Prozentformel</span>
+                    <span class="badge">🎓 Noten 10. / 12. Klasse</span>
+                    <span class="badge">📊 Semester & CGPA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rechner Section -->
+    <section class="converter-section">
+        <div class="container" style="max-width: 750px; margin: 0 auto;">
+            <div class="converter-card">
+
+                <!-- Tabs -->
+                <div class="calc-tabs">
+                    <button class="calc-tab active" data-panel="marks">📝 Noten</button>
+                    <button class="calc-tab" data-panel="semester">🎓 Semester</button>
+                    <button class="calc-tab" data-panel="grade">📊 Note/CGPA</button>
+                    <button class="calc-tab" data-panel="general">🔢 Allgemein %</button>
+                </div>
+
+                <!-- Panel 1: Marks Prozent -->
+                <div class="calc-panel active" id="panel-marks">
+                    <p style="margin-bottom: 15px; color: var(--text-secondary); font-size: 0.9rem;">Geben Sie die erreichten Punkte und die maximalen Punkte für jedes Fach ein. Fügen Sie nach Bedarf Fächer hinzu oder entfernen Sie sie.</p>
+                    
+                    <div class="subject-row">
+                        <span class="subject-row-header">Fach</span>
+                        <span class="subject-row-header" style="text-align: center;">Erreicht</span>
+                        <span class="subject-row-header" style="text-align: center;">Max.</span>
+                    </div>
+                    <div id="subjectRows">
+                        <!-- JS will populate -->
+                    </div>
+                    <div class="add-remove-btns">
+                        <button id="addSubjectBtn">+ Fach hinzufügen</button>
+                        <button id="removeSubjectBtn">− Fach entfernen</button>
+                    </div>
+                    <button class="btn-primary" id="calcMarksBtn" style="width: 100%;">Prozentsatz berechnen</button>
+                    <div class="result-card" id="resultMarks">
+                        <div class="pct-value" id="marksPercent">0%</div>
+                        <div class="pct-label" id="marksDetail"></div>
+                        <div class="grade-badge" id="marksGrade"></div>
+                    </div>
+                </div>
+
+                <!-- Panel 2: Semester -->
+                <div class="calc-panel" id="panel-semester">
+                    <p style="margin-bottom: 15px; color: var(--text-secondary); font-size: 0.9rem;">Geben Sie Ihren Prozentsatz oder SGPA für jedes Semester ein, um den Gesamt-Durchschnitt zu erhalten.</p>
+                    
+                    <div id="semesterRows"></div>
+                    <div class="add-remove-btns">
+                        <button id="addSemBtn">+ Semester hinzufügen</button>
+                        <button id="removeSemBtn">− Semester entfernen</button>
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <label style="font-weight: 500; font-size: 0.9rem;">Eingabetyp:</label>
+                        <select id="semInputType" style="padding: 8px; border-radius: 8px; border: 1px solid var(--border-color); margin-left: 8px;">
+                            <option value="percentage">Prozentsatz (%)</option>
+                            <option value="sgpa">SGPA (10-Punkte-Skala)</option>
+                        </select>
+                    </div>
+
+                    <button class="btn-primary" id="calcSemBtn" style="width: 100%;">Gesamtprozentsatz berechnen</button>
+                    <div class="result-card" id="resultSem">
+                        <div class="pct-value" id="semPercent">0%</div>
+                        <div class="pct-label" id="semDetail"></div>
+                        <div class="grade-badge" id="semGrade"></div>
+                    </div>
+                </div>
+
+                <!-- Panel 3: Note/CGPA -->
+                <div class="calc-panel" id="panel-grade">
+                    <p style="margin-bottom: 15px; color: var(--text-secondary); font-size: 0.9rem;">Geben Sie Ihren CGPA ein, um ihn in einen Prozentsatz umzuwandeln, oder geben Sie einzelne Fachnoten ein.</p>
+                    
+                    <div style="margin-bottom: 15px; padding: 15px; background: var(--bg-secondary); border-radius: 8px; border: 1px solid var(--border-color);">
+                        <label style="font-weight: 600; display: block; margin-bottom: 8px;">Bildungsbehörde / Universität:</label>
+                        <select id="boardSelect" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; background: var(--bg-primary);">
+                            <option value="cbse" selected>CBSE (Prozentsatz = CGPA × 9,5)</option>
+                            <option value="vtu">VTU / Allgemein (Prozentsatz = (CGPA − 0,75) × 10)</option>
+                            <option value="custom">Benutzerdefinierter Multiplikator</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <label style="font-weight: 500; display: block; margin-bottom: 8px;">Ihr CGPA:</label>
+                        <input type="number" id="cgpaInput" step="0.01" min="0" max="10" placeholder="z. B. 8.6" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; box-sizing: border-box;">
+                    </div>
+
+                    <div id="customMultiplierRow" style="display: none; margin-bottom: 15px;">
+                        <label style="font-weight: 500; display: block; margin-bottom: 8px;">Benutzerdefinierter Multiplikator:</label>
+                        <input type="number" id="customMultiplier" step="0.1" value="9.5" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; box-sizing: border-box;">
+                    </div>
+
+                    <button class="btn-primary" id="calcGradeBtn" style="width: 100%;">CGPA in Prozentsatz umwandeln</button>
+                    <div class="result-card" id="resultGrade">
+                        <div class="pct-value" id="gradePercent">0%</div>
+                        <div class="pct-label" id="gradeDetail"></div>
+                        <div class="grade-badge" id="gradeGradeBadge"></div>
+                    </div>
+                </div>
+
+                <!-- Panel 4: General -->
+                <div class="calc-panel" id="panel-general">
+                    <p style="margin-bottom: 15px; color: var(--text-secondary); font-size: 0.9rem;">Verwenden Sie die grundlegende Prozentformel: <strong>Prozentsatz = (Wert / Gesamt) × 100</strong></p>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px;">
+                        <div>
+                            <label style="font-weight: 500; display: block; margin-bottom: 8px;">Wert (erreicht):</label>
+                            <input type="number" id="genValue" placeholder="z. B. 450" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; box-sizing: border-box;">
+                        </div>
+                        <div>
+                            <label style="font-weight: 500; display: block; margin-bottom: 8px;">Gesamt (Maximum):</label>
+                            <input type="number" id="genTotal" placeholder="z. B. 600" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; box-sizing: border-box;">
+                        </div>
+                    </div>
+                    <button class="btn-primary" id="calcGenBtn" style="width: 100%;">Prozentsatz berechnen</button>
+                    <div class="result-card" id="resultGen">
+                        <div class="pct-value" id="genPercent">0%</div>
+                        <div class="pct-label" id="genDetail"></div>
+                        <div class="grade-badge" id="genGrade"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Article -->
+    <section class="about-us" id="article" style="padding: 60px 0;">
+        <div class="container" style="max-width: 800px; line-height: 1.8;">
+            <div class="about-content">
+                <div class="about-card" style="padding: 40px; margin-bottom: 40px; text-align: left;">
+
+                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Prozentformel: Wie man den Prozentsatz der Noten berechnet</h2>
+                    <p>Die <strong>Prozentformel</strong> ist eine der grundlegendsten mathematischen Berechnungen, die jeder Schüler braucht. Ob Sie gerade Ihre Ergebnisse der 10. Klasse, Ihr Zeugnis der 12. Klasse oder Ihre Universitätssemesternoten erhalten haben – die Berechnung Ihres Gesamtprozentsatzes ist das Erste, was Sie tun. Die universelle Formel lautet:</p>
+                    <blockquote style="border-left: 4px solid var(--accent-primary); padding: 15px 20px; background: var(--bg-secondary); font-size: 1.1rem; font-weight: 600;">
+                        Prozentsatz (%) = (Gesamt erreichte Punkte ÷ Gesamt maximale Punkte) × 100
+                    </blockquote>
+
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Wie man den Prozentsatz der Noten von 5 Fächern berechnet</h2>
+                    <p>Wenn Sie 5 Fächer haben (üblich bei ICSE oder einigen staatlichen Behörden), ist die Berechnung unkompliziert. Angenommen, Ihre Noten sind:</p>
+                    <ul>
+                        <li>Englisch: 85/100</li>
+                        <li>Mathe: 92/100</li>
+                        <li>Naturwissenschaften: 78/100</li>
+                        <li>Gesellschaftskunde: 88/100</li>
+                        <li>Hindi: 75/100</li>
+                    </ul>
+                    <p><strong>Gesamt erreicht:</strong> 85 + 92 + 78 + 88 + 75 = <strong>418</strong><br>
+                    <strong>Gesamtmaximum:</strong> 5 × 100 = <strong>500</strong><br>
+                    <strong>Prozentsatz:</strong> (418 / 500) × 100 = <strong>83.6%</strong></p>
+
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Wie man den Prozentsatz der Noten von 6 Fächern berechnet</h2>
+                    <p>Bei CBSE und den meisten staatlichen Behörden haben Schüler 6 Fächer in ihren Prüfungen der 10. und 12. Klasse. Der Ablauf ist identisch – Sie addieren einfach die Noten aller 6 Fächer. Wenn Sie zum Beispiel 480 von 600 Punkten erreicht haben, beträgt Ihr Prozentsatz (480/600) × 100 = <strong>80%</strong>.</p>
+                    <p>Unser <strong>Notenprozent-Rechner für die 10. Klasse</strong> oben automatisiert das. Tippen Sie einfach Ihre 6 Fachnoten ein und klicken Sie auf “Berechnen”.</p>
+
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Wie man den Prozentsatz der Noten von 7 Fächern berechnet</h2>
+                    <p>Einige Behörden schließen ein zusätzliches Fach ein (wie eine zweite Sprache oder ein berufliches Fach), sodass die Gesamtzahl 7 beträgt. Die Formel bleibt gleich – addieren Sie einfach alle 7 erreichten Punkte, teilen Sie durch das Gesamtmaximum (z. B. 700) und multiplizieren Sie mit 100.</p>
+
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Wie man den Prozentsatz der Noten der 12. Klasse berechnet</h2>
+                    <p>Die Berechnung des <strong>Prozentsatzes der Noten der 12. Klasse</strong> ist entscheidend, weil sie sich direkt auf Hochschulzulassungen, Stipendienberechtigung und Grenzwerte bei Auswahlprüfungen auswirkt. Die meisten 12.-Klasse-Behörden haben 5 Hauptfächer. Einige Schüler berechnen “Beste 4” oder “Beste 5”, je nach den Anforderungen der Hochschule.</p>
+                    <p>Mit unserem Tool können Sie so viele Fächer hinzufügen wie nötig und sofort das Ergebnis erhalten.</p>
+
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Wie man den Prozentsatz von 6 Semestern berechnet</h2>
+                    <p>Für Bachelor-Studierende (B.Tech, BCA, B.Com, BA usw.) ist der Gesamtprozentsatz in der Regel der Durchschnitt aller Semesterprozentsätze oder ein Gesamtwert, der aus den Gesamtpunkten aller Semester berechnet wird.</p>
+                    <ul>
+                        <li><strong>Methode 1 (Durchschnitt):</strong> Addieren Sie alle Semesterprozentsätze und teilen Sie durch die Anzahl der Semester.</li>
+                        <li><strong>Methode 2 (Gesamtwert):</strong> Addieren Sie alle erreichten Punkte aller Semester und teilen Sie durch die maximalen Gesamtpunkte aller Semester.</li>
+                    </ul>
+                    <p>Nutzen Sie oben unseren Tab “Semester”, um dies sofort für 4, 6 oder 8 Semester zu berechnen.</p>
+
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Wie man den Prozentsatz der Noten im Notensystem berechnet</h2>
+                    <p>Viele moderne Behörden (CBSE, ICSE) und Universitäten verwenden ein Notenpunktesystem (CGPA) statt eines reinen Prozentsatzes. Zur Umrechnung:</p>
+                    <div style="overflow-x: auto;">
+                        <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+                            <thead>
+                                <tr style="background: var(--bg-secondary);">
+                                    <th style="padding: 12px; border: 1px solid var(--border-color);">Note</th>
+                                    <th style="padding: 12px; border: 1px solid var(--border-color);">Notenpunkt</th>
+                                    <th style="padding: 12px; border: 1px solid var(--border-color);">Punktebereich</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;"><strong>A1</strong></td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">10</td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">91–100</td></tr>
+                                <tr><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;"><strong>A2</strong></td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">9</td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">81–90</td></tr>
+                                <tr><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;"><strong>B1</strong></td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">8</td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">71–80</td></tr>
+                                <tr><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;"><strong>B2</strong></td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">7</td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">61–70</td></tr>
+                                <tr><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;"><strong>C1</strong></td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">6</td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">51–60</td></tr>
+                                <tr><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;"><strong>C2</strong></td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">5</td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">41–50</td></tr>
+                                <tr><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;"><strong>D</strong></td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">4</td><td style="padding: 10px; border: 1px solid var(--border-color); text-align: center;">33–40</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><strong>CBSE-Formel:</strong> Prozentsatz = CGPA × 9,5<br>
+                    <strong>Beispiel:</strong> Wenn Ihr CGPA 8,6 beträgt, ist Ihr Prozentsatz = 8,6 × 9,5 = <strong>81.7%</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Häufige Fragen</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Wie lautet die Prozentformel?</h3>
+                    <p>Prozentsatz = (erreichte Punkte / Gesamtpunkte) × 100. Diese universelle Formel gilt für jede Anzahl von Fächern oder Semestern.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Wie berechnet man den Prozentsatz der Noten von 6 Fächern?</h3>
+                    <p>Addieren Sie die Noten aller 6 Fächer, teilen Sie durch die maximalen Gesamtpunkte (z. B. 600) und multiplizieren Sie mit 100. Nutzen Sie unseren Rechner oben für sofortige Ergebnisse.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Wie berechnet man den Prozentsatz der Noten der 12. Klasse?</h3>
+                    <p>Geben Sie Ihre Noten der 12. Klasse für jedes Fach in unseren Rechner ein. Er addiert sie automatisch und wendet die Prozentformel für Sie an.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Wie berechnet man den Prozentsatz von 6 Semestern?</h3>
+                    <p>Wechseln Sie zum Tab “Semester”, geben Sie den Prozentsatz jedes Semesters ein, und wir berechnen den Durchschnitt. Sie können auch SGPA-Werte eingeben, die wir automatisch umrechnen.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Wie berechnet man den Prozentsatz der Noten im Notensystem?</h3>
+                    <p>Wechseln Sie zum Tab “Note/CGPA”, geben Sie Ihren CGPA ein, wählen Sie Ihre Behörde (CBSE nutzt × 9,5), und wir wandeln ihn sofort in einen Prozentsatz um.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Ist 75 % ein guter Prozentsatz?</h3>
+                    <p>Ja. 75 % gilt bei den meisten indischen Behörden allgemein als First Division. 60 %+ ist First Division, 45–59 % ist Second Division und 33–44 % ist Third Division (bestanden).</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Wie berechnet man den Prozentsatz der Noten von 5 Fächern?</h3>
+                    <p>Wie bei 6 Fächern – addieren Sie alle 5 erreichten Punkte, teilen Sie durch das Gesamtmaximum (z. B. 500) und multiplizieren Sie mit 100. Unser Tool verarbeitet jede Anzahl von Fächern dynamisch.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Funktioniert dieser Notenprozent-Rechner für die 10. Klasse für alle Behörden?</h3>
+                    <p>Ja. Ob Sie von CBSE, ICSE, einer staatlichen Behörde oder einer internationalen Behörde kommen – die Prozentformel ist universell. Geben Sie einfach Ihre Noten und Maximalnoten ein.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="/de/" class="logo" aria-label="ENC to JPG Converter – Startseite">
+                        <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="url(#logo-gradient-footer)" />
+                            <path d="M20 10L28 15V25L20 30L12 25V15L20 10Z" stroke="white" stroke-width="2" stroke-linejoin="round" />
+                            <circle cx="20" cy="20" r="3" fill="white" />
+                            <defs><linearGradient id="logo-gradient-footer" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#6366F1" /><stop offset="1" stop-color="#A855F7" /></linearGradient></defs>
+                        </svg>
+                        <span>ENC Converter Tools</span>
+                    </a>
+                    <p>Ihre Privatsphäre zählt. Wandeln Sie Dateien um, entschlüsseln und optimieren Sie sie sicher – ohne dass Ihre Daten jemals hochgeladen werden.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Wichtige Links</h4>
+                    <ul>
+                        <li><a href="#article">Anleitung</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="/de/ueber-uns.html">Über uns</a></li>
+                        <li><a href="/de/haftungsausschluss.html">Haftungsausschluss</a></li>
+                        <li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
+                        <li><a href="/de/agb.html">Nutzungsbedingungen</a></li>
+                        <li><a href="/de/kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ENC Converter Tools. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="calculator.js?v=7"></script>
+</body>
+
+</html>
