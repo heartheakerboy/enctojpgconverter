@@ -47,9 +47,6 @@
     <link rel="icon" type="image/png" href="../../favicon.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
     <!-- Stylesheets -->
@@ -138,12 +135,13 @@
                     </svg>
                     <span>ENC in PDF umwandeln</span>
                 </a>
+                <input type="checkbox" id="navToggle" class="nav-toggle-input"><label for="navToggle" class="nav-toggle" aria-label="Menu">&#9776;</label>
                 <nav class="nav">
                     <a href="../index.html">Startseite</a>
                     <a href="#how-it-works">So funktioniert's</a>
                     <a href="#faq">FAQ</a>
                 </nav>
-                <div class="lang-switcher"><button class="lang-btn" type="button" aria-haspopup="true">🌐 Deutsch ▾</button><div class="lang-menu"><a href="/enc-to-pdf-converter/">🇬🇧 English</a><a href="/de/enc-in-pdf-umwandeln/" class="active">🇩🇪 Deutsch</a></div></div>
+                <div class="lang-switcher"><input type="checkbox" id="langToggle" class="lang-toggle-input"><label for="langToggle" class="lang-btn">🌐 Deutsch ▾</label><div class="lang-menu"><a href="/enc-to-pdf-converter/">🇬🇧 English</a><a href="/de/enc-in-pdf-umwandeln/" class="active">🇩🇪 Deutsch</a></div></div>
             </div>
         </div>
     </header>

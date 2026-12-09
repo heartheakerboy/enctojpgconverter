@@ -42,9 +42,6 @@
     <link rel="icon" type="image/png" href="../favicon.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
     <!-- Stylesheets -->
@@ -130,12 +127,13 @@
                     </svg>
                     <span>ENC File Viewer</span>
                 </a>
+                <input type="checkbox" id="navToggle" class="nav-toggle-input"><label for="navToggle" class="nav-toggle" aria-label="Menu">&#9776;</label>
                 <nav class="nav">
                     <a href="../index.html">Home</a>
                     <a href="#how-it-works">How It Works</a>
                     <a href="#faq">FAQ</a>
                 </nav>
-                <div class="lang-switcher"><button class="lang-btn" type="button" aria-haspopup="true">🌐 English ▾</button><div class="lang-menu"><a href="/enc-file-viewer/" class="active">🇬🇧 English</a><a href="/de/">🇩🇪 Deutsch</a></div></div>
+                <div class="lang-switcher"><input type="checkbox" id="langToggle" class="lang-toggle-input"><label for="langToggle" class="lang-btn">🌐 English ▾</label><div class="lang-menu"><a href="/enc-file-viewer/" class="active">🇬🇧 English</a><a href="/de/">🇩🇪 Deutsch</a></div></div>
             </div>
         </div>
     </header>
