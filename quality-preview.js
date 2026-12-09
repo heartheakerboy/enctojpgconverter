@@ -7,7 +7,9 @@
 (function () {
   'use strict';
 
-  var isDe = (document.documentElement.lang || '').toLowerCase().indexOf('de') === 0;
+  var lang = (document.documentElement.lang || '').toLowerCase();
+  var isDe = lang.indexOf('de') === 0;
+  var isId = lang.indexOf('id') === 0;
   var T = isDe ? {
     title: 'Live-Vorschau',
     estSize: 'Geschätzte Dateigröße',
@@ -19,6 +21,17 @@
     updating: 'Wird aktualisiert …',
     unavailable: 'Für diese Datei ist keine Vorschau möglich – bitte versuchen Sie es mit der Umwandlung.',
     original: 'Original'
+  } : isId ? {
+    title: 'Pratinjau Langsung',
+    estSize: 'Perkiraan ukuran',
+    atQuality: 'pada',
+    quality: 'kualitas',
+    lossless: 'tanpa kompresi (pengaturan kualitas tidak berpengaruh)',
+    firstFile: 'Pratinjau file pertama',
+    hint: 'Geser pengatur untuk membandingkan ukuran dan kualitas secara langsung.',
+    updating: 'Memperbarui …',
+    unavailable: 'Pratinjau tidak tersedia untuk file ini — silakan coba konversinya.',
+    original: 'Asli'
   } : {
     title: 'Live Preview',
     estSize: 'Estimated size',
