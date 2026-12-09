@@ -373,7 +373,7 @@
                 <div class="contact-icon">📧</div>
                 <h3>Email Support</h3>
                 <p>Send us an email and we will respond within 24–48 hours.</p>
-                <a href="mailto:hello@enctojpgconverter.com" class="contact-link email-link">
+                <a href="mailto:hello@enctojpgconverter.com" class="contact-link email-link" id="emailSupportLink">
                     hello@enctojpgconverter.com
                 </a>
             </div>
@@ -381,8 +381,7 @@
                 <div class="contact-icon">🐛</div>
                 <h3>Report a Bug</h3>
                 <p>Found an issue with one of our tools? Let us know so we can fix it quickly.</p>
-                <a href="mailto:hello@enctojpgconverter.com?subject=Bug%20Report%20-%20ENC%20to%20JPG%20Converter"
-                    class="contact-link">
+                <a href="#contact-form" class="contact-link" data-subject="Bug Report">
                     Report a Bug →
                 </a>
             </div>
@@ -390,22 +389,26 @@
                 <div class="contact-icon">💡</div>
                 <h3>Feature Request</h3>
                 <p>Have an idea for a new feature or improvement? We love hearing from users.</p>
-                <a href="mailto:hello@enctojpgconverter.com?subject=Feature%20Request%20-%20ENC%20to%20JPG%20Converter"
-                    class="contact-link">
+                <a href="#contact-form" class="contact-link" data-subject="Feature Request">
                     Send Suggestion →
                 </a>
             </div>
         </div>
 
-        <!-- Quick Contact Form (opens mailto:) -->
-        <div class="form-section">
+        <!-- Quick Contact Form (sends directly, shows a success message) -->
+        <div class="form-section" id="contact-form">
             <h2>Send Us a Message</h2>
-            <p class="form-note">Fill in the form below and click "Send Message" to open your default email app with the
-                details pre-filled. This ensures your message is sent directly from your own email address.</p>
+            <p class="form-note">Fill in the form below and click "Send Message" — your message will be sent directly
+                to us. No email app needed.</p>
             <form id="contactForm">
                 <div class="form-group">
                     <label for="name">Your Name <span class="form-required">*</span></label>
                     <input type="text" id="name" name="name" placeholder="Your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email <span class="form-required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
                 </div>
 
                 <div class="form-group">
@@ -429,13 +432,39 @@
                 </div>
 
                 <button type="submit" class="submit-btn" id="submitBtn">
-                    <span>Send Message via Email</span>
+                    <span>Send Message</span>
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                 </button>
             </form>
+
+            <!-- Success message shown after the message is sent -->
+            <div id="formSuccess" style="display: none; text-align: center; padding: var(--spacing-xl) 0;">
+                <div
+                    style="width: 72px; height: 72px; margin: 0 auto var(--spacing-md); border-radius: 50%; background: rgba(34, 197, 94, 0.15); border: 2px solid #22c55e; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #22c55e;">
+                    ✓</div>
+                <h3 style="font-size: 1.5rem; margin-bottom: var(--spacing-sm);">Message sent!</h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; max-width: 420px; margin: 0 auto var(--spacing-md);"
+                    id="successText">Thanks for reaching out. We will get back to you within 24–48 hours.</p>
+                <button type="button" class="submit-btn" id="sendAnotherBtn" style="max-width: 260px; margin: 0 auto;">
+                    <span>Send another message</span>
+                </button>
+            </div>
+
+            <!-- Shown only if direct sending fails (falls back to the visitor's email app) -->
+            <p id="formFallbackNote"
+                style="display: none; margin-top: var(--spacing-md); padding: var(--spacing-md); border-radius: var(--radius-md); background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.5); color: var(--text-primary); font-size: 0.95rem; line-height: 1.7;">
+                We couldn't send your message directly, so your email app should have opened with the message ready.
+                If it didn't open, please email us directly at <a href="mailto:hello@enctojpgconverter.com"
+                    style="color: var(--accent-blue);">hello@enctojpgconverter.com</a>.
+            </p>
+        </div>
+
+        <!-- Small toast for copy / link feedback -->
+        <div id="toast"
+            style="display: none; position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 9999; background: #1e1e32; color: #fff; border: 1px solid var(--card-border); border-radius: var(--radius-md); padding: 12px 20px; font-size: 0.95rem; box-shadow: var(--shadow-glow); max-width: 90vw; text-align: center;">
         </div>
 
         <!-- Common Questions -->
@@ -602,31 +631,105 @@
         </div>
     </footer>
 
-    <!-- Contact Form Script — uses mailto: instead of a fake backend -->
+    <!-- Contact Form Script — sends directly, shows a success message -->
     <script>
-        document.getElementById('contactForm').addEventListener('submit', function (e) {
-            e.preventDefault();
+        (function () {
+            var FORM_ENDPOINT = 'https://formsubmit.co/ajax/hello@enctojpgconverter.com';
+            var EMAIL_TO = 'hello@enctojpgconverter.com';
+            var toastTimer = null;
 
-            const name = document.getElementById('name').value.trim();
-            const subject = document.getElementById('subject').value;
-            const message = document.getElementById('message').value.trim();
-
-            if (!name || !subject || !message) {
-                alert('Please fill in all required fields.');
-                return;
+            function showToast(text) {
+                var toast = document.getElementById('toast');
+                toast.textContent = text;
+                toast.style.display = 'block';
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () { toast.style.display = 'none'; }, 4000);
             }
 
-            // Build the mailto: link with pre-filled data
-            const emailTo = 'hello@enctojpgconverter.com';
-            const emailSubject = encodeURIComponent(subject + ' - ENC to JPG Converter');
-            const emailBody = encodeURIComponent(
-                'Name: ' + name + '\n\n' +
-                'Message:\n' + message + '\n\n' +
-                '---\nSent from the Contact Us page at enctojpgconverter.com'
-            );
+            // Email Support card: mailto still opens the visitor's email app,
+            // but the address is also copied so the click never feels dead.
+            document.getElementById('emailSupportLink').addEventListener('click', function () {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(EMAIL_TO).catch(function () { /* ignore */ });
+                }
+                showToast('Email copied: ' + EMAIL_TO + ' — if your email app did not open, paste it there.');
+            });
 
-            window.location.href = 'mailto:' + emailTo + '?subject=' + emailSubject + '&body=' + emailBody;
-        });
+            // Report a Bug / Feature Request cards: jump to the form with the
+            // subject already selected, instead of a mailto: that may do nothing.
+            document.querySelectorAll('.contact-link[data-subject]').forEach(function (link) {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    var subject = document.getElementById('subject');
+                    subject.value = link.getAttribute('data-subject');
+                    document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    setTimeout(function () { document.getElementById('name').focus(); }, 500);
+                    showToast('Subject set to "' + link.getAttribute('data-subject') + '" — just fill in the form below.');
+                });
+            });
+
+            // Form: send directly via FormSubmit, show a clear success state.
+            // If direct sending fails, fall back to opening the visitor's email app.
+            document.getElementById('contactForm').addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                var name = document.getElementById('name').value.trim();
+                var email = document.getElementById('email').value.trim();
+                var subject = document.getElementById('subject').value;
+                var message = document.getElementById('message').value.trim();
+
+                if (!name || !email || !subject || !message) {
+                    showToast('Please fill in all required fields.');
+                    return;
+                }
+
+                var btn = document.getElementById('submitBtn');
+                btn.disabled = true;
+                btn.querySelector('span').textContent = 'Sending...';
+
+                fetch(FORM_ENDPOINT, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({
+                        name: name,
+                        email: email,
+                        subject: subject,
+                        message: message,
+                        _subject: subject + ' - ENC to JPG Converter',
+                        _template: 'table'
+                    })
+                }).then(function (res) {
+                    if (!res.ok) throw new Error('send failed');
+                    return res.json();
+                }).then(function () {
+                    document.getElementById('contactForm').style.display = 'none';
+                    document.getElementById('formFallbackNote').style.display = 'none';
+                    document.getElementById('successText').textContent =
+                        'Thanks, ' + name + '! Your message has been sent. We will get back to you at ' + email + ' within 24–48 hours.';
+                    document.getElementById('formSuccess').style.display = 'block';
+                    document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }).catch(function () {
+                    // Fallback: open the visitor's email app with the message pre-filled.
+                    var mailto = 'mailto:' + EMAIL_TO
+                        + '?subject=' + encodeURIComponent(subject + ' - ENC to JPG Converter')
+                        + '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message + '\n\n---\nSent from the Contact Us page at enctojpgconverter.com');
+                    window.location.href = mailto;
+                    document.getElementById('formFallbackNote').style.display = 'block';
+                    btn.disabled = false;
+                    btn.querySelector('span').textContent = 'Send Message';
+                });
+            });
+
+            document.getElementById('sendAnotherBtn').addEventListener('click', function () {
+                var form = document.getElementById('contactForm');
+                form.reset();
+                form.style.display = '';
+                document.getElementById('formSuccess').style.display = 'none';
+                document.getElementById('submitBtn').disabled = false;
+                document.getElementById('submitBtn').querySelector('span').textContent = 'Send Message';
+                document.getElementById('name').focus();
+            });
+        })();
     </script>
 </body>
 
