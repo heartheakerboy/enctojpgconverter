@@ -5,7 +5,7 @@
 .lang-btn{background:var(--card-bg);border:1px solid var(--card-border);color:var(--text-primary);padding:.5rem .9rem;border-radius:2rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;white-space:nowrap;display:inline-block}
 .lang-btn:hover{border-color:var(--accent-blue)}
 .lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);min-width:170px;background:#1e1e32;border:1px solid var(--card-border);border-radius:.75rem;padding:.35rem;box-shadow:0 8px 32px rgba(0,0,0,.4);z-index:1001}
-.lang-switcher:hover .lang-menu,.lang-toggle-input:checked~.lang-menu{display:block}
+.lang-toggle-input:checked~.lang-menu{display:block}
 .lang-menu a{display:block;padding:.55rem .8rem;border-radius:.5rem;color:var(--text-secondary);text-decoration:none;font-weight:500;font-size:.95rem}
 .lang-menu a:hover{background:rgba(99,102,241,.15);color:var(--text-primary)}
 .lang-menu a.active{color:var(--text-primary);font-weight:700}
