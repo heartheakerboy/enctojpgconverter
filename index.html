@@ -46,7 +46,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link rel="stylesheet" href="styles.css?v=4">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -230,7 +230,22 @@
                 </div>
 
                 <!-- File List -->
-                <div class="file-list" id="fileList"></div>
+                
+                <!-- Live Quality Preview -->
+                <div class="quality-preview" id="qualityPreview" style="display: none;">
+                    <h4 id="qpTitle">Live Preview</h4>
+                    <div class="qp-body">
+                        <img id="qpImg" alt="" style="display: none;">
+                        <div class="qp-info">
+                            <p class="qp-size" id="qpSize" style="display: none;"></p>
+                            <p id="qpDims" style="display: none;"></p>
+                            <p class="qp-hint" id="qpHint" style="display: none;"></p>
+                        </div>
+                    </div>
+                    <p class="qp-hint" id="qpNote" style="display: none;"></p>
+                </div>
+
+<div class="file-list" id="fileList"></div>
 
                 <!-- Progress Section -->
                 <div class="progress-section" id="progressSection" style="display: none;">
@@ -524,7 +539,8 @@
 
     <!-- Script -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
+    <script src="quality-preview.js?v=4"></script>
 </body>
 
 </html>
