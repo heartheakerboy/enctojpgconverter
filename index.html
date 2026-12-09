@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="canonical" href="https://enctojpgconverter.online/">
+    <link rel="canonical" href="https://enctojpgconverter.com/">
     <!-- Primary Meta Tags -->
     <title>ENC to JPG - Convert .enc to .jpg Online Free</title>
     <meta name="title" content="ENC to JPG - Convert .enc to .jpg Online Free">
@@ -17,16 +17,20 @@
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://enctojpgconverter.online/">
+    <meta property="og:url" content="https://enctojpgconverter.com/">
     <meta property="og:title" content="ENC to JPG - Convert .enc to .jpg Online Free">
     <meta property="og:description"
         content="Convert ENC to JPG online for free. Secure, fast, and no quality loss. Open .enc files easily.">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://enctojpgconverter.online/">
+    <meta property="twitter:url" content="https://enctojpgconverter.com/">
     <meta property="twitter:title" content="ENC to JPG - Convert .enc to .jpg Online Free">
     <meta property="twitter:description"
+    <meta property="og:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="640">
+    <meta name="twitter:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
         content="Convert ENC to JPG online for free. Secure, fast, and no quality loss. Open .enc files easily.">
 
     <!-- Favicon -->
@@ -35,7 +39,7 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
     <!-- Stylesheet -->
@@ -63,6 +67,46 @@
         "No file upload required"
       ]
     }
+    </script>
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+            {
+                  "@type": "Question",
+                  "name": "Can this tool decrypt WhatsApp encrypted backups?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Our tool attempts to extract media from basic ENC files, but we cannot break standard WhatsApp End-to-End (E2E) encryption. If your WhatsApp .enc file relies on their secure key system, it can only be restored through the official WhatsApp app."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Will I lose image quality when converting ENC to JPG?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "When an image is extracted and re-saved as a JPG, it is rendered at 95% quality. While this maintains excellent visual fidelity, technically JPG is a lossy format. For 100% lossless conversion, we recommend our ENC to PNG converter."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Is my data safe?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. All file processing happens locally in your web browser. Your files are never uploaded to any server, ensuring complete privacy."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Can I batch convert multiple ENC files at once?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes, our batch image processing feature allows you to convert multiple ENC files to JPG simultaneously. Just drag and drop all your files at once."
+                  }
+            }
+      ]
+}
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6827561874500184"
      crossorigin="anonymous"></script>
@@ -153,7 +197,7 @@
                         </svg>
                     </div>
                     <h3 class="upload-title" id="uploadTitle">Drag & Drop ENC files here</h3>
-                    <p class="upload-subtitle">or click to browse files</p>
+                    <p class="upload-subtitle">or click to browse files &middot; paste with Ctrl+V also works</p>
                     <p class="upload-info" id="uploadInfo">Supports .enc files from WhatsApp, S-63, CopySafe, and more
                     </p>
                     <input type="file" id="fileInput" accept=".enc" multiple hidden>
@@ -164,6 +208,22 @@
                     <label for="encryptionKey" id="passwordLabel">Encryption Key/Password (if required):</label>
                     <input type="password" id="encryptionKey" placeholder="Enter password">
                     <p class="password-hint">💡 For JPG to ENC: Enter a password to encrypt your images</p>
+                </div>
+
+                <!-- Output Options (ENC to JPG mode) -->
+                <div class="converter-options" id="converterOptions">
+                    <div class="option-field">
+                        <label for="outputFormat">Output format</label>
+                        <select id="outputFormat">
+                            <option value="image/jpeg" selected>JPG</option>
+                            <option value="image/png">PNG</option>
+                            <option value="image/webp">WebP</option>
+                        </select>
+                    </div>
+                    <div class="option-field option-slider">
+                        <label for="qualitySlider">Quality <span id="qualityValue">95%</span></label>
+                        <input type="range" id="qualitySlider" min="50" max="100" value="95" step="1">
+                    </div>
                 </div>
 
                 <!-- File List -->
@@ -243,19 +303,19 @@
             <h2 class="section-title">How to Convert ENC to JPG</h2>
             <div class="steps-grid">
                 <div class="step-card">
-                    <img src="assets/step_upload.png" alt="Upload ENC file" class="step-image">
+                    <img src="assets/step_upload.webp" alt="Upload ENC file" class="step-image" loading="lazy">
                     <div class="step-number">1</div>
                     <h3>Upload ENC Files</h3>
                     <p>Drag and drop your encrypted .enc files or click to browse from your device.</p>
                 </div>
                 <div class="step-card">
-                    <img src="assets/step_password.png" alt="Enter encryption password" class="step-image">
+                    <img src="assets/step_password.webp" alt="Enter encryption password" class="step-image" loading="lazy">
                     <div class="step-number">2</div>
                     <h3>Enter Password (if needed)</h3>
                     <p>Some ENC files require a decryption key. Enter it when prompted.</p>
                 </div>
                 <div class="step-card">
-                    <img src="assets/step_download.png" alt="Download JPG image" class="step-image">
+                    <img src="assets/step_download.webp" alt="Download JPG image" class="step-image" loading="lazy">
                     <div class="step-number">3</div>
                     <h3>Convert & Download</h3>
                     <p>Click convert and download your high-quality JPG images instantly.</p>
@@ -460,6 +520,7 @@
     </footer>
 
     <!-- Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
     <script src="script.js"></script>
 </body>
 
