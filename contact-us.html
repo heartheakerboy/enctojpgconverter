@@ -2,6 +2,12 @@
 <html lang="en">
 
 <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -149,6 +155,14 @@
             display: inline-flex;
             align-items: center;
             gap: var(--spacing-xs);
+            white-space: nowrap;
+        }
+
+        /* Long email address: smaller text, wraps cleanly if needed, no dangling arrow */
+        .contact-link.email-link {
+            font-size: 0.85rem;
+            white-space: normal;
+            word-break: break-all;
         }
 
         .contact-link:hover {
@@ -359,8 +373,8 @@
                 <div class="contact-icon">📧</div>
                 <h3>Email Support</h3>
                 <p>Send us an email and we will respond within 24–48 hours.</p>
-                <a href="mailto:hello@enctojpgconverter.com" class="contact-link">
-                    hello@enctojpgconverter.com →
+                <a href="mailto:hello@enctojpgconverter.com" class="contact-link email-link">
+                    hello@enctojpgconverter.com
                 </a>
             </div>
             <div class="contact-card">
