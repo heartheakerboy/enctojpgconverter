@@ -107,6 +107,22 @@
             "@type": "Answer",
             "text": "Unser Umwandler verarbeitet standardmäßig AES-verschlüsselte Daten und Standard-Seekarten. Dateien mit herstellerspezifischem Digital Rights Management (DRM), wie ArtistScope- oder CopySafe-DRM-Dateien, können von Drittanbieter-Webtools nicht entschlüsselt oder umgewandelt werden, weil sie eine bestimmte proprietäre Software und Lizenzprüfungen erfordern."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist es sicher, ENC-Dateien online in PDF umzuwandeln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Dieses Tool verarbeitet Ihre Datei vollständig in Ihrem Browser – die Datei wird nie auf einen Server hochgeladen, und Ihr Entschlüsselungspasswort verlässt Ihr Gerät nicht. Sobald Sie die Seite schließen, wird nichts gespeichert."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich eine ENC-Datei ohne Passwort in PDF umwandeln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt vom Dateityp ab. Seekarten (S-57) brauchen kein Passwort und lassen sich direkt umwandeln. Standardmäßig verschlüsselte Daten oder Textdateien lassen sich ohne den Entschlüsselungsschlüssel nicht umwandeln – kein Online-Tool kann sie ohne ihn öffnen."
+          }
         }
       ]
     }
@@ -251,6 +267,45 @@
         </div>
     </section>
 
+    <!-- What Happens Section -->
+    <section class="content-section" id="what-happens">
+        <div class="container">
+            <h2 class="section-title">Was passiert, wenn Sie eine ENC-Datei in PDF umwandeln?</h2>
+            <p>Eine <strong>.enc-Datei</strong> ist nicht ein einziges Format – es ist eine Datei, die verschlüsselt oder mit der Endung .enc umbenannt wurde. Diese Seite verarbeitet die beiden Arten, denen Sie am ehesten begegnen, und jede wird zu einer anderen Art von PDF:</p>
+            <div class="steps-grid">
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Standardmäßig verschlüsselte Daten oder Text</h3>
+                    <p>Wenn Ihre .enc-Datei verschlüsselten Text oder Daten enthält, geben Sie das Entschlüsselungspasswort ein und das Tool entschlüsselt sie in Ihrem Browser. Der lesbare Inhalt wird dann in ein Standard-PDF-Dokument eingefügt, das Sie auf jedem Gerät öffnen, drucken oder teilen können – ganz ohne spezielle Software.</p>
+                </div>
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Seekarte (S-57)</h3>
+                    <p>Wenn Ihre .enc-Datei eine Seekarte ist, liest das Tool die Kartendaten und erstellt daraus ein PDF. Sie können die Karte ansehen und drucken, ohne Navigationssoftware zu installieren – und für diesen Dateityp ist kein Passwort nötig.</p>
+                </div>
+            </div>
+            <p style="margin-top: 20px;">In beiden Fällen läuft die Umwandlung vollständig in Ihrem Browser – Ihre Datei wird nie auf einen Server hochgeladen, und Ihr Passwort verlässt Ihr Gerät nicht. Wenn Sie nicht sicher sind, welche Art von .enc-Datei Sie haben, lesen Sie unsere Anleitung dazu, <a href="../was-ist-eine-enc-datei/">was eine ENC-Datei ist</a>, oder öffnen Sie die Datei zuerst mit dem kostenlosen <a href="../enc-datei-anzeigen/">ENC-Datei-Viewer</a>.</p>
+        </div>
+    </section>
+
+    <!-- PDF vs JPG Section -->
+    <section class="content-section" id="pdf-vs-jpg">
+        <div class="container">
+            <h2 class="section-title">ENC in PDF oder ENC in JPG – was brauchen Sie?</h2>
+            <p>Wählen Sie <strong>PDF</strong>, wenn der Inhalt der Datei ein Dokument, ein Text oder eine Karte ist – etwas, das Sie lesen, drucken oder als Datei teilen möchten. Wählen Sie <strong>JPG</strong>, wenn die .enc-Datei in Wirklichkeit ein Foto ist, zum Beispiel ein WhatsApp-Bild, das als .enc gespeichert wurde. In diesem Fall nutzen Sie stattdessen den <a href="../index.html">ENC-in-JPG-Umwandler</a>.</p>
+            <div class="steps-grid">
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Wählen Sie PDF für</h3>
+                    <p>Lesen oder Drucken von entschlüsselten Texten und Dokumenten, Teilen einer lesbaren Datei per E-Mail oder WhatsApp und dauerhaftes Speichern einer Seekarte.</p>
+                </div>
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Wählen Sie JPG für</h3>
+                    <p>Fotos und Bilder, die in einer .enc-Datei stecken, Hochladen des Bildes in soziale Netzwerke oder ein Formular und alles, was Sie lieber als Bild als als Dokument ansehen möchten.</p>
+                </div>
+            </div>
+            <h3 style="margin-top: 30px;">Was dieses Tool nicht umwandeln kann</h3>
+            <p>Manche .enc-Dateien kann kein Online-Tool umwandeln – das sollten Sie wissen, bevor Sie es versuchen. <strong>WhatsApp-Chat-Backups</strong> (.crypt14, .crypt15) nutzen einen Schlüssel, der auf Ihrem Handy gespeichert ist, und lassen sich online nicht entschlüsseln. Dateien mit <strong>CopySafe- oder anderem DRM-Schutz</strong> brauchen den offiziellen Viewer. Und eine standardmäßig verschlüsselte Datei <strong>lässt sich ohne ihr Passwort nicht öffnen</strong> – kein Tool kann einen verlorenen Schlüssel wiederherstellen. Wenn sich Ihre Datei nicht öffnen lässt, erklärt unsere Anleitung, <a href="../enc-datei-oeffnen/">wie Sie eine ENC-Datei öffnen</a>, wie Sie herausfinden, welche Art von Datei Sie haben.</p>
+        </div>
+    </section>
+
     <!-- FAQ Section -->
     <section class="faq" id="faq">
         <div class="container">
@@ -267,6 +322,14 @@
                 <div class="faq-item">
                     <h3>Warum lässt sich meine CopySafe-DRM-Datei nicht öffnen?</h3>
                     <p>Unser Umwandler verarbeitet standardmäßig AES-verschlüsselte Daten und Standard-Seekarten. Dateien mit herstellerspezifischem Digital Rights Management (DRM), wie ArtistScope- oder CopySafe-DRM-Dateien, können von Drittanbieter-Webtools nicht entschlüsselt oder umgewandelt werden, weil sie eine bestimmte proprietäre Software und Lizenzprüfungen erfordern. Sie lassen sich online nicht umgehen oder umwandeln. Wir ersparen Ihnen die Frustration – nutzen Sie für diese Dateien bitte den offiziellen CopySafe-Viewer.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Ist es sicher, ENC-Dateien online in PDF umzuwandeln?</h3>
+                    <p>Ja. Dieses Tool verarbeitet Ihre Datei vollständig in Ihrem Browser – die Datei wird nie auf einen Server hochgeladen, und Ihr Entschlüsselungspasswort verlässt Ihr Gerät nicht. Sobald Sie die Seite schließen, wird nichts gespeichert.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Kann ich eine ENC-Datei ohne Passwort in PDF umwandeln?</h3>
+                    <p>Das hängt vom Dateityp ab. Seekarten (S-57) brauchen kein Passwort und lassen sich direkt umwandeln. Standardmäßig verschlüsselte Daten oder Textdateien lassen sich ohne den Entschlüsselungsschlüssel nicht umwandeln – kein Online-Tool kann sie ohne ihn öffnen.</p>
                 </div>
             </div>
         </div>

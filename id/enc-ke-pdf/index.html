@@ -107,6 +107,22 @@
             "@type": "Answer",
             "text": "Pengubah kami memproses data terenkripsi AES standar dan peta laut standar. File dengan Digital Rights Management (DRM) khusus produsen, seperti file DRM ArtistScope atau CopySafe, tidak dapat didekripsi atau diubah oleh tool web pihak ketiga karena memerlukan perangkat lunak proprietary tertentu dan pemeriksaan lisensi."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah aman mengubah file ENC ke PDF secara online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Tool ini memproses file Anda sepenuhnya di browser Anda — file tidak pernah diunggah ke server, dan password dekripsi Anda tidak pernah meninggalkan perangkat Anda. Setelah Anda menutup halaman, tidak ada yang disimpan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bisakah saya mengubah file ENC ke PDF tanpa password?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tergantung jenis file. Peta laut (S-57) tidak memerlukan password dan dapat diubah langsung. File data atau teks terenkripsi standar tidak dapat diubah tanpa kunci dekripsi — tidak ada tool online yang dapat membukanya tanpa kunci itu."
+          }
         }
       ]
     }
@@ -251,6 +267,45 @@
         </div>
     </section>
 
+    <!-- What Happens Section -->
+    <section class="content-section" id="what-happens">
+        <div class="container">
+            <h2 class="section-title">Apa yang Terjadi Saat Anda Mengubah File ENC ke PDF?</h2>
+            <p>File <strong>.enc</strong> bukan satu format tunggal — file tersebut telah dienkripsi atau diganti namanya dengan ekstensi .enc. Halaman ini menangani dua jenis yang paling sering Anda temui, dan masing-masing menjadi jenis PDF yang berbeda:</p>
+            <div class="steps-grid">
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Data atau teks terenkripsi standar</h3>
+                    <p>Jika file .enc Anda berisi teks atau data terenkripsi, masukkan password dekripsi dan tool akan mendekripsinya di browser Anda. Konten yang dapat dibaca kemudian dimasukkan ke dalam dokumen PDF standar yang dapat Anda buka di perangkat apa pun, cetak, atau bagikan — tanpa perangkat lunak khusus.</p>
+                </div>
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Peta laut (S-57)</h3>
+                    <p>Jika file .enc Anda adalah peta laut, tool membaca data peta dan mengubahnya menjadi PDF. Anda dapat melihat peta dan mencetaknya tanpa menginstal perangkat lunak navigasi, dan jenis file ini tidak memerlukan password.</p>
+                </div>
+            </div>
+            <p style="margin-top: 20px;">Dalam kedua kasus, konversi berlangsung sepenuhnya di browser Anda — file Anda tidak pernah diunggah ke server, dan password Anda tidak pernah meninggalkan perangkat Anda. Jika Anda tidak yakin jenis file .enc apa yang Anda miliki, baca panduan kami tentang <a href="../apa-itu-file-enc/">apa itu file ENC</a> atau coba buka dulu dengan <a href="../penampil-file-enc/">Penampil File ENC</a> gratis.</p>
+        </div>
+    </section>
+
+    <!-- PDF vs JPG Section -->
+    <section class="content-section" id="pdf-vs-jpg">
+        <div class="container">
+            <h2 class="section-title">ENC ke PDF atau ENC ke JPG — Mana yang Anda Butuhkan?</h2>
+            <p>Pilih <strong>PDF</strong> jika isi file adalah dokumen, teks, atau peta — sesuatu yang ingin Anda baca, cetak, atau bagikan sebagai file. Pilih <strong>JPG</strong> jika file .enc sebenarnya adalah foto, misalnya gambar WhatsApp yang disimpan sebagai .enc. Jika itu kasus Anda, gunakan <a href="../index.html">Pengubah ENC ke JPG</a> sebagai gantinya.</p>
+            <div class="steps-grid">
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Pilih PDF untuk</h3>
+                    <p>Membaca atau mencetak teks dan dokumen yang telah didekripsi, membagikan file yang dapat dibaca melalui email atau WhatsApp, dan menyimpan peta laut secara permanen.</p>
+                </div>
+                <div class="step-card" style="text-align: left; padding: 25px;">
+                    <h3 style="margin-bottom: 10px;">Pilih JPG untuk</h3>
+                    <p>Foto dan gambar yang tersembunyi di dalam file .enc, mengunggah gambar ke media sosial atau formulir, dan apa pun yang ingin Anda lihat sebagai gambar, bukan dokumen.</p>
+                </div>
+            </div>
+            <h3 style="margin-top: 30px;">Apa yang Tidak Dapat Diubah Tool Ini</h3>
+            <p>Beberapa file .enc tidak dapat diubah oleh tool online apa pun, dan lebih baik Anda mengetahuinya sebelum mencoba. <strong>Cadangan chat WhatsApp</strong> (.crypt14, .crypt15) menggunakan kunci yang tersimpan di ponsel Anda dan tidak dapat didekripsi secara online. File yang dilindungi <strong>CopySafe atau DRM lainnya</strong> memerlukan viewer resminya. Dan file terenkripsi standar <strong>tidak dapat dibuka tanpa passwordnya</strong> — tidak ada tool yang dapat memulihkan kunci yang hilang. Jika file Anda tidak dapat dibuka, panduan kami tentang <a href="../cara-membuka-file-enc/">cara membuka file ENC</a> menjelaskan cara mengenali jenis file yang Anda miliki.</p>
+        </div>
+    </section>
+
     <!-- FAQ Section -->
     <section class="faq" id="faq">
         <div class="container">
@@ -267,6 +322,14 @@
                 <div class="faq-item">
                     <h3>Mengapa file DRM CopySafe saya tidak dapat dibuka?</h3>
                     <p>Pengubah kami memproses data terenkripsi AES standar dan peta laut standar. File dengan Digital Rights Management (DRM) khusus produsen, seperti file DRM ArtistScope atau CopySafe, tidak dapat didekripsi atau diubah oleh tool web pihak ketiga karena memerlukan perangkat lunak proprietary tertentu dan pemeriksaan lisensi. File ini tidak dapat diakali atau diubah secara online. Kami menghemat waktu Anda dari rasa frustrasi — untuk file seperti ini, silakan gunakan CopySafe Viewer resmi.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Apakah aman mengubah file ENC ke PDF secara online?</h3>
+                    <p>Ya. Tool ini memproses file Anda sepenuhnya di browser Anda — file tidak pernah diunggah ke server, dan password dekripsi Anda tidak pernah meninggalkan perangkat Anda. Setelah Anda menutup halaman, tidak ada yang disimpan.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Bisakah saya mengubah file ENC ke PDF tanpa password?</h3>
+                    <p>Tergantung jenis file. Peta laut (S-57) tidak memerlukan password dan dapat diubah langsung. File data atau teks terenkripsi standar tidak dapat diubah tanpa kunci dekripsi — tidak ada tool online yang dapat membukanya tanpa kunci itu.</p>
                 </div>
             </div>
         </div>
