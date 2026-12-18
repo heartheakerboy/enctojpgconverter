@@ -2,6 +2,17 @@
 <html lang="de">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -50,7 +61,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -72,21 +83,72 @@
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Kann ich ein Bild kostenlos online auf 20 KB komprimieren?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ja. Mit unserem Tool können Sie die Komprimierungsstufe Ihres Fotos aggressiv optimieren, um 20 KB für strenge Online-Bewerbungsformulare leicht zu erreichen – ohne einen Cent zu bezahlen."
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann ich ein Bild kostenlos online auf 20 KB komprimieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tragen Sie 20 als Zielgröße ein: Das Tool sucht automatisch die beste Qualität unter 20 KB. Bei sehr großen Fotos kann das Ergebnis sichtbar unscharf werden oder das Ziel verfehlen, weil die Pixelmaße unverändert bleiben – prüfen Sie die angezeigte Ergebnisgröße."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie verkleinere ich die Bildgröße in KB, ohne Qualität zu verlieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ganz ohne Qualitätsverlust geht es bei JPG nicht: Kleinere Dateien entstehen durch stärkere Komprimierung. Mit der Zielgröße-Funktion bleibt die Qualität so hoch wie möglich, ohne Ihr KB-Limit zu überschreiten; bei moderaten Zielen ist der Unterschied meist kaum sichtbar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist dieses Online-Tool zum Komprimieren von Bildern sicher für Pässe und Unterschriften?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, es ist 100 % sicher. Der gesamte Komprimierungsvorgang findet offline im lokalen Speicher Ihres Webbrowsers statt, sodass Ihre sensiblen Ausweise und Unterschriften niemals auf einen Server hochgeladen werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich mehrere Bilder auf einmal auf 50 KB komprimieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Sie können mehrere Bilder auswählen und eine gemeinsame Zielgröße eintragen; jedes Bild wird einzeln auf die beste Qualität unter dem Limit gebracht. Die Ergebnisse lassen sich als ZIP herunterladen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum verlangt ein Behördenportal, dass mein Bild unter 100 KB liegt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Behördenserver hosten Millionen von Nutzerprofilen. Um immense Speicher- und Bandbreitenkosten zu sparen, setzen sie strenge Limits (wie die Anforderung, ein Bild auf 100 KB oder 50 KB zu komprimieren), damit ihre Datenbanken reibungslos laufen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen dem Komprimieren auf 50 KB und auf 200 KB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wenn Sie ein Bild auf 200 KB komprimieren, behält es feine Details, scharfen Text und hohe Farbgenauigkeit. Wenn Sie ein Bild auf 50 KB komprimieren, muss der Algorithmus mehr Farbdaten verwerfen, was zu leichter Unschärfe oder „Artefakten“ um Text herum führen kann."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich dieses Online-Tool zum Komprimieren von Bildern auf meinem iPhone oder Android nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Unsere Web-App ist vollständig responsiv. Öffnen Sie diese Seite einfach in Ihrem mobilen Browser, wählen Sie ein Foto aus Ihrer Kamerarolle aus, und der Browser komprimiert es lokal auf Ihrem Handy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ändert das Verkleinern der Bildgröße in KB die Pixelmaße?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Standard-Komprimierung beeinflusst nur die Dateigröße (KB/MB), indem sie die Datendichte verändert. Die physischen Maße (z. B. 1920x1080 Pixel) Ihres Fotos bleiben exakt gleich."
+          }
         }
-      }, {
-        "@type": "Question",
-        "name": "Ist dieses Online-Tool zum Komprimieren von Bildern sicher für Pässe und Unterschriften?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ja, es ist 100 % sicher. Der gesamte Komprimierungsvorgang findet offline im lokalen Speicher Ihres Webbrowsers statt, sodass Ihre sensiblen Ausweise und Unterschriften niemals auf einen Server hochgeladen werden."
-        }
-      }]
+      ]
     }
     </script>
 </head>
@@ -110,7 +172,7 @@
                             </linearGradient>
                         </defs>
                     </svg>
-                    <span>ENC Converter Tools</span>
+                    <span>ENC to JPG Converter</span>
                 </a>
                 <input type="checkbox" id="navToggle" class="nav-toggle-input"><label for="navToggle" class="nav-toggle" aria-label="Menu">&#9776;</label>
                 <nav class="nav">
@@ -132,10 +194,10 @@
                 </h1>
 
                 <p class="hero-subtitle">
-                    Der ultimative <strong>kostenlose Bildkompressor</strong>. Verkleinern Sie die Bildgröße sofort in KB auf 20 KB, 50 KB oder 100 KB – ganz ohne Upload.
+                    Verkleinern Sie Bilder im Browser – mit Qualitätsregler oder auf eine Zielgröße wie 20 KB, 50 KB oder 100 KB. Ihre Dateien werden nicht hochgeladen.
                 </p>
                 <div class="hero-badges">
-                    <span class="badge">📉 Ziel 20 KB / 50 KB</span>
+                    <span class="badge">📉 Zielgröße in KB einstellbar</span>
                     <span class="badge">🛡️ 100 % sicher, kein Upload</span>
                     <span class="badge">✨ Eigene Qualitätskontrolle</span>
                 </div>
@@ -153,6 +215,22 @@
                         <span>📉📸</span> Bildkompressor
                     </button>
                 </div>
+
+                <div class="quality-control" style="margin-bottom: 20px; text-align: left; background: var(--bg-primary); padding: 15px; border-radius: 8px;">
+                    <label for="targetKb" style="display: block; font-weight: 600; margin-bottom: 10px; color: var(--text-primary);">Zielgröße in KB (optional):</label>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                        <input type="number" id="targetKb" min="5" placeholder="z. B. 50" style="width: 120px; padding: 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; background: var(--bg-primary); color: var(--text-primary); box-sizing: border-box;">
+                        <button type="button" class="preset-kb" data-kb="20" style="padding: 10px 14px; border-radius: 8px; cursor: pointer;">20 KB</button>
+                        <button type="button" class="preset-kb" data-kb="50" style="padding: 10px 14px; border-radius: 8px; cursor: pointer;">50 KB</button>
+                        <button type="button" class="preset-kb" data-kb="100" style="padding: 10px 14px; border-radius: 8px; cursor: pointer;">100 KB</button>
+                    </div>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 10px;"><em>Mit Zielgröße sucht das Tool automatisch die beste Qualität unter Ihrem Limit. Ohne Eintrag gilt der Qualitätsregler unten.</em></p>
+                </div>
+                <script>
+                document.querySelectorAll('.preset-kb').forEach(function (b) {
+                    b.addEventListener('click', function () { document.getElementById('targetKb').value = b.dataset.kb; });
+                });
+                </script>
 
                 <!-- Custom Compressor Controls -->
                 <div class="quality-control" style="margin-bottom: 20px; text-align: left; background: var(--bg-primary); padding: 15px; border-radius: 8px;">
@@ -225,7 +303,7 @@
             <div class="about-content">
                 <div class="about-card" style="padding: 40px; margin-bottom: 40px; text-align: left;">
                     
-                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Bilder sofort auf 20 KB, 50 KB oder 100 KB komprimieren</h2>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Bilder auf eine Zielgröße in KB komprimieren</h2>
                     <p>Um Ihre Bildgröße sofort in KB zu verkleinern, laden Sie Ihr Foto in unser kostenloses Tool <strong>Bild online komprimieren – Bildgröße verkleinern</strong> hoch. Wählen Sie Ihre Ziel-Dateigröße (z. B. 20 KB, 50 KB oder 100 KB), und unsere clientseitige Komprimierungs-Engine erzeugt sofort ein weboptimiertes JPG zum Herunterladen – ganz ohne dass Ihre privaten Daten auf einen Server hochgeladen werden.</p>
 
                     <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Was ist ein Bildkompressor und warum brauchen Sie ihn?</h2>
@@ -306,10 +384,23 @@
                     <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Verwandte kostenlose Umwandler-Tools</h2>
                     <p>Wenn Sie mit unbekannten Dateiformaten zu tun haben, bevor Sie sie komprimieren können, schauen Sie sich unsere anderen kostenlosen Tools an:</p>
                     <ul>
-                        <li>Hat Ihr Handy Ihr Foto in einem seltsamen Format gespeichert? Nutzen Sie zuerst unseren <strong><a href="/de/heic-konverter-im-browser-schnell/">HEIC-Konverter im Browser</a></strong> und komprimieren Sie dann das resultierende JPG.</li>
-                        <li>Haben Sie es mit verschlüsselten WhatsApp-Dateien zu tun? Probieren Sie den <strong><a href="/de/">ENC-in-JPG-Umwandler</a></strong>, um sie sofort zu entschlüsseln.</li>
+                        <li>Hat Ihr Handy Ihr Foto in einem seltsamen Format gespeichert? Nutzen Sie zuerst unseren <strong><a href="/de/heic-in-jpg-umwandeln/">HEIC-Konverter im Browser</a></strong> und komprimieren Sie dann das resultierende JPG.</li>
+                        <li>Haben Sie eine .enc-Datei, die eigentlich ein Bild ist? Der <a href="/de/">ENC-in-JPG-Umwandler</a> kann umbenannte und manche einfach kodierte Dateien öffnen – WhatsApp-Backups mit Ende-zu-Ende-Verschlüsselung kann er nicht entschlüsseln.</li>
                         <li>Müssen Sie ein Dokument statt eines Bildes komprimieren? Gehen Sie zu unserem Tool <strong><a href="/de/pdf-in-jpg-umwandeln-300-dpi/">PDF in JPG (hohe Auflösung)</a></strong>.</li>
                     </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-us" style="padding: 0 0 60px 0;">
+        <div class="container" style="max-width: 800px; line-height: 1.8;">
+            <div class="about-content">
+                <div class="about-card" style="padding: 40px; text-align: left;">
+                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Auf eine Zielgröße in KB verkleinern (z. B. 20 KB, 50 KB, 100 KB)</h2>
+                    <p>Manche Formulare verlangen eine feste Obergrenze, etwa ein Passfoto unter 50 KB oder eine Unterschrift unter 20 KB. Tragen Sie dafür oben im Tool die gewünschte Zielgröße in KB ein (oder tippen Sie auf eine der Vorlagen) und wählen Sie dann Ihre Bilder aus. Das Tool probiert automatisch mehrere Qualitätsstufen durch und behält die beste Stufe, die noch unter Ihrem Ziel bleibt – Sie müssen sich nicht mit dem Regler an die Grenze herantasten. Lassen Sie das Zielfeld leer, wenn Sie stattdessen selbst eine feste Qualität mit dem Regler vorgeben möchten.</p>
+                    <p>Zwei Einschränkungen sollten Sie kennen: Die Pixelmaße des Bildes bleiben unverändert, nur die JPG-Qualität wird gesenkt. Ein sehr großes Foto lässt sich deshalb nicht immer auf 20 KB drücken, ohne dass es sichtbar unscharf wird; in diesem Fall erhalten Sie die kleinste erreichte Version und sehen die tatsächliche Größe bei den Ergebnissen – prüfen Sie sie vor dem Hochladen im Formular. Und weil das Ergebnis immer ein JPG ist, gehen Transparenz und feine Details bei starker Komprimierung verloren.</p>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Aktualisiert: 18. Dezember 2026</p>
                 </div>
             </div>
         </div>
@@ -322,11 +413,11 @@
             <div class="faq-grid">
                 <div class="faq-item">
                     <h3>Kann ich ein Bild kostenlos online auf 20 KB komprimieren?</h3>
-                    <p>Ja. Mit unserem Tool können Sie die Komprimierungsstufe Ihres Fotos aggressiv optimieren, um 20 KB für strenge Online-Bewerbungsformulare leicht zu erreichen – ohne einen Cent zu bezahlen.</p>
+                    <p>Tragen Sie 20 als Zielgröße ein: Das Tool sucht automatisch die beste Qualität unter 20 KB. Bei sehr großen Fotos kann das Ergebnis sichtbar unscharf werden oder das Ziel verfehlen, weil die Pixelmaße unverändert bleiben – prüfen Sie die angezeigte Ergebnisgröße.</p>
                 </div>
                 <div class="faq-item">
                     <h3>Wie verkleinere ich die Bildgröße in KB, ohne Qualität zu verlieren?</h3>
-                    <p>Mit unserem intelligenten Komprimierungs-Slider können Sie den Qualitätsparameter langsam senken, bis Sie die gewünschte KB-Größe erreichen. Oft führt eine 20-prozentige Reduzierung der Dateigröße zu keinem sichtbaren Qualitätsverlust für das menschliche Auge.</p>
+                    <p>Ganz ohne Qualitätsverlust geht es bei JPG nicht: Kleinere Dateien entstehen durch stärkere Komprimierung. Mit der Zielgröße-Funktion bleibt die Qualität so hoch wie möglich, ohne Ihr KB-Limit zu überschreiten; bei moderaten Zielen ist der Unterschied meist kaum sichtbar.</p>
                 </div>
                 <div class="faq-item">
                     <h3>Ist dieses Online-Tool zum Komprimieren von Bildern sicher für Pässe und Unterschriften?</h3>
@@ -334,7 +425,7 @@
                 </div>
                 <div class="faq-item">
                     <h3>Kann ich mehrere Bilder auf einmal auf 50 KB komprimieren?</h3>
-                    <p>Ja. Sie können mehrere Bilder in das Umwandler-Feld ziehen. Der Algorithmus verarbeitet sie nacheinander in Ihrem Browser und erlaubt es Ihnen, sie alle als ZIP-Datei herunterzuladen.</p>
+                    <p>Ja. Sie können mehrere Bilder auswählen und eine gemeinsame Zielgröße eintragen; jedes Bild wird einzeln auf die beste Qualität unter dem Limit gebracht. Die Ergebnisse lassen sich als ZIP herunterladen.</p>
                 </div>
                 <div class="faq-item">
                     <h3>Warum verlangt ein Behördenportal, dass mein Bild unter 100 KB liegt?</h3>
@@ -375,36 +466,36 @@
                                 </linearGradient>
                             </defs>
                         </svg>
-                        <span>ENC Converter Tools</span>
+                        <span>ENC to JPG Converter</span>
                     </a>
                     <p>Ihre Privatsphäre zählt. Wandeln Sie Dateien um, entschlüsseln und optimieren Sie sie sicher – ohne dass Ihre Daten jemals hochgeladen werden.</p>
                 </div>
                 <div class="footer-section">
                     <h4>Wichtige Links</h4>
                     <ul>
-                        <li><a href="#article">Kompressor-Anleitung</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                    </ul>
+<li><a href="#article">Kompressor-Anleitung</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
                 </div>
                 <div class="footer-section">
                     <h4>Rechtliches</h4>
                     <ul>
-                        <li><a href="/de/ueber-uns.html">Über uns</a></li>
-                        <li><a href="/de/haftungsausschluss.html">Haftungsausschluss</a></li>
-                        <li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
-                        <li><a href="/de/agb.html">Nutzungsbedingungen</a></li>
-                        <li><a href="/de/kontakt.html">Kontakt</a></li>
-                    </ul>
+<li><a href="/de/ueber-uns">Über uns</a></li>
+<li><a href="/de/haftungsausschluss">Haftungsausschluss</a></li>
+<li><a href="/de/datenschutz">Datenschutzerklärung</a></li>
+<li><a href="/de/agb">Nutzungsbedingungen</a></li>
+<li><a href="/de/kontakt">Kontakt</a></li>
+</ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC Converter Tools. Alle Rechte vorbehalten.</p>
+                <p>&copy; 2026 ENC to JPG Converter. Alle Rechte vorbehalten.</p>
             </div>
         </div>
     </footer>
 
     <!-- Script -->
-    <script src="/script-de.js?v=7"></script>
+    <script src="/script-de.js?v=8"></script>
     <script>
         // Anzeige des Slider-Werts aktualisieren
         document.addEventListener('DOMContentLoaded', () => {
@@ -417,6 +508,7 @@
             }
         });
     </script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

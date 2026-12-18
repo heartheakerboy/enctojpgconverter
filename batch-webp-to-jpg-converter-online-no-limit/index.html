@@ -2,6 +2,17 @@
 <html lang="en">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -15,27 +26,25 @@
     <link rel="alternate" hreflang="id" href="https://enctojpgconverter.com/id/konverter-webp-ke-jpg-massal/">
     <link rel="alternate" hreflang="de" href="https://enctojpgconverter.com/de/webp-in-jpg-umwandeln-stapel/">
     <!-- Primary Meta Tags -->
-    <title>Batch WebP to JPG Converter Online (No Limit, Free)</title>
-    <meta name="title" content="Batch WebP to JPG Converter Online (No Limit, Free)">
+    <title>Batch WebP to JPG Converter (Quality Slider, No Upload)</title>
+    <meta name="title" content="Batch WebP to JPG Converter (Quality Slider, No Upload)">
     <meta name="description"
-        content="Batch convert WebP to JPG online with absolutely no limits. 100% free, fast, and secure client-side processing. Also supports AVIF to JPG and WebP to PNG conversion.">
-    <meta name="keywords"
-        content="batch webp to jpg converter online no limit, batch webp to jpg converter online no limit free, avif to jpg, webp to jpg converter download, batch convert webp to jpg photoshop, webp to jpg converter free, webp to jpg converter software, batch convert webp to png, webp to jpg converter app">
-    <meta name="author" content="ENC Converter Tool">
+        content="Convert many WebP or AVIF images to JPG at once in your browser, with a quality slider. PNG output keeps transparency. No upload, no daily quota.">
+    <meta name="author" content="Ashok Gupta">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://enctojpgconverter.com/batch-webp-to-jpg-converter-online-no-limit/">
-    <meta property="og:title" content="Batch WebP to JPG Converter Online (No Limit, Free)">
+    <meta property="og:title" content="Batch WebP to JPG Converter (Quality Slider, No Upload)">
     <meta property="og:description"
-        content="Batch convert WebP to JPG online with absolutely no limits. 100% free, fast, and secure client-side processing. Also supports AVIF to JPG and WebP to PNG conversion.">
+        content="Convert many WebP or AVIF images to JPG at once in your browser, with a quality slider. PNG output keeps transparency. No upload, no daily quota.">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://enctojpgconverter.com/batch-webp-to-jpg-converter-online-no-limit/">
-    <meta property="twitter:title" content="Batch WebP to JPG Converter Online (No Limit, Free)">
+    <meta property="twitter:title" content="Batch WebP to JPG Converter (Quality Slider, No Upload)">
     <meta property="twitter:description"
-        content="Batch convert WebP to JPG online with absolutely no limits. 100% free, fast, and secure client-side processing. Also supports AVIF to JPG and WebP to PNG conversion.">
+        content="Convert many WebP or AVIF images to JPG at once in your browser, with a quality slider. PNG output keeps transparency. No upload, no daily quota.">
     <meta property="og:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
     <meta property="og:image:width" content="640">
     <meta property="og:image:height" content="640">
@@ -47,33 +56,74 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- heic2any Library (Required for fallback logic if users upload HEIC) -->
     <script src="https://cdn.jsdelivr.net/npm/heic2any"></script>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Batch WebP to JPG Converter",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web Browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Batch convert WebP and AVIF images to JPG with a quality slider, or to PNG to keep transparency. Runs locally in the browser with no upload."
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Batch WebP to JPG Converter (No Limit)",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Web Browser",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "description": "Batch convert WebP and AVIF to JPG online with absolutely no limits. 100% free, fast, and secure client-side processing.",
-      "featureList": [
-        "Unlimited batch processing",
-        "WebP to JPG and PNG",
-        "AVIF to JPG support",
-        "Client side processing",
-        "No upload required"
-      ]
+      "@type": "Question",
+      "name": "Is there a limit on how many WebP files I can convert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no quota or per-file fee, because conversion happens on your device. Very large batches are limited by your device's memory, so split huge folders into groups if the browser slows down."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can WebP be converted to JPG without losing quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not literally — JPG encoding is always lossy. At 95–100% quality the difference is not visible in normal use. For a mathematically lossless copy, convert to PNG instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to a transparent background?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In JPG output it is flattened onto white. Choose PNG output to preserve transparency."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this convert AVIF as well?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if your browser can decode AVIF. Current Chrome, Edge, Firefox and Safari can; older browsers will report an error for AVIF files while still converting WebP."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about animated WebP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only the first frame is converted. The result is a still JPG or PNG."
+      }
     }
+  ]
+}
     </script>
 </head>
 
@@ -118,12 +168,12 @@
                 </h1>
 
                 <p class="hero-subtitle">
-                    The ultimate unlimited tool to batch convert WebP and AVIF to JPG. No servers, no file limits, and absolutely no software downloads required.
+                    Convert WebP (and AVIF) images to JPG in batch, in your browser, with a quality slider to trade file size against detail. No upload and no daily quota.
                 </p>
                 <div class="hero-badges">
-                    <span class="badge">♾️ No Image Limits</span>
-                    <span class="badge">⚡ Instant Conversion</span>
-                    <span class="badge">🔒 100% Private</span>
+                    <span class="badge">📦 Batch Conversion</span>
+                    <span class="badge">⚡ In-Browser Conversion</span>
+                    <span class="badge">🔒 No Upload</span>
                 </div>
             </div>
         </div>
@@ -136,10 +186,10 @@
                 <!-- Mode Switcher -->
                 <div class="mode-switcher" style="display: none;">
                     <button class="mode-btn active" data-mode="enc-to-jpg" id="encToJpgBtn">
-                        <span>📸</span> Photo to JPG
+                        <span>📸</span> WebP to JPG
                     </button>
                     <button class="mode-btn" data-mode="jpg-to-enc" id="jpgToEncBtn">
-                        <span>🔒</span> Encrypt Photo
+                        <span>🔒</span> Photo to ENC (XOR)
                     </button>
                 </div>
 
@@ -161,14 +211,14 @@
                         </svg>
                     </div>
                     <h3 class="upload-title" id="uploadTitle">Drag & Drop WebP / AVIF images here</h3>
-                    <p class="upload-subtitle">Select hundreds of files at once—there are NO limits!</p>
+                    <p class="upload-subtitle">Select many files at once — they convert one after another on your device</p>
                     <p class="upload-info" id="uploadInfo">Also supports batch conversion to PNG</p>
                     <input type="file" id="fileInput" accept="image/*,.webp,.avif,.enc" multiple hidden>
                 </div>
 
                 <!-- Password Input (shown when needed) -->
                 <div class="password-section" id="passwordSection" style="display: none;">
-                    <label for="encryptionKey" id="passwordLabel">Encryption Key/Password (if required):</label>
+                    <label for="encryptionKey" id="passwordLabel">Password (only if this .enc file was XOR-encoded with one):</label>
                     <input type="password" id="encryptionKey" placeholder="Enter password">
                 </div>
 
@@ -181,6 +231,15 @@
                     </select>
                 </div>
 
+                <!-- JPG Quality Slider -->
+                <div class="quality-control" style="margin-top: 15px; margin-bottom: 15px; text-align: left;">
+                    <label for="qualitySlider" style="display: block; margin-bottom: 8px; color: var(--text-primary); font-weight: 500;">
+                        JPG Quality: <span id="qualityValue">95%</span>
+                    </label>
+                    <input type="range" id="qualitySlider" min="10" max="100" value="95" step="1" style="width: 100%; cursor: pointer;">
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">Higher quality means a larger file. JPG is always lossy; choose PNG output for a lossless copy. The slider does not affect PNG.</p>
+                </div>
+
                 <!-- File List -->
                 <div class="file-list" id="fileList"></div>
 
@@ -189,7 +248,7 @@
                     <div class="progress-bar">
                         <div class="progress-fill" id="progressFill"></div>
                     </div>
-                    <p class="progress-text" id="progressText">Processing unlimited files...</p>
+                    <p class="progress-text" id="progressText">Processing files...</p>
                 </div>
 
                 <!-- Convert Button -->
@@ -213,29 +272,25 @@
         </div>
     </section>
 
-    <!-- SEO Article Content -->
+        <!-- Article Content -->
     <section class="about-us" id="article" style="padding: 60px 0;">
         <div class="container" style="max-width: 800px; line-height: 1.8;">
             <div class="about-content">
                 <div class="about-card" style="padding: 40px; margin-bottom: 40px; text-align: left;">
-                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">The Only Batch WebP to JPG Converter Online with NO Limits</h2>
-                    <p>WebP has become the new standard for images on the web. It is smaller and faster than JPG, but there is one massive problem: many desktop applications, older websites, and mobile platforms completely reject WebP files. If you have downloaded an entire gallery of images for a project only to find they are all in `.webp` format, converting them one by one is a nightmare.</p>
-                    <p>That is why we built this <strong>batch webp to jpg converter online no limit free</strong> tool. Unlike other platforms that restrict you to 10 or 20 files per day, force you to wait in queues, or demand a paid subscription, our tool allows you to select as many images as your computer can handle and process them instantly.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Why Use This Over a WebP to JPG Converter Download?</h2>
-                    <p>Traditionally, professionals would use a dedicated <strong>webp to jpg converter app</strong> or look up how to <strong>batch convert webp to jpg photoshop</strong> scripts. While Photoshop is incredibly powerful, firing it up just to change file extensions is overkill and time-consuming.</p>
-                    <p>Our browser-based solution replaces the need for any <strong>webp to jpg converter software</strong>. By utilizing modern HTML5 Canvas technology, your browser handles the image decoding and encoding directly. This means:</p>
-                    <ul style="margin-left: 20px; margin-bottom: 20px;">
-                        <li><strong>Zero Upload Time:</strong> Your files never leave your computer. There is no waiting for hundreds of megabytes to upload to a remote server.</li>
-                        <li><strong>Maximum Privacy:</strong> Because we use client-side processing, no third party ever sees your images.</li>
-                        <li><strong>Incredible Speed:</strong> Since your device's RAM handles the conversion, the process is near instantaneous.</li>
-                    </ul>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Beyond WebP: AVIF to JPG Conversion</h2>
-                    <p>As the internet evolves, even WebP is being challenged by a newer format: AVIF. AVIF offers even better compression, but suffers from even worse compatibility issues. If you are struggling with `.avif` files, this tool functions as a perfect <strong>AVIF to JPG</strong> converter as well. Simply drag your AVIF images into the box, and they will be converted just like WebP files.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Need Transparency? Batch Convert WebP to PNG</h2>
-                    <p>WebP supports transparent backgrounds, which makes it an excellent replacement for PNG files online. However, if you convert a transparent WebP to a JPG, the transparent areas will turn flat white. To preserve the transparency of your logos or web graphics, simply use the dropdown menu in our tool to <strong>batch convert webp to png</strong> instead!</p>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Batch convert WebP to JPG</h2>
+                    <p>WebP is common on websites because it keeps images small, but plenty of desktop programs, printers and upload forms still reject it. This page converts WebP images to JPG in your browser — select one file or a whole folder of them, and they are converted one after another on your own device. Nothing is uploaded, and there is no daily quota; the practical limit is your device's memory.</p>
+                    <p>AVIF images work here too, as long as your browser can decode AVIF (current Chrome, Edge, Firefox and Safari can). If your browser cannot decode a file, that file will report an error and the rest of the batch will still convert.</p>
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Quality: what the slider really does</h2>
+                    <p>JPG is always a lossy format, so “convert WebP to JPG without losing quality” is not literally possible — even at 100% quality the JPG encoder discards some data. What you can control is how much. Use the quality slider above the Convert button: 95% (the default) is visually near-identical to the original for photos, 100% keeps the most detail at a much larger file size, and lower values shrink the file for forms with KB limits.</p>
+                    <p>If you need a truly lossless copy, choose PNG output instead. PNG preserves every pixel and keeps transparency, but photo files will usually be several times larger than the WebP original.</p>
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Transparency and animated WebP</h2>
+                    <p>JPG has no transparency. If your WebP has a transparent background (a logo, for example), the transparent area is flattened onto white in the JPG. Choose PNG output to keep the transparency. For animated WebP files, only the first frame is converted — this tool makes still images, not animations.</p>
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Steps</h2>
+                    <ol>
+                        <li>Drop your WebP (or AVIF) files into the box, or click to select them.</li>
+                        <li>Choose JPG or PNG output, and set the quality slider if you are making JPGs.</li>
+                        <li>Click Convert Images, then download each file or all of them together.</li>
+                    </ol>
                 </div>
             </div>
         </div>
@@ -247,94 +302,83 @@
             <h2 class="section-title">Frequently Asked Questions</h2>
             <div class="faq-grid">
                 <div class="faq-item">
-                    <h3>Is there really no limit to the batch conversion?</h3>
-                    <p>Correct! There is absolutely no artificial limit on the number of images you can convert. The only limitation is the available RAM and processing power on your personal device.</p>
+                    <h3>Is there a limit on how many WebP files I can convert?</h3>
+                    <p>There is no quota or per-file fee, because conversion happens on your device. Very large batches are limited by your device's memory, so split huge folders into groups if the browser slows down.</p>
                 </div>
                 <div class="faq-item">
-                    <h3>Can I batch convert WebP to JPG in Photoshop?</h3>
-                    <p>Yes, you can create a Photoshop Action and run a Batch process, but it requires technical setup and an expensive software license. Our free tool achieves the same result in seconds directly in your browser.</p>
+                    <h3>Can WebP be converted to JPG without losing quality?</h3>
+                    <p>Not literally — JPG encoding is always lossy. At 95–100% quality the difference is not visible in normal use. For a mathematically lossless copy, convert to PNG instead.</p>
                 </div>
                 <div class="faq-item">
-                    <h3>Do you offer a WebP to JPG converter app?</h3>
-                    <p>You don't need one! Because this website is a Progressive Web App (PWA) that operates entirely client-side, you can use it on any mobile device just like a native app without taking up storage space.</p>
+                    <h3>What happens to a transparent background?</h3>
+                    <p>In JPG output it is flattened onto white. Choose PNG output to preserve transparency.</p>
                 </div>
                 <div class="faq-item">
-                    <h3>How does the AVIF to JPG conversion work?</h3>
-                    <p>Modern browsers like Google Chrome and Safari have native support for reading AVIF files. Our tool leverages your browser's built-in engine to read the AVIF and then repacks the pixel data into a standard JPG file.</p>
+                    <h3>Does this convert AVIF as well?</h3>
+                    <p>Yes, if your browser can decode AVIF. Current Chrome, Edge, Firefox and Safari can; older browsers will report an error for AVIF files while still converting WebP.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What about animated WebP?</h3>
+                    <p>Only the first frame is converted. The result is a still JPG or PNG.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Related Tools Section -->
+<!-- Related Tools Section -->
     <section class="related-tools" style="padding: 60px 0; background: rgba(255, 255, 255, 0.02); border-top: 1px solid rgba(255, 255, 255, 0.05);">
         <div class="container">
             <h2 class="section-title">More Free ENC Tools</h2>
                                                                                                                                                                                                             <div class="tools-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
                                                                                                                                                                                                                 <a href="/aadhar-card-front-and-back-a4-size/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Aadhar A4 Print</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Combine Aadhar front & back perfectly onto an A4 page.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Aadhaar A4 Print</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Place Aadhaar front and back at card size on one A4 page for printing.</p>
                     </div>
                 </a>
                 <a href="/increase-image-size-in-kb/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Increase Image Size</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Increase image size in KB/MB for official portal minimums.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Increase photo size in KB or MB for uploads and forms.</p>
                     </div>
                 </a>
-                <a href="/reduce-image-size-in-kb/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Compress to KB</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Reduce image size to exactly 20KB, 50KB, or 100KB.</p>
-                    </div>
-                </a>
+                
                 <a href="/add-text-to-photo-online/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Free Photo Text Tool</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Easily add custom text, names, and dates to any photo.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Add Text to Photo</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Add name, date or other text to a photo, with passport crop presets.</p>
                     </div>
                 </a>
-                <a href="/percentage-calculator-online/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Percentage Calculator</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Calculate percentage of marks, CGPA, semesters instantly.</p>
-                    </div>
-                </a>
-                <a href="/add-name-date-on-photo-online/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Name & Date on Photo</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Add name, date & text onto photos with passport crop presets.</p>
-                    </div>
-                </a>
+                
+                
                 <a href="/powerpoint-to-pdf-converter-online/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">PowerPoint to PDF</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert PPT and PPTX presentations to static PDF documents securely.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Turn the text of each PPTX slide into a PDF page, in your browser.</p>
                     </div>
                 </a>
                 <a href="/resize-image-in-cm-online/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Resize Image in CM</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Change photo size to specific CM/MM dimensions for passports.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Resize images in cm, mm, inches or pixels, free.</p>
                     </div>
                 </a>
                 <a href="/png-to-text-converter-online/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Image to Text (OCR)</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Extract text from images instantly using free client-side OCR.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Extract text from PNG and JPG images with OCR in your browser.</p>
                     </div>
                 </a>
                 <a href="/html-file-opener-online/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">HTML File Opener</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Open HTML files, edit code, and convert Webpages to PDF/JPG instantly.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Open an HTML file, view its source and a sandboxed preview, and export the preview.</p>
                     </div>
                 </a>
                 <a href="/convert-photo-to-pencil-sketch-online-free/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Photo to Sketch</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Turn your photo into a beautiful pencil sketch online instantly.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Photo to Pencil Sketch</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Turn your photo into a pencil-sketch effect in your browser.</p>
                     </div>
                 </a>
                 <a href="/watermark-pdf-online/" style="text-decoration: none; color: inherit;">
@@ -346,91 +390,61 @@
                 <a href="/image-compress-online-reduce-image-size/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Image Compressor</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Reduce image size to 20KB or 50KB free online.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Compress images to a target size in KB, or by quality slider.</p>
                     </div>
                 </a>
-                <a href="/browser-based-heic-converter-fast/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Browser Based HEIC</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Unlimited fast browser based HEIC converter.</p>
-                    </div>
-                </a>
+                
                 <a href="/convert-avif-to-jpg-online-no-upload/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">AVIF to JPG Converter</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert AVIF to JPG online with no upload free.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert AVIF images to JPG or PNG in your browser, with no upload.</p>
                     </div>
                 </a>
                 <a href="/pdf-to-jpg-300dpi/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">High Res PDF to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert high-resolution PDFs to 300 DPI JPGs for free.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">PDF to JPG (300 DPI)</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert PDF pages to JPG at up to 300 DPI, or JPGs to PDF.</p>
                     </div>
                 </a>
-                <a href="/safe-online-enc-to-jpg-converter-free/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Safe ENC to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">100% safe client-side converter with 50 KB compression.</p>
-                    </div>
-                </a>
-                <a href="/convert-webp-to-jpg-without-losing-quality-online/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Lossless WebP to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert WebP and AVIF to JPG without losing quality.</p>
-                    </div>
-                </a>
-                <a href="/heic-to-jpg-offline/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Offline HEIC to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Browser-based offline extension to convert HEIC.</p>
-                    </div>
-                </a>
+                
+                
+                
                 <a href="/live-photo-to-jpg/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Live Photo Batch to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert iPhone Live Photos to JPG in batch instantly.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Live Photo to JPG</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert the HEIC still photo from iPhone Live Photos to JPG, in batch.</p>
                     </div>
                 </a>
-                <a href="/iphone-photo-enc-extension-fix/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">iPhone Photo ENC Fix</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Fix iPhone photo ENC extension issues and convert HEIC to JPG easily.</p>
-                    </div>
-                </a>
+                
                 <a href="/batch-webp-to-jpg-converter-online-no-limit/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Batch WebP to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert WebP and AVIF to JPG online with absolutely no limits.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert many WebP (or AVIF) images to JPG at once, with a quality slider.</p>
                     </div>
                 </a>
                 <a href="/convert-jfif-to-jpg-bulk-free/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Bulk JFIF to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert JFIF to JPG in bulk instantly. No upload required.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">JFIF to JPG Converter</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert JFIF files to JPG in bulk, in your browser.</p>
                     </div>
                 </a>
                 <a href="/convert-heic-to-jpg-client-side-no-upload/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">HEIC Client-Side Converter</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert HEIC to JPG securely in your browser with no uploads.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">HEIC to JPG Converter</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert HEIC/HEIF photos (iPhone and Samsung) to JPG in your browser.</p>
                     </div>
                 </a>
-                <a href="/samsung-heic-to-jpg-converter/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Samsung HEIC to JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert Samsung HEIC photos directly to JPG format.</p>
-                    </div>
-                </a>
+                
                 <a href="/enc-to-png-converter/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: var(--spacing-xs); font-size: 1.25rem;">ENC to PNG Converter</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert your encrypted files directly to high-quality PNG images.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Save an image found inside a simply-encoded .enc file as PNG.</p>
                     </div>
                 </a>
                 <a href="/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: var(--spacing-xs); font-size: 1.25rem;">ENC to JPG Converter</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Convert .enc files to compressed JPG photos. Smaller files, ideal for photographs.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Extract an image from a renamed or simply-encoded .enc file as JPG.</p>
                     </div>
                 </a>
             </div>
@@ -472,33 +486,34 @@
                     <h4>Our Tools</h4>
                     <ul>
                         <li><a href="/batch-webp-to-jpg-converter-online-no-limit/">Batch WebP to JPG (No Limit)</a></li>
-                        <li><a href="/convert-jfif-to-jpg-bulk-free/">Bulk JFIF to JPG</a></li>
-                        <li><a href="/convert-heic-to-jpg-client-side-no-upload/">HEIC Client-Side Converter</a></li>
-                        <li><a href="/samsung-heic-to-jpg-converter/">Samsung HEIC to JPG</a></li>
-                        <li><a href="/whatsapp-image-to-jpg-converter/">WhatsApp Image to JPG</a></li>
-                        <li><a href="/how-to-open-enc-image-file-on-pc/">PC ENC Viewer</a></li>
-                        <li><a href="/convert-enc-to-jpg-on-android-without-app/">Android ENC to JPG</a></li>
+                        <li><a href="/convert-jfif-to-jpg-bulk-free/">JFIF to JPG Converter</a></li>
+                        <li><a href="/convert-heic-to-jpg-client-side-no-upload/">HEIC to JPG Converter</a></li>
+                        <li><a href="/convert-heic-to-jpg-client-side-no-upload/#samsung">Samsung HEIC to JPG</a></li>
+                        <li><a href="/whatsapp-enc-file-to-jpg-png-jpeg-converter-online/">WhatsApp .enc Files</a></li>
+                        <li><a href="/how-to-open-enc-file/#pc">Open ENC on PC</a></li>
+                        <li><a href="/enc-to-jpg-guide/">Android ENC to JPG</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Legal</h4>
                     <ul>
-                        <li><a href="/about-us.html">About Us</a></li>
-                        <li><a href="/disclaimer.html">Disclaimer</a></li>
-                        <li><a href="/privacy-and-policy.html">Privacy Policy</a></li>
-                        <li><a href="/terms-and-services.html">Terms of Service</a></li>
-                        <li><a href="/contact-us.html">Contact Us</a></li>
+                        <li><a href="/about-us">About Us</a></li>
+                        <li><a href="/disclaimer">Disclaimer</a></li>
+                        <li><a href="/privacy-and-policy">Privacy Policy</a></li>
+                        <li><a href="/terms-and-services">Terms of Service</a></li>
+                        <li><a href="/contact-us">Contact Us</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC Converter. All rights reserved.</p>
+                <p>&copy; 2026 ENC to JPG Converter — operated by Ashok Gupta. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <!-- Script -->
-    <script src="/script.js?v=7"></script>
+    <script src="/script.js?v=8"></script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

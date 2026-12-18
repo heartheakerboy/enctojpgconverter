@@ -2,6 +2,17 @@
 <html lang="en">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -15,27 +26,25 @@
     <link rel="alternate" hreflang="id" href="https://enctojpgconverter.com/id/pdf-ke-jpg-300dpi/">
     <link rel="alternate" hreflang="de" href="https://enctojpgconverter.com/de/pdf-in-jpg-umwandeln-300-dpi/">
     <!-- Primary Meta Tags -->
-    <title>Convert High Resolution PDF to JPG (300 DPI) & JPG to PDF</title>
-    <meta name="title" content="Convert High Resolution PDF to JPG (300 DPI) & JPG to PDF">
+    <title>PDF to JPG Converter (up to 300 DPI) &amp; JPG to PDF</title>
+    <meta name="title" content="PDF to JPG Converter (up to 300 DPI) &amp; JPG to PDF">
     <meta name="description"
-        content="The best free PDF to JPG converter online. Convert high resolution PDF to JPG 300 DPI free or convert JPG to PDF high-quality. No downloads required.">
-    <meta name="keywords"
-        content="convert high resolution pdf to jpg 300 dpi free download, convert high resolution pdf to jpg 300 dpi free online, jpg to pdf, pdf to jpg free, best free pdf to jpg converter, jpg to pdf high-quality, pdf to jpg converter download, jpg to pdf high quality 300 dpi, convert high resolution pdf to jpg 300 dpi free">
-    <meta name="author" content="ENC Converter Tool">
+        content="Render PDF pages as JPG images at 72, 150 or 300 DPI, or combine JPG/PNG/WebP images into one PDF. Runs in your browser; documents are not uploaded.">
+    <meta name="author" content="Ashok Gupta">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://enctojpgconverter.com/pdf-to-jpg-300dpi/">
-    <meta property="og:title" content="Convert High Resolution PDF to JPG (300 DPI) & JPG to PDF">
+    <meta property="og:title" content="PDF to JPG Converter (up to 300 DPI) &amp; JPG to PDF">
     <meta property="og:description"
-        content="The best free PDF to JPG converter online. Convert high resolution PDF to JPG 300 DPI free or convert JPG to PDF high-quality. No downloads required.">
+        content="Render PDF pages as JPG images at 72, 150 or 300 DPI, or combine JPG/PNG/WebP images into one PDF. Runs in your browser; documents are not uploaded.">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://enctojpgconverter.com/pdf-to-jpg-300dpi/">
-    <meta property="twitter:title" content="Convert High Resolution PDF to JPG (300 DPI) & JPG to PDF">
+    <meta property="twitter:title" content="PDF to JPG Converter (up to 300 DPI) &amp; JPG to PDF">
     <meta property="twitter:description"
-        content="The best free PDF to JPG converter online. Convert high resolution PDF to JPG 300 DPI free or convert JPG to PDF high-quality. No downloads required.">
+        content="Render PDF pages as JPG images at 72, 150 or 300 DPI, or combine JPG/PNG/WebP images into one PDF. Runs in your browser; documents are not uploaded.">
     <meta property="og:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
     <meta property="og:image:width" content="640">
     <meta property="og:image:height" content="640">
@@ -47,7 +56,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- PDF Libraries -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
@@ -58,19 +67,67 @@
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PDF to JPG / JPG to PDF Converter",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web Browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Convert PDF pages to JPG images at selectable DPI, or combine images into a PDF, locally in the browser with no upload. Password-protected PDFs are not supported."
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "High Resolution PDF to JPG Converter",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Web Browser",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "description": "Convert high resolution PDF to JPG 300 DPI free online or combine JPG to PDF at high quality."
+      "@type": "Question",
+      "name": "What DPI should I choose?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "300 DPI for printing, 150 DPI for sharing on screen, 72 DPI when file size matters most. Higher DPI gives more pixels and larger files, and takes longer on long documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I convert a password-protected PDF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This tool has no password prompt and cannot open encrypted PDFs. Open it in your PDF reader and save an unprotected copy first, if you are allowed to."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will the text in the JPG be selectable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — each JPG is a picture of the page. Use OCR if you need editable text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my PDF uploaded to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The PDF is rendered by JavaScript in your browser. The libraries the page needs are downloaded, but your document stays on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I convert several PDFs at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One PDF at a time in PDF-to-JPG mode. In JPG-to-PDF mode you can combine many images into a single PDF."
+      }
     }
+  ]
+}
     </script>
 </head>
 
@@ -115,12 +172,12 @@
                 </h1>
 
                 <p class="hero-subtitle">
-                    Convert high resolution PDF to JPG (300 DPI) for free, or combine your high-quality JPGs into a secure PDF. Processed instantly in your browser.
+                    Render each PDF page as a JPG at 72, 150 or 300 DPI, or combine images into a single PDF — in your browser, with no upload.
                 </p>
                 <div class="hero-badges">
-                    <span class="badge">🖨️ 300 DPI High-Quality</span>
+                    <span class="badge">🖨️ Up to 300 DPI</span>
                     <span class="badge">🔄 Bi-Directional Converter</span>
-                    <span class="badge">🔒 Secure No-Upload</span>
+                    <span class="badge">🔒 No Upload</span>
                 </div>
             </div>
         </div>
@@ -159,7 +216,7 @@
                     </div>
                     <h3 class="upload-title" id="uploadTitle">Drag & Drop PDF file here</h3>
                     <p class="upload-subtitle" id="uploadSubtitle">Converts all pages to high-res JPGs</p>
-                    <p class="upload-info" id="uploadInfo">All processing happens locally. No limits, totally free.</p>
+                    <p class="upload-info" id="uploadInfo">All processing happens locally in your browser.</p>
                     <input type="file" id="fileInput" accept=".pdf" multiple hidden>
                 </div>
 
@@ -167,9 +224,9 @@
                 <div class="format-selector" style="margin-top: 15px; margin-bottom: 15px; text-align: left;">
                     <label for="qualitySelect" style="display: block; margin-bottom: 8px; color: var(--text-primary); font-weight: 500;">Output Quality:</label>
                     <select id="qualitySelect" style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: rgba(0,0,0,0.2); color: white; font-family: inherit;">
-                        <option value="3.125">High Resolution (approx. 300 DPI) - Best for printing</option>
-                        <option value="1.5">Medium Resolution (approx. 150 DPI) - Best for web</option>
-                        <option value="0.75">Low Resolution (72 DPI) - Smallest file size</option>
+                        <option value="4.167">High Resolution (300 DPI) - Best for printing</option>
+                        <option value="2.083">Medium Resolution (150 DPI) - Best for web</option>
+                        <option value="1">Low Resolution (72 DPI) - Smallest file size</option>
                     </select>
                 </div>
 
@@ -208,26 +265,23 @@
         </div>
     </section>
 
-    <!-- SEO Article Content -->
+        <!-- Article Content -->
     <section class="about-us" id="article" style="padding: 60px 0;">
         <div class="container" style="max-width: 800px; line-height: 1.8;">
             <div class="about-content">
                 <div class="about-card" style="padding: 40px; margin-bottom: 40px; text-align: left;">
-                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">How to Convert High Resolution PDF to JPG 300 DPI Free</h2>
-                    <p>When preparing documents for commercial printing, magazine submissions, or high-quality archives, standard web-resolution images simply don't cut it. You need to <strong>convert high resolution pdf to jpg 300 dpi free</strong> to ensure crisp text and sharp images.</p>
-                    <p>Our tool is recognized as the <strong>best free pdf to jpg converter</strong> because it doesn't force you into a paid subscription just to unlock high-resolution output. By utilizing advanced client-side HTML5 Canvas scaling (adjusting the viewport scale to roughly equivalent 300 Dots Per Inch), we give you print-ready JPGs directly in your browser.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">The Problem with "Free Downloads"</h2>
-                    <p>Many users search for a <strong>convert high resolution pdf to jpg 300 dpi free download</strong> or a <strong>pdf to jpg converter download</strong> to install on their Windows or Mac computers. Unfortunately, desktop software is frequently bundled with adware or limits your exports to 150 DPI unless you buy a pro license.</p>
-                    <p>Our tool operates entirely as a <strong>convert high resolution pdf to jpg 300 dpi free online</strong> web application. The difference? We process the files locally in your browser's RAM using standard open-source PDF JavaScript libraries. No uploads, no waiting in queues, and absolutely no desktop software downloads required.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">JPG to PDF High-Quality (300 DPI)</h2>
-                    <p>Sometimes you need to go the other way. If you have a collection of scanned documents, ID photos, or design mockups, you might need a reliable <strong>jpg to pdf</strong> tool. We provide <strong>jpg to pdf high-quality</strong> conversions that don't heavily compress your photos like standard email-attachment converters do.</p>
-                    <p>When you use our tool to convert <strong>jpg to pdf high quality 300 dpi</strong>, it precisely Maps your JPG pixels to the PDF vector space, ensuring that your resulting PDF document looks exactly as sharp as your original photos.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Why Client-Side is Faster and Safer</h2>
-                    <p>When you use a standard <strong>pdf to jpg free</strong> converter on the web, you have to wait for a 50MB PDF to upload to a remote server, wait for their server to process it, and then download 50MB worth of JPGs back to your computer. That wastes time and data.</p>
-                    <p>By processing everything client-side (using your device's processor), the conversion is nearly instantaneous. More importantly, if you are converting sensitive financial documents, legal contracts, or IDs, our tool ensures your data never touches the internet.</p>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Convert PDF pages to JPG images</h2>
+                    <p>This tool renders each page of a PDF as a JPG image, in your browser — the document is not uploaded. Pick a resolution first: 300 DPI for printing or archiving, 150 DPI for screen use and smaller files, or 72 DPI for the smallest files. Higher resolution means more pixels per page and a larger JPG; a long document at 300 DPI can take a while and use a lot of memory, especially on a phone.</p>
+                    <p>One PDF is converted at a time. Each page downloads as its own JPG (page 1, page 2, and so on), or you can download them all one after another with the Download All button.</p>
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Combine JPGs into a PDF</h2>
+                    <p>Switch to “JPG to PDF” mode to combine images into one PDF, one image per A4 page, fitted to the page without cropping. JPG, PNG and WebP images are accepted; HEIC photos should be converted to JPG first with our <a href="/convert-heic-to-jpg-client-side-no-upload/">HEIC converter</a>. The order of pages follows the order you selected the files.</p>
+                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Limitations</h2>
+                    <ul>
+                        <li>Password-protected PDFs cannot be opened here — there is no password prompt. Remove the password in your PDF reader first, if you have the right to do so.</li>
+                        <li>The JPGs are pictures of the pages: text in them is not selectable or searchable. If you need the text itself, copy it from the PDF or run the JPG through our <a href="/png-to-text-converter-online/">image to text (OCR)</a> tool.</li>
+                        <li>DPI here describes how finely the page is rendered. A low-resolution scan inside a PDF will not gain real detail at 300 DPI; it will just become a bigger file.</li>
+                        <li>In JPG-to-PDF mode each image is fitted onto an A4 page, so a very wide or tall image will have white space around it rather than filling the page.</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -239,26 +293,30 @@
             <h2 class="section-title">Frequently Asked Questions</h2>
             <div class="faq-grid">
                 <div class="faq-item">
-                    <h3>How can I convert high resolution PDF to JPG 300 DPI free online?</h3>
-                    <p>Select the "PDF to JPG" mode at the top of this page, select "High Resolution" from the dropdown, and upload your PDF. Our tool will immediately render each page of the PDF into a crystal-clear 300 DPI equivalent JPG.</p>
+                    <h3>What DPI should I choose?</h3>
+                    <p>300 DPI for printing, 150 DPI for sharing on screen, 72 DPI when file size matters most. Higher DPI gives more pixels and larger files, and takes longer on long documents.</p>
                 </div>
                 <div class="faq-item">
-                    <h3>Is this really the best free PDF to JPG converter?</h3>
-                    <p>We believe so! Unlike other converters, we don't hide high-resolution 300 DPI exports behind a paywall, we don't watermark your images, and we don't upload your private documents to a server.</p>
+                    <h3>Can I convert a password-protected PDF?</h3>
+                    <p>No. This tool has no password prompt and cannot open encrypted PDFs. Open it in your PDF reader and save an unprotected copy first, if you are allowed to.</p>
                 </div>
                 <div class="faq-item">
-                    <h3>Can I convert JPG to PDF high quality 300 DPI?</h3>
-                    <p>Yes. Click the "JPG to PDF" button on the converter. Select multiple high-quality JPGs, and the tool will combine them into a single, high-quality PDF document without degrading the original image resolution.</p>
+                    <h3>Will the text in the JPG be selectable?</h3>
+                    <p>No — each JPG is a picture of the page. Use OCR if you need editable text.</p>
                 </div>
                 <div class="faq-item">
-                    <h3>Do I need a PDF to JPG converter download?</h3>
-                    <p>No. You do not need to download or install any desktop software. The entire conversion engine runs securely inside your web browser (Chrome, Safari, Edge, Firefox).</p>
+                    <h3>Is my PDF uploaded to a server?</h3>
+                    <p>No. The PDF is rendered by JavaScript in your browser. The libraries the page needs are downloaded, but your document stays on your device.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I convert several PDFs at once?</h3>
+                    <p>One PDF at a time in PDF-to-JPG mode. In JPG-to-PDF mode you can combine many images into a single PDF.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Custom Script for PDF/JPG specific logic -->
+<!-- Custom Script for PDF/JPG specific logic -->
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             let currentMode = 'pdf-to-jpg';
@@ -304,7 +362,7 @@
                     convertBtnText.textContent = 'Convert to JPG';
                     qualitySelect.parentElement.style.display = 'block';
                 } else {
-                    fileInput.setAttribute('accept', '.jpg,.jpeg,.png,.webp,.heic');
+                    fileInput.setAttribute('accept', '.jpg,.jpeg,.png,.webp');
                     uploadTitle.textContent = 'Drag & Drop Images here';
                     uploadSubtitle.textContent = 'Combines multiple images into a high-quality PDF';
                     convertBtnText.textContent = 'Combine to PDF';
@@ -373,7 +431,7 @@
                 try {
                     const arrayBuffer = await file.arrayBuffer();
                     const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
-                    const scale = parseFloat(qualitySelect.value) || 3.125; // 3.125 is roughly 300 DPI (72 * 4.16 approx)
+                    const scale = parseFloat(qualitySelect.value) || 4.167; // PDF points are 1/72 inch, so scale = DPI / 72
                     
                     for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
                         progressFill.style.width = `${(pageNum / pdf.numPages) * 100}%`;
@@ -398,7 +456,7 @@
                         });
                     }
                 } catch (e) {
-                    alert('Error processing PDF: ' + e.message);
+                    alert('Error processing PDF: ' + e.message + ' Password-protected PDFs cannot be opened here.');
                 }
             }
 
@@ -507,6 +565,7 @@
             });
         });
     </script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

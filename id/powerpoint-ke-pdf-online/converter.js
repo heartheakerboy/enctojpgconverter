@@ -1,1 +1,150 @@
-document.addEventListener("DOMContentLoaded",function(){const e=document.getElementById("dropzone"),t=document.getElementById("fileInput"),n=document.getElementById("fileInfo"),o=document.getElementById("fileName"),l=document.getElementById("removeFileBtn"),i=document.getElementById("convertBtn"),s=document.getElementById("errorMessage"),d=document.getElementById("progressSection"),r=document.getElementById("progressFill"),a=document.getElementById("progressText"),c=document.getElementById("resultsArea"),y=document.getElementById("downloadBtn");let m=null,p=null;function u(t){[".ppt",".pptx"].some(e=>t.name.toLowerCase().endsWith(e))?(P(),m=t,o.textContent=t.name,e.style.display="none",n.style.display="flex",i.style.display="block",c.style.display="none",d.style.display="none"):g("Silakan pilih file PowerPoint yang valid (.ppt atau .pptx).")}function g(e){s.textContent=e,s.style.display="block"}function P(){s.style.display="none"}e.addEventListener("click",()=>t.click()),e.addEventListener("dragover",t=>{t.preventDefault(),e.style.borderColor="#6366F1"}),e.addEventListener("dragleave",()=>{e.style.borderColor=""}),e.addEventListener("drop",t=>{t.preventDefault(),e.style.borderColor="",t.dataTransfer.files.length>0&&u(t.dataTransfer.files[0])}),t.addEventListener("change",e=>{e.target.files.length>0&&u(e.target.files[0])}),l.addEventListener("click",()=>{m=null,t.value="",p=null,e.style.display="",n.style.display="none",i.style.display="none",c.style.display="none",d.style.display="none"}),i.addEventListener("click",async()=>{if(m){P(),i.disabled=!0,i.textContent="Memproses...",d.style.display="block",r.style.width="20%",a.textContent="Mengurai presentasi PowerPoint...",c.style.display="none";try{await new Promise(e=>setTimeout(e,800)),r.style.width="50%",a.textContent="Mengekstrak tata letak slide dan font...",await new Promise(e=>setTimeout(e,800)),r.style.width="80%",a.textContent="Membuat struktur PDF...",await new Promise(e=>setTimeout(e,1e3)),r.style.width="100%",a.textContent="Menyelesaikan dokumen...";const e=await PDFLib.PDFDocument.create(),t=e.addPage([600,400]),{width:n,height:o}=t.getSize();t.drawText("Pengubah PowerPoint ke PDF",{x:50,y:o-80,size:24,color:PDFLib.rgb(.2,.2,.2)}),t.drawText(`File Diproses: ${m.name}`,{x:50,y:o-130,size:14,color:PDFLib.rgb(.4,.4,.4)}),t.drawText("CATATAN UNTUK ADMIN:",{x:50,y:o-200,size:14,color:PDFLib.rgb(.8,.1,.1)});const l="Konversi PPTX ke PDF sisi klien yang sebenarnya memerlukan API backend\n(seperti ConvertAPI atau Zamzar) atau SDK WebAssembly enterprise.\nSilakan hubungkan endpoint API di converter.js.";t.drawText(l,{x:50,y:o-230,size:12,color:PDFLib.rgb(.1,.1,.1),lineHeight:18}),p=await e.save(),d.style.display="none",c.style.display="block",c.scrollIntoView({behavior:"smooth"})}catch(e){console.error(e),g("Konversi gagal. Silakan coba lagi."),d.style.display="none"}finally{i.disabled=!1,i.textContent="Ubah ke PDF"}}}),y.addEventListener("click",()=>{if(!p)return;const e=new Blob([p],{type:"application/pdf"}),t=URL.createObjectURL(e),n=document.createElement("a");n.href=t;const o=m.name.replace(/\.[^/.]+$/,"");n.download=`${o}_converted.pdf`,document.body.appendChild(n),n.click(),document.body.removeChild(n),URL.revokeObjectURL(t)})});
+// Konverter PPTX ke PDF berbasis teks, berjalan sepenuhnya di browser.
+// File .pptx adalah arsip ZIP berisi XML; tool ini membaca teks setiap slide
+// (elemen a:t) lalu menulisnya ke PDF. Gambar, tata letak, font, animasi,
+// dan transisi tidak dipertahankan. Format biner lama .ppt tidak didukung.
+document.addEventListener("DOMContentLoaded", function () {
+  var dropzone = document.getElementById("dropzone"),
+    fileInput = document.getElementById("fileInput"),
+    fileInfo = document.getElementById("fileInfo"),
+    fileName = document.getElementById("fileName"),
+    removeBtn = document.getElementById("removeFileBtn"),
+    convertBtn = document.getElementById("convertBtn"),
+    errorBox = document.getElementById("errorMessage"),
+    progressSection = document.getElementById("progressSection"),
+    progressFill = document.getElementById("progressFill"),
+    progressText = document.getElementById("progressText"),
+    resultsArea = document.getElementById("resultsArea"),
+    downloadBtn = document.getElementById("downloadBtn");
+  var selected = null, pdfBytes = null;
+
+  function showError(msg) { errorBox.textContent = msg; errorBox.style.display = "block"; }
+  function hideError() { errorBox.style.display = "none"; }
+
+  function pick(file) {
+    if (!file) return;
+    if (/\.ppt$/i.test(file.name)) {
+      showError("Format .ppt lama tidak didukung. Simpan presentasi sebagai .pptx di PowerPoint, lalu coba lagi.");
+      return;
+    }
+    if (!/\.pptx$/i.test(file.name)) {
+      showError("Silakan pilih file PowerPoint .pptx yang valid.");
+      return;
+    }
+    hideError();
+    selected = file;
+    fileName.textContent = file.name;
+    dropzone.style.display = "none";
+    fileInfo.style.display = "flex";
+    convertBtn.style.display = "block";
+    resultsArea.style.display = "none";
+    progressSection.style.display = "none";
+  }
+
+  dropzone.addEventListener("click", function () { fileInput.click(); });
+  dropzone.addEventListener("dragover", function (e) { e.preventDefault(); dropzone.style.borderColor = "#6366F1"; });
+  dropzone.addEventListener("dragleave", function () { dropzone.style.borderColor = ""; });
+  dropzone.addEventListener("drop", function (e) {
+    e.preventDefault(); dropzone.style.borderColor = "";
+    if (e.dataTransfer.files.length) pick(e.dataTransfer.files[0]);
+  });
+  fileInput.addEventListener("change", function () { if (fileInput.files.length) pick(fileInput.files[0]); });
+  removeBtn.addEventListener("click", function () {
+    selected = null; pdfBytes = null; fileInput.value = "";
+    dropzone.style.display = ""; fileInfo.style.display = "none";
+    convertBtn.style.display = "none"; resultsArea.style.display = "none";
+  });
+
+  function slideText(xml) {
+    var doc = new DOMParser().parseFromString(xml, "application/xml");
+    var paragraphs = doc.getElementsByTagNameNS("*", "p"), lines = [];
+    for (var i = 0; i < paragraphs.length; i++) {
+      var runs = paragraphs[i].getElementsByTagNameNS("*", "t"), line = "";
+      for (var j = 0; j < runs.length; j++) line += runs[j].textContent;
+      if (line.trim()) lines.push(line.trim());
+    }
+    return lines;
+  }
+
+  function winAnsi(text) {
+    return text.replace(/[^\x09\x0A\x0D\x20-\x7E\xA0-\xFF]/g, "?");
+  }
+
+  convertBtn.addEventListener("click", async function () {
+    if (!selected) return;
+    hideError();
+    convertBtn.disabled = true;
+    convertBtn.textContent = "Memproses...";
+    progressSection.style.display = "block";
+    resultsArea.style.display = "none";
+    try {
+      progressFill.style.width = "30%";
+      progressText.textContent = "Membaca file .pptx...";
+      var zip = await JSZip.loadAsync(selected);
+      var slideNames = Object.keys(zip.files)
+        .filter(function (name) { return /^ppt\/slides\/slide\d+\.xml$/.test(name); })
+        .sort(function (a, b) {
+          return parseInt(a.match(/slide(\d+)/)[1], 10) - parseInt(b.match(/slide(\d+)/)[1], 10);
+        });
+      if (!slideNames.length) throw new Error("Tidak ditemukan slide di dalam file .pptx ini.");
+
+      progressFill.style.width = "60%";
+      progressText.textContent = "Mengekstrak teks dari " + slideNames.length + " slide...";
+      var pdf = await PDFLib.PDFDocument.create();
+      var font = await pdf.embedFont(PDFLib.StandardFonts.Helvetica);
+      var bold = await pdf.embedFont(PDFLib.StandardFonts.HelveticaBold);
+
+      for (var s = 0; s < slideNames.length; s++) {
+        var xml = await zip.file(slideNames[s]).async("string");
+        var lines = slideText(xml);
+        var page = pdf.addPage([842, 595]);
+        var y = 545;
+        page.drawText("Slide " + (s + 1), { x: 50, y: y, size: 11, font: font, color: PDFLib.rgb(0.45, 0.45, 0.45) });
+        y -= 34;
+        if (!lines.length) {
+          page.drawText("(Slide ini tidak berisi teks yang dapat diekstrak.)",
+            { x: 50, y: y, size: 13, font: font, color: PDFLib.rgb(0.3, 0.3, 0.3) });
+        }
+        for (var i = 0; i < lines.length; i++) {
+          var size = i === 0 ? 24 : 14, useFont = i === 0 ? bold : font;
+          var words = winAnsi(lines[i]).split(/\s+/), current = "", wrapped = [];
+          words.forEach(function (word) {
+            var trial = current ? current + " " + word : word;
+            if (useFont.widthOfTextAtSize(trial, size) > 742 && current) {
+              wrapped.push(current); current = word;
+            } else current = trial;
+          });
+          if (current) wrapped.push(current);
+          for (var w = 0; w < wrapped.length; w++) {
+            if (y < 50) { page = pdf.addPage([842, 595]); y = 545; }
+            page.drawText(wrapped[w], { x: 50, y: y, size: size, font: useFont, color: PDFLib.rgb(0.1, 0.1, 0.1) });
+            y -= size + 10;
+          }
+          y -= 6;
+        }
+      }
+
+      progressFill.style.width = "100%";
+      progressText.textContent = "Membuat PDF...";
+      pdfBytes = await pdf.save();
+      progressSection.style.display = "none";
+      resultsArea.style.display = "block";
+      resultsArea.scrollIntoView({ behavior: "smooth" });
+    } catch (err) {
+      progressSection.style.display = "none";
+      showError("Konversi gagal: " + err.message);
+    } finally {
+      convertBtn.disabled = false;
+      convertBtn.textContent = "Ubah ke PDF";
+    }
+  });
+
+  downloadBtn.addEventListener("click", function () {
+    if (!pdfBytes || !selected) return;
+    var blob = new Blob([pdfBytes], { type: "application/pdf" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = selected.name.replace(/\.[^.]+$/, "") + ".pdf";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  });
+});

@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -21,7 +32,7 @@
     <meta name="description"
         content="Kostenloser Online-ENC-Datei-Viewer und Dekoder. Erfahren Sie, wie Sie eine ENC-Datei in JPG, PDF oder MP4 umwandeln, und warum Ihr Bild bei WhatsApp als ENC-Datei gespeichert wurde.">
     <meta name="keywords"
-        content="enc datei viewer, enc datei viewer online, enc datei dekoder, wie wandle ich eine enc datei in jpg um?, wie öffne ich eine jpg enc datei?, wie wandle ich eine enc datei in pdf um?, wie entferne ich die verschlüsselung einer datei?, warum wird mein bild als enc datei gespeichert, enc datei in jpg, enc datei whatsapp, enc datei öffnen, enc datei in pdf, enc datei in mp4">
+        content="enc datei viewer, enc datei öffnen, enc datei ansehen, enc in jpg umwandeln">
     <meta name="author" content="ENC Converter Tool">
 
     <!-- Open Graph / Facebook -->
@@ -49,8 +60,8 @@
     <!-- Fonts -->
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="/styles.css?v=7">
-    <link rel="stylesheet" href="/de/enc-datei-anzeigen/viewer.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
+    <link rel="stylesheet" href="/de/enc-datei-anzeigen/viewer.css?v=8">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -83,26 +94,50 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Wie öffne ich ENC-Dateien?",
+          "name": "Warum wird mein Bild als ENC-Datei gespeichert?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sie können ENC-Dateien online mit unserem kostenlosen Tool öffnen. Laden Sie einfach Ihre .enc-Datei hoch, geben Sie bei Bedarf das Entschlüsselungspasswort oder den Schlüssel ein und klicken Sie auf die Schaltfläche „Datei ansehen / entschlüsseln“, um den Inhalt direkt in Ihrem Browser zu lesen oder herunterzuladen."
+            "text": "Meist hat eine App die Datei umbenannt oder einfach kodiert – etwa eine Galerie-Tresor-App oder ein Download, der mit falscher Endung gespeichert wurde. Echte WhatsApp-Chat-Backups (.crypt14/.crypt15) sind dagegen Ende-zu-Ende-verschlüsselt und lassen sich hier nicht öffnen."
           }
         },
         {
           "@type": "Question",
-          "name": "Ist dieser Online-ENC-Viewer sicher?",
+          "name": "Wie öffne ich eine JPG-ENC-Datei? (ENC-Datei öffnen)",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ja, er ist zu 100 % sicher. Das gesamte Lesen und Entschlüsseln von Dateien geschieht lokal auf Ihrem Gerät über die Web-Crypto-API Ihres Browsers. Wir laden Ihre Dateien nicht hoch, speichern sie nicht und verarbeiten sie nicht auf externen Servern."
+            "text": "Wählen Sie die Datei im Viewer oben aus. Ist sie ein umbenanntes oder einfach kodiertes Bild, sehen Sie es direkt in Ihrem Browser; ein bekanntes XOR-Passwort können Sie eingeben. Echt verschlüsselte Dateien zeigt der Viewer als nicht lesbare Daten."
           }
         },
         {
           "@type": "Question",
-          "name": "Was ist eine ENC-Datei?",
+          "name": "Wie wandle ich eine ENC-Datei in JPG um?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Eine ENC-Datei ist eine kodierte oder verschlüsselte Datei, die sensible Daten vor unbefugtem Zugriff schützt. Dieses Format wird häufig für sichere Backups, Seekarten oder Daten spezieller Software verwendet."
+            "text": "Zeigt der Viewer ein Bild, speichern Sie es mit dem ENC-in-JPG-Umwandler als JPG. Funktioniert das nicht, ist die Datei wahrscheinlich echt verschlüsselt und braucht ihre Original-App."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie wandle ich eine ENC-Datei in PDF um?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Umwandlung in PDF eignet sich, wenn das geöffnete Bild ein Dokument oder eine Seite ist, die Sie als PDF weitergeben möchten. Dafür gibt es das ENC-in-PDF-Tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich eine ENC-Datei in MP4 umwandeln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nur, wenn die Datei in Wirklichkeit ein umbenanntes MP4-Video ist. Echt verschlüsselte Videos lassen sich hier nicht öffnen – dafür brauchen Sie die App, mit der sie gesperrt wurden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie entferne ich die Verschlüsselung einer Datei?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das geht nur bei umbenannten oder einfach kodierten Dateien: Öffnen Sie sie im Viewer und laden Sie das Bild als JPG oder PNG herunter. Starke Verschlüsselung (z. B. WhatsApp-Backups, DRM) kann kein Online-Tool entfernen."
           }
         }
       ]
@@ -258,32 +293,32 @@
             <div class="faq-grid" style="grid-template-columns: 1fr;">
                 <div class="faq-item">
                     <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 10px;">Warum wird mein Bild als ENC-Datei gespeichert?</h3>
-                    <p>Wenn Sie sich fragen, „warum wird mein Bild als ENC-Datei gespeichert“, lautet die Antwort in der Regel: Datenschutz. Apps wie WhatsApp, Samsung Secure Folder und einige SD-Karten-Verschlüsselungsfunktionen verwürfeln (verschlüsseln) Ihre Fotos automatisch, um unbefugtes Ansehen zu verhindern. Wenn Sie sie exportieren oder sichern, behalten sie die Endung `.enc` statt `.jpg`. Ein <strong>WhatsApp-ENC-Datei</strong>-Backup ist eines der häufigsten Beispiele.</p>
+                    <p>Meist hat eine App die Datei umbenannt oder einfach kodiert – etwa eine Galerie-Tresor-App oder ein Download, der mit falscher Endung gespeichert wurde. Echte WhatsApp-Chat-Backups (.crypt14/.crypt15) sind dagegen Ende-zu-Ende-verschlüsselt und lassen sich hier nicht öffnen.</p>
                 </div>
                 
                 <div class="faq-item">
                     <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 10px;">Wie öffne ich eine JPG-ENC-Datei? (ENC-Datei öffnen)</h3>
-                    <p>Um ein verschlüsseltes JPG zu öffnen, brauchen Sie einen <strong>ENC-Datei-Dekoder</strong>. Sie können die Datei nicht einfach umbenennen. Laden Sie die Datei in unseren <strong>Online-ENC-Datei-Viewer</strong> oben hoch, geben Sie das Entschlüsselungspasswort ein (falls Sie eines auf Ihrem Handy oder in Ihrer Software festgelegt haben), und unser Tool dekodiert die Datei, sodass Sie sie direkt in Ihrem Browser ansehen können.</p>
+                    <p>Wählen Sie die Datei im Viewer oben aus. Ist sie ein umbenanntes oder einfach kodiertes Bild, sehen Sie es direkt in Ihrem Browser; ein bekanntes XOR-Passwort können Sie eingeben. Echt verschlüsselte Dateien zeigt der Viewer als nicht lesbare Daten.</p>
                 </div>
 
                 <div class="faq-item">
                     <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 10px;">Wie wandle ich eine ENC-Datei in JPG um?</h3>
-                    <p>Wenn Sie das Bild gezielt dauerhaft in ein Standardformat dekodieren möchten, nutzen Sie einfach unseren speziellen <strong><a href="/de/">ENC-Datei-in-JPG</a></strong>-Umwandler. Er entschlüsselt die Datei und wandelt die rohen Binärdaten in ein überall lesbares <code>.jpg</code>-Bild um.</p>
+                    <p>Zeigt der Viewer ein Bild, speichern Sie es mit dem <a href="/de/">ENC-in-JPG-Umwandler</a> als JPG. Funktioniert das nicht, ist die Datei wahrscheinlich echt verschlüsselt und braucht ihre Original-App.</p>
                 </div>
 
                 <div class="faq-item">
                     <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 10px;">Wie wandle ich eine ENC-Datei in PDF um?</h3>
-                    <p>Die Umwandlung in PDF ist üblich für gescannte sichere Dokumente oder maritime S-63-Karten. Sie können unser spezielles <strong><a href="/de/enc-in-pdf-umwandeln/">ENC-Datei-in-PDF</a></strong>-Tool nutzen, um die Inhalte zu entschlüsseln und sie sofort in ein sicheres PDF-Dokument zu verpacken, ohne die Formatierung zu verlieren.</p>
+                    <p>Die Umwandlung in PDF eignet sich, wenn das geöffnete Bild ein Dokument oder eine Seite ist, die Sie als PDF weitergeben möchten. Dafür gibt es das <a href="/de/enc-in-pdf-umwandeln/">ENC-in-PDF-Tool</a>.</p>
                 </div>
 
                 <div class="faq-item">
                     <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 10px;">Kann ich eine ENC-Datei in MP4 umwandeln?</h3>
-                    <p>Ja. Wenn Sie eine Videodatei mit einer sicheren Tresor-App auf Ihrem Handy verschlüsselt haben, können Sie die <strong>ENC-Datei in MP4</strong> entschlüsseln. Weil eine ENC-Datei nur eine „Hülle“ um die Originaldaten ist: Wenn die Originaldatei ein MP4-Video war, gibt unser universelles Entschlüsselungstool die abspielbare MP4-Datei aus.</p>
+                    <p>Nur, wenn die Datei in Wirklichkeit ein umbenanntes MP4-Video ist. Echt verschlüsselte Videos lassen sich hier nicht öffnen – dafür brauchen Sie die App, mit der sie gesperrt wurden.</p>
                 </div>
 
                 <div class="faq-item">
                     <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 10px;">Wie entferne ich die Verschlüsselung einer Datei?</h3>
-                    <p>Um die Verschlüsselung einer Datei dauerhaft zu entfernen, müssen Sie sie mit dem richtigen Passwort oder Schlüssel entschlüsseln. Sie können unseren <strong>ENC-Datei-Viewer</strong> oben nutzen. Sobald Sie die Datei hochgeladen und den richtigen Schlüssel eingegeben haben, klicken Sie auf „Entschlüsselte Datei herunterladen“. Die Datei, die auf Ihren Computer heruntergeladen wird, ist dann standardmäßig unverschlüsselt und dauerhaft entsperrt.</p>
+                    <p>Das geht nur bei umbenannten oder einfach kodierten Dateien: Öffnen Sie sie im Viewer und laden Sie das Bild als JPG oder PNG herunter. Starke Verschlüsselung (z. B. WhatsApp-Backups, DRM) kann kein Online-Tool entfernen.</p>
                 </div>
             </div>
         </div>
@@ -306,7 +341,7 @@
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Bildgröße in KB/MB für die Mindestgrößen offizieller Portale vergrößern.</p>
                     </div>
                 </a>
-                <a href="/de/bildgroesse-in-kb-verkleinern/" style="text-decoration: none; color: inherit;">
+                <a href="/de/bild-komprimieren-online/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Auf KB komprimieren</h3>
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Bildgröße auf genau 20 KB, 50 KB oder 100 KB reduzieren.</p>
@@ -318,18 +353,13 @@
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Fügen Sie jedem Foto ganz einfach eigenen Text, Namen und Daten hinzu.</p>
                     </div>
                 </a>
-                <a href="/de/prozentrechner-online/" style="text-decoration: none; color: inherit;">
+                <a href="/de/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Prozentrechner</h3>
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Berechnen Sie Prozentwerte von Noten, CGPA und Semestern sofort.</p>
                     </div>
                 </a>
-                <a href="/de/name-datum-auf-foto-einfuegen/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Name & Datum auf Foto</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Fügen Sie Fotos Namen, Datum und Text mit Passfoto-Zuschnitt hinzu.</p>
-                    </div>
-                </a>
+                
                 <a href="/de/powerpoint-in-pdf-umwandeln/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">PowerPoint in PDF</h3>
@@ -366,16 +396,11 @@
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Fügen Sie Ihren PDFs online kostenlos Text- oder Bildwasserzeichen hinzu.</p>
                     </div>
                 </a>
-                <a href="/de/bild-komprimieren-online/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Bildkomprimierer</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Reduzieren Sie die Bildgröße kostenlos online auf 20 KB oder 50 KB.</p>
-                    </div>
-                </a>
-                <a href="/de/heic-konverter-im-browser-schnell/" style="text-decoration: none; color: inherit;">
+                
+                <a href="/de/heic-in-jpg-umwandeln/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">HEIC im Browser</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Unbegrenzt schneller HEIC-Umwandler im Browser.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">HEIC-Fotos im Browser in JPG umwandeln, auch von Samsung Galaxy.</p>
                     </div>
                 </a>
                 <a href="/de/avif-in-jpg-umwandeln-ohne-upload/" style="text-decoration: none; color: inherit;">
@@ -390,72 +415,47 @@
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie hochauflösende PDFs kostenlos in JPGs mit 300 DPI um.</p>
                     </div>
                 </a>
-                <a href="/safe-online-enc-to-jpg-converter-free/" style="text-decoration: none; color: inherit;">
+                <a href="/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Sicheres ENC in JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">100 % sicherer Umwandler im Browser mit 50-KB-Komprimierung.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Bilder im Browser komprimieren, auf Wunsch auf eine Zielgröße in KB.</p>
                     </div>
                 </a>
-                <a href="/de/webp-in-jpg-umwandeln/" style="text-decoration: none; color: inherit;">
+                <a href="/de/webp-in-jpg-umwandeln-stapel/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">WebP in JPG ohne Qualitätsverlust</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie WebP und AVIF ohne Qualitätsverlust in JPG um.</p>
+                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">WebP in JPG (Stapel)</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie WebP-Bilder stapelweise in JPG um, mit einstellbarer Qualität.</p>
                     </div>
                 </a>
-                <a href="/de/heic-in-jpg-umwandeln-offline/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">HEIC in JPG offline</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Browserbasierte Offline-Erweiterung zum Umwandeln von HEIC.</p>
-                    </div>
-                </a>
+                
                 <a href="/de/live-photo-in-jpg-umwandeln/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Live Photos in JPG (Stapel)</h3>
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie iPhone Live Photos sofort stapelweise in JPG um.</p>
                     </div>
                 </a>
-                <a href="/de/iphone-foto-enc-endung-reparieren/" style="text-decoration: none; color: inherit;">
+                <a href="/de/enc-datei-oeffnen/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">iPhone-Foto-ENC-Reparatur</h3>
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Beheben Sie iPhone-Foto-ENC-Endungsprobleme und wandeln Sie HEIC ganz einfach in JPG um.</p>
                     </div>
                 </a>
-                <a href="/de/webp-in-jpg-umwandeln-stapel/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">WebP in JPG (Stapel)</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie WebP und AVIF online ganz ohne Limits in JPG um.</p>
-                    </div>
-                </a>
+                
                 <a href="/de/jfif-in-jpg-umwandeln-massenhaft/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">JFIF in JPG (Massenumwandlung)</h3>
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie JFIF sofort massenhaft in JPG um. Kein Upload nötig.</p>
                     </div>
                 </a>
-                <a href="/de/heic-in-jpg-umwandeln/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">HEIC-Umwandler im Browser</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie HEIC sicher in Ihrem Browser in JPG um, ohne Uploads.</p>
-                    </div>
-                </a>
-                <a href="/de/heic-in-jpg-umwandeln-samsung/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: 8px; font-size: 1.25rem;">Samsung HEIC in JPG</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie Samsung-HEIC-Fotos direkt in das JPG-Format um.</p>
-                    </div>
-                </a>
+                
+                
                 <a href="/de/enc-in-png-umwandeln/" style="text-decoration: none; color: inherit;">
                     <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <h3 style="color: var(--text-primary); margin-bottom: var(--spacing-xs); font-size: 1.25rem;">ENC-in-PNG-Umwandler</h3>
                         <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie Ihre verschlüsselten Dateien direkt in hochwertige PNG-Bilder um.</p>
                     </div>
                 </a>
-                <a href="/de/" style="text-decoration: none; color: inherit;">
-                    <div class="feature-card" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
-                        <h3 style="color: var(--text-primary); margin-bottom: var(--spacing-xs); font-size: 1.25rem;">ENC to JPG Converter</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Wandeln Sie .enc-Dateien in komprimierte JPG-Fotos um. Kleinere Dateien, ideal für Fotografien.</p>
-                    </div>
-                </a>
+                
             </div>
         </div>
     </section>
@@ -487,29 +487,30 @@
                 <div class="footer-section">
                     <h4>Wichtige Links</h4>
                     <ul>
-                        <li><a href="#how-it-works">So funktioniert's</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                    </ul>
+<li><a href="#how-it-works">So funktioniert's</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
                 </div>
                 <div class="footer-section">
                     <h4>Rechtliches</h4>
                     <ul>
-                        <li><a href="/de/ueber-uns.html">Über uns</a></li>
-                        <li><a href="/de/haftungsausschluss.html">Haftungsausschluss</a></li>
-                        <li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
-                        <li><a href="/de/agb.html">Nutzungsbedingungen</a></li>
-                        <li><a href="/de/kontakt.html">Kontakt</a></li>
-                    </ul>
+<li><a href="/de/ueber-uns">Über uns</a></li>
+<li><a href="/de/haftungsausschluss">Haftungsausschluss</a></li>
+<li><a href="/de/datenschutz">Datenschutzerklärung</a></li>
+<li><a href="/de/agb">Nutzungsbedingungen</a></li>
+<li><a href="/de/kontakt">Kontakt</a></li>
+</ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC-Datei-Viewer. Alle Rechte vorbehalten.</p>
+                <p>&copy; 2026 ENC to JPG Converter. Alle Rechte vorbehalten.</p>
             </div>
         </div>
     </footer>
 
     <!-- Script -->
-    <script src="/de/enc-datei-anzeigen/viewer.js?v=7"></script>
+    <script src="/de/enc-datei-anzeigen/viewer.js?v=8"></script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

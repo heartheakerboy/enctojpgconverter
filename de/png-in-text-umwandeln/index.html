@@ -2,6 +2,17 @@
 <html lang="de">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -50,7 +61,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -72,28 +83,72 @@
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Kann ich Text aus einem Bild online kostenlos extrahieren?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ja. Mit unserem clientseitigen OCR-Tool können Sie jedes PNG oder JPG hochladen und den Text sofort komplett kostenlos extrahieren, ohne versteckte Abogebühren."
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann ich Text aus einem Bild online kostenlos extrahieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Mit unserem clientseitigen OCR-Tool können Sie jedes PNG oder JPG hochladen und den Text sofort komplett kostenlos extrahieren, ohne versteckte Abogebühren."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es ein Limit, wie viele Bilder ich umwandeln kann?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Da die Verarbeitung lokal auf der CPU Ihres Geräts erfolgt, begrenzt unser kostenloses Tool zum Umwandeln von Bild in Text ohne Limit Ihre Nutzung nicht und schränkt Sie nicht mit täglichen Serverlimits ein."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie kopiere ich Text aus einem Bild auf dem iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie können die integrierte “Live Text”-Funktion in der iOS-Fotos-App nutzen oder einfach Safari öffnen, unser kostenloses Web-Tool aufrufen und das Foto direkt aus Ihrer Kamerarolle hochladen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist es sicher, vertrauliche Dokumente für OCR hochzuladen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es ist sicher, wenn Sie ein clientseitiges Tool wie unseres nutzen. Die OCR-Verarbeitung erfolgt vollständig im lokalen Speicher Ihres Browsers. Ihre Bilder werden niemals auf unsere Server hochgeladen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann das Tool Handschrift erkennen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unsere OCR-Engine ist für gedruckten Text optimiert. Sie kann saubere Blockschrift erkennen, hat aber Schwierigkeiten mit Schreibschrift oder unordentlichen Notizen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Spielt das Bildformat bei der Textextraktion eine Rolle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. PNG ist das beste Format, weil es verlustfrei ist und die scharfen Kanten von Text erhält. JPG wendet eine Komprimierung an, die die Kanten von Buchstaben verwischen und die OCR-Genauigkeit leicht verringern kann."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich den extrahierten Text übersetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unser Tool konzentriert sich zwar rein auf die Extraktion, aber sobald Sie auf “In die Zwischenablage kopieren” klicken, können Sie den Text sofort in Google Translate oder eine andere Übersetzungssoftware einfügen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert dieses Tool auf Mac und Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Da es eine Webanwendung auf Basis von HTML5 und JavaScript ist, läuft es auf jedem Betriebssystem einwandfrei, einschließlich Windows, macOS, Linux, iOS und Android."
+          }
         }
-      }, {
-        "@type": "Question",
-        "name": "Ist es sicher, vertrauliche Dokumente für OCR hochzuladen?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ja, wenn Sie ein clientseitiges Tool wie unseres nutzen. Die OCR-Verarbeitung erfolgt vollständig im lokalen Speicher Ihres Browsers. Ihre Bilder werden niemals auf unsere Server hochgeladen."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Wie kopiere ich Text aus einem Bild auf dem iPhone?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Nutzen Sie die integrierte Live-Text-Funktion in der Fotos-App ab iOS 15 oder öffnen Sie Safari, rufen Sie unser kostenloses Web-Tool auf und laden Sie das Foto direkt aus Ihrer Kamerarolle hoch, um genauere Ergebnisse zu erhalten."
-        }
-      }]
+      ]
     }
     </script>
 </head>
@@ -117,7 +172,7 @@
                             </linearGradient>
                         </defs>
                     </svg>
-                    <span>ENC Umwandler Tools</span>
+                    <span>ENC to JPG Converter</span>
                 </a>
                 <input type="checkbox" id="navToggle" class="nav-toggle-input"><label for="navToggle" class="nav-toggle" aria-label="Menü">&#9776;</label>
                 <nav class="nav">
@@ -383,37 +438,38 @@
                                 </linearGradient>
                             </defs>
                         </svg>
-                        <span>ENC Umwandler Tools</span>
+                        <span>ENC to JPG Converter</span>
                     </a>
                     <p>Ihre Privatsphäre zählt. Wandeln Sie Dateien um, entschlüsseln und optimieren Sie sie sicher – ohne dass Ihre Daten jemals hochgeladen werden.</p>
                 </div>
                 <div class="footer-section">
                     <h4>Wichtige Links</h4>
                     <ul>
-                        <li><a href="#article">OCR-Anleitung</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                    </ul>
+<li><a href="#article">OCR-Anleitung</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
                 </div>
                 <div class="footer-section">
                     <h4>Rechtliches</h4>
                     <ul>
-                        <li><a href="/de/ueber-uns.html">Über uns</a></li>
-                        <li><a href="/de/haftungsausschluss.html">Haftungsausschluss</a></li>
-                        <li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
-                        <li><a href="/de/agb.html">Nutzungsbedingungen</a></li>
-                        <li><a href="/de/kontakt.html">Kontakt</a></li>
-                    </ul>
+<li><a href="/de/ueber-uns">Über uns</a></li>
+<li><a href="/de/haftungsausschluss">Haftungsausschluss</a></li>
+<li><a href="/de/datenschutz">Datenschutzerklärung</a></li>
+<li><a href="/de/agb">Nutzungsbedingungen</a></li>
+<li><a href="/de/kontakt">Kontakt</a></li>
+</ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC Umwandler Tools. Alle Rechte vorbehalten.</p>
+                <p>&copy; 2026 ENC to JPG Converter. Alle Rechte vorbehalten.</p>
             </div>
         </div>
     </footer>
 
     <!-- Tesseract.js OCR Library (Client-Side) -->
     <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
-    <script src="/de/png-in-text-umwandeln/ocr.js?v=7"></script>
+    <script src="/de/png-in-text-umwandeln/ocr.js?v=8"></script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

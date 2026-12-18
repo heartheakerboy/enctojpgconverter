@@ -2,6 +2,17 @@
 <html lang="de">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -50,7 +61,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -72,28 +83,40 @@
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Wie vergrößere ich kostenlos online die Bildgröße in KB?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Laden Sie Ihr Bild in unser Tool hoch, wählen Sie “Dateigewicht erhöhen” (erhöht die JPG-Qualität oder wechselt zu PNG) und wählen Sie bei Bedarf einen Skalierungsfaktor, um die Abmessungen sicher zu vergrößern. Klicken Sie auf “Anwenden” und laden Sie die größere Datei herunter."
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie vergrößere ich kostenlos online die Bildgröße in KB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laden Sie Ihr Bild oben hoch, wählen Sie “In verlustfreies PNG umwandeln” oder “Auflösung skalieren” und klicken Sie auf die Verarbeiten-Schaltfläche. Ihre neue Datei ist sofort schwerer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verdirbt das Vergrößern die Fotoqualität?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Das Vergrößern der Dateigröße erhält entweder exakt die visuelle Qualität (durch Änderung der Kodierung) oder verbessert sie durch Hochskalieren leicht. Das Bild wird nicht verpixelt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich die Bildgröße in MB vergrößern?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Wenn Sie eine Datei über 1 MB oder 2 MB brauchen, wählen Sie die Option “Auflösung auf 200 % skalieren”. Dadurch vervielfacht sich die Gesamtpixelzahl und die MB-Größe steigt drastisch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum würde eine Website meine kleine Datei ablehnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Viele offizielle Portale legen Mindestgrenzen fest (z. B. min. 100 KB), damit Bewerber hochwertige, lesbare Dokumente statt winziger Vorschaubilder hochladen."
+          }
         }
-      }, {
-        "@type": "Question",
-        "name": "Kann ich die Bildgröße in MB vergrößern?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ja. Wenn eine Anwendung mindestens 2 MB verlangt, können Sie mit unseren Skalierungs- und Formatoptionen ein 500-KB-Foto problemlos über die 2-MB-Schwelle bringen."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Verdirbt das Erhöhen der KB-Größe das Bild?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Nein. Das Vergrößern der Dateigröße erhält entweder exakt die gleiche visuelle Qualität (durch Speichern in einem verlustfreien Format wie PNG) oder verbessert die Auflösung durch Interpolation leicht. Es sieht niemals schlechter aus als das Original."
-        }
-      }]
+      ]
     }
     </script>
 </head>
@@ -117,7 +140,7 @@
                             </linearGradient>
                         </defs>
                     </svg>
-                    <span>ENC Converter Tools</span>
+                    <span>ENC to JPG Converter</span>
                 </a>
                 <input type="checkbox" id="navToggle" class="nav-toggle-input"><label for="navToggle" class="nav-toggle" aria-label="Menü">&#9776;</label>
                 <nav class="nav">
@@ -348,35 +371,36 @@
                                 </linearGradient>
                             </defs>
                         </svg>
-                        <span>ENC Converter Tools</span>
+                        <span>ENC to JPG Converter</span>
                     </a>
                     <p>Ihre Privatsphäre zählt. Wandeln Sie Dateien um, entschlüsseln und optimieren Sie sie sicher – ohne dass Ihre Daten jemals hochgeladen werden.</p>
                 </div>
                 <div class="footer-section">
                     <h4>Wichtige Links</h4>
                     <ul>
-                        <li><a href="#article">So vergrößern Sie KB</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                    </ul>
+<li><a href="#article">So vergrößern Sie KB</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
                 </div>
                 <div class="footer-section">
                     <h4>Rechtliches</h4>
                     <ul>
-                        <li><a href="/de/ueber-uns.html">Über uns</a></li>
-                        <li><a href="/de/haftungsausschluss.html">Haftungsausschluss</a></li>
-                        <li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
-                        <li><a href="/de/agb.html">Nutzungsbedingungen</a></li>
-                        <li><a href="/de/kontakt.html">Kontakt</a></li>
-                    </ul>
+<li><a href="/de/ueber-uns">Über uns</a></li>
+<li><a href="/de/haftungsausschluss">Haftungsausschluss</a></li>
+<li><a href="/de/datenschutz">Datenschutzerklärung</a></li>
+<li><a href="/de/agb">Nutzungsbedingungen</a></li>
+<li><a href="/de/kontakt">Kontakt</a></li>
+</ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC Converter Tools. Alle Rechte vorbehalten.</p>
+                <p>&copy; 2026 ENC to JPG Converter. Alle Rechte vorbehalten.</p>
             </div>
         </div>
     </footer>
 
-    <script src="/de/bildgroesse-in-kb-vergroessern/increaser.js?v=7"></script>
+    <script src="/de/bildgroesse-in-kb-vergroessern/increaser.js?v=8"></script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

@@ -2,6 +2,17 @@
 <html lang="id">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -17,28 +28,24 @@
     <link rel="alternate" hreflang="de" href="https://enctojpgconverter.com/de/html-datei-oeffnen-online/">
     <link rel="alternate" hreflang="x-default" href="https://enctojpgconverter.com/html-file-opener-online/">
     <!-- Primary Meta Tags -->
-    <title>Pembuka File HTML Online - Tool Gratis Halaman Web ke PDF</title>
-    <meta name="title" content="Pembuka File HTML Online - Tool Gratis Halaman Web ke PDF">
-    <meta name="description"
-        content="Buka, lihat, dan edit file HTML online secara gratis. Ubah HTML ke PDF atau gambar JPG secara instan menggunakan penampil sisi klien kami yang aman.">
-    <meta name="keywords"
-        content="pembuka file html online, pembuka file html online gratis, aplikasi pembuka file html, unduh penampil html, pembuka file html gratis, pembuka file html terbaik, penampil html css, buka file html di browser, Pengubah HTML ke PDF Gambar Online, Tool Gratis Halaman Web ke PDF">
+    <title>Pembuka File HTML Online – Lihat, Edit & Ubah ke PDF/JPG</title>
+    <meta name="title" content="Pembuka File HTML Online – Lihat, Edit & Ubah ke PDF/JPG">
+    <meta name="description" content="Buka file HTML, lihat kode sumber dan pratinjaunya berdampingan, edit langsung, lalu unduh sebagai PDF atau JPG. Tanpa upload.">
+    <meta name="keywords" content="pembuka file html, penampil html online, html ke pdf">
     <meta name="author" content="ENC Converter Tool">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="id_ID">
     <meta property="og:url" content="https://enctojpgconverter.com/id/pembuka-file-html-online/">
-    <meta property="og:title" content="Pembuka File HTML Online - Tool Gratis Halaman Web ke PDF">
-    <meta property="og:description"
-        content="Buka, lihat, dan edit file HTML online secara gratis. Ubah HTML ke PDF atau gambar JPG secara instan menggunakan penampil sisi klien kami yang aman.">
+    <meta property="og:title" content="Pembuka File HTML Online – Lihat, Edit & Ubah ke PDF/JPG">
+    <meta property="og:description" content="Buka file HTML, lihat kode sumber dan pratinjaunya berdampingan, edit langsung, lalu unduh sebagai PDF atau JPG. Tanpa upload.">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://enctojpgconverter.com/id/pembuka-file-html-online/">
-    <meta property="twitter:title" content="Pembuka File HTML Online - Tool Gratis Halaman Web ke PDF">
-    <meta property="twitter:description"
-        content="Buka, lihat, dan edit file HTML online secara gratis. Ubah HTML ke PDF atau gambar JPG secara instan menggunakan penampil sisi klien kami yang aman.">
+    <meta property="twitter:title" content="Pembuka File HTML Online – Lihat, Edit & Ubah ke PDF/JPG">
+    <meta property="twitter:description" content="Buka file HTML, lihat kode sumber dan pratinjaunya berdampingan, edit langsung, lalu unduh sebagai PDF atau JPG. Tanpa upload.">
     <meta property="og:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
     <meta property="og:image:width" content="640">
     <meta property="og:image:height" content="640">
@@ -50,7 +57,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -65,29 +72,48 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Penampil dan editor HTML online yang aman. Ubah halaman web yang dirender menjadi PDF atau JPG secara instan langsung di browser Anda."
+      "description": "Penampil dan editor HTML online. Unduh pratinjau halaman sebagai PDF atau JPG langsung di browser Anda."
     }
     </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Bagaimana cara membuka file HTML di browser?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Cukup seret dan letakkan file HTML Anda ke tool online gratis kami. Tool ini akan langsung menampilkan kode sumber sekaligus rendering visual langsung dari halaman tersebut."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Apakah tool ini aman untuk dokumen bisnis rahasia?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Tentu saja. Tool kami memproses HTML sepenuhnya di dalam browser lokal Anda menggunakan JavaScript sisi klien. Data Anda tidak pernah meninggalkan perangkat Anda."
-        }
-      }]
-    }
+      "mainEntity": [
+            {
+                  "@type": "Question",
+                  "name": "Apakah JavaScript di file HTML saya dijalankan?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tidak. Pratinjau memakai iframe sandbox tanpa izin skrip, jadi halaman yang bergantung pada JavaScript dapat tampak tidak lengkap."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Mengapa tampilan pratinjau rusak?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "File mungkin merujuk CSS atau gambar eksternal. Alamat absolut dapat dimuat dari internet, tetapi file terpisah di komputer Anda tidak dapat diakses tool ini."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Apakah hasil PDF berisi teks yang dapat dipilih?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tidak. PDF dan JPG dibuat dari tangkapan gambar pratinjau, jadi teksnya tidak dapat dipilih atau dicari."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Apakah file saya diunggah?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tidak. File dibaca dan dirender di browser Anda. Perhatikan bahwa sumber daya eksternal beralamat absolut di dalam file dapat dimuat browser dari internet."
+                  }
+            }
+      ]
+}
     </script>
 </head>
 
@@ -131,10 +157,10 @@
                     <span class="gradient-text">File HTML</span> Pembuka
                 </h1>
                 <p class="hero-subtitle">
-                    Buka kode sumber HTML, pratinjau halaman web secara instan, dan ubah menjadi PDF atau JPG secara gratis.
+                    Buka kode sumber HTML, pratinjau halamannya, dan unduh pratinjau sebagai PDF atau JPG.
                 </p>
                 <div class="hero-badges">
-                    <span class="badge">🛡️ 100% Aman Tanpa Upload</span>
+                    <span class="badge">🛡️ Tanpa Upload</span>
                     <span class="badge">✨ Konversi HTML ke PDF</span>
                     <span class="badge">⚡ Editor Kode Langsung</span>
                 </div>
@@ -188,7 +214,7 @@
                         Pratinjau Visual
                     </div>
                     <div id="iframeWrapper" style="flex-grow: 1; background: #fff; overflow: hidden;">
-                        <iframe id="htmlPreview" sandbox="allow-same-origin allow-scripts" style="width: 100%; height: 100%; border: none;"></iframe>
+                        <iframe id="htmlPreview" sandbox="allow-same-origin" style="width: 100%; height: 100%; border: none;"></iframe>
                     </div>
                 </div>
             </div>
@@ -202,77 +228,24 @@
             <div class="about-content">
                 <div class="about-card" style="padding: 40px; margin-bottom: 40px; text-align: left;">
                     
-                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Pembuka File HTML Online: Penampil & Pengubah HTML Gratis Terbaik</h2>
-                    <p>Pernahkah Anda mengunduh file yang berakhiran <code>.html</code> atau <code>.htm</code> dan kesulitan melihatnya dengan benar? Mungkin Anda menerima file halaman web mentah dari pengembang, atau Anda menyimpan salinan offline sebuah situs web, dan Anda memerlukan <strong>pembuka file html</strong> yang andal.</p>
-                    <p>Baik Anda memerlukan <strong>pembuka file html online gratis</strong> sederhana untuk melihat kode sumber, <strong>penampil html, css</strong> visual, atau tool canggih untuk mengubah <strong>Pengubah HTML ke PDF Gambar Online</strong> Anda, panduan lengkap ini mencakup semua yang perlu Anda ketahui tentang membuka, mengedit, dan mengubah file HTML.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Apa Itu File HTML?</h2>
-                    <p>HTML adalah singkatan dari HyperText Markup Language. Bahasa ini adalah bahasa standar yang digunakan untuk membuat dan menyusun halaman web di internet. File HTML berisi teks, hyperlink, dan referensi ke gambar dan CSS (Cascading Style Sheets) yang memberi tahu browser web persis cara menampilkan halaman web.</p>
-                    
-                    <h3 style="font-size: 1.4rem; margin-top: 20px; margin-bottom: 10px;">Mengapa Anda Mungkin Membutuhkan Pembuka File HTML?</h3>
-                    <p>Biasanya, jika Anda mengklik dua kali file HTML di komputer Anda, file tersebut akan otomatis <strong>terbuka di browser</strong>. Namun, ada beberapa alasan mengapa Anda mungkin memerlukan <strong>pembuka file html online</strong> khusus:</p>
-                    <ul>
-                        <li><strong>Melihat Kode Sumber:</strong> Anda ingin melihat kode yang mendasarinya, bukan halaman web yang dirender.</li>
-                        <li><strong>CSS/Gambar Hilang:</strong> Saat Anda membuka file HTML lokal, tampilannya mungkin terlihat rusak. Penampil khusus dapat membantu Anda mengisolasi struktur HTML.</li>
-                        <li><strong>Masalah Keamanan:</strong> Membuka file HTML yang tidak dikenal langsung di browser Anda terkadang dapat mengekspos Anda ke JavaScript berbahaya. Menggunakan <strong>pembuka file html gratis</strong> yang terisolasi dan tersandbox menambah lapisan keamanan.</li>
-                        <li><strong>Kebutuhan Konversi:</strong> Anda memerlukan <strong>Tool Gratis Halaman Web ke PDF</strong> untuk mengubah file HTML menjadi dokumen statis yang dapat dibagikan.</li>
-                    </ul>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Memperkenalkan Pembuka & Pengubah File HTML Gratis Kami</h2>
-                    <p>Untuk menyelesaikan semua kebutuhan melihat dan mengubah HTML Anda, kami telah mengembangkan tool online yang canggih dan 100% gratis. Tool ini berfungsi sebagai <strong>pembuka file html online</strong> yang komprehensif dan <strong>Pengubah HTML ke PDF Gambar Online</strong> yang mulus.</p>
-                    
-                    <h3 style="font-size: 1.4rem; margin-top: 20px; margin-bottom: 10px;">Fitur Penampil HTML Kami</h3>
-                    <ul>
-                        <li><strong>Pratinjau Berdampingan:</strong> Lihat kode HTML mentah di sebelah kiri sambil langsung melihat halaman web visual yang dirender di sebelah kanan.</li>
-                        <li><strong>Sandbox yang Aman:</strong> Kode dirender di dalam iframe yang aman, memastikan skrip yang berpotensi berbahaya tidak dapat mengakses data browser Anda.</li>
-                        <li><strong>Pemrosesan Sisi Klien:</strong> File HTML Anda diproses sepenuhnya di dalam memori browser lokal Anda. Tidak ada file yang diunggah ke server kami, sehingga menjamin privasi total.</li>
-                        <li><strong>Konversi Instan:</strong> Ubah halaman web yang dirender menjadi PDF atau gambar JPG berkualitas tinggi secara instan.</li>
-                    </ul>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Cara Menggunakan Pembuka File HTML Online Gratis</h2>
-                    <ul>
-                        <li><strong>Langkah 1: Unggah File Anda</strong> - Seret dan letakkan file .html atau .htm Anda ke area upload.</li>
-                        <li><strong>Langkah 2: Lihat dan Edit</strong> - Tool akan langsung menampilkan kode mentah. Jika Anda mengedit kode di kotak teks, jendela pratinjau visual akan diperbarui secara real-time!</li>
-                        <li><strong>Langkah 3: Ubah ke PDF atau Gambar</strong> - Klik tombol HTML ke PDF atau HTML ke Gambar. Tool akan menangkap rendering visual dan menyimpan file baru langsung ke perangkat Anda.</li>
-                    </ul>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">HTML ke PDF: Mengapa Anda Membutuhkan Tool Gratis Halaman Web ke PDF</h2>
-                    <p>Mengubah HTML ke PDF adalah salah satu fitur yang paling banyak diminta oleh pelajar, peneliti, dan profesional.</p>
-                    <ul>
-                        <li><strong>Mengarsipkan Konten Web:</strong> Mengubah HTML ke PDF menciptakan snapshot permanen dan offline dari halaman persis seperti tampilannya pada hari itu.</li>
-                        <li><strong>Berbagi dengan Mudah:</strong> Pengguna non-teknis sering bingung saat dikirimi file .html. PDF diterima secara universal dan sepenuhnya aman.</li>
-                        <li><strong>Format Cetak:</strong> PDF dirancang untuk dicetak. Saat Anda mengubah HTML ke PDF, tool secara otomatis memberi penomoran halaman pada halaman web.</li>
-                    </ul>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Membuka dan memeriksa file HTML</h2>
+                    <p>Tool ini menampilkan kode sumber file .html/.htm di sebelah kiri dan pratinjau visualnya di sebelah kanan. Mengedit kode memperbarui pratinjau, dan pratinjau dapat diunduh sebagai PDF atau JPG. File dibaca di browser Anda dan tidak diunggah ke server kami.</p>
+                    <ol><li>Pilih file .html atau .htm.</li><li>Periksa kode sumber dan pratinjaunya; edit kode bila perlu.</li><li>Unduh pratinjau sebagai PDF atau JPG.</li></ol>
+                    <p>Pratinjau berjalan dalam iframe sandbox tanpa izin skrip, jadi JavaScript di dalam file tidak dijalankan — halaman yang bergantung pada skrip dapat tampak tidak lengkap. CSS dan gambar eksternal yang dirujuk file mungkin tetap dimuat dari internet jika alamatnya absolut, dan file lokal lain di komputer Anda (CSS/gambar terpisah) tidak dapat dimuat. Hasil PDF/JPG adalah tangkapan gambar pratinjau, bukan dokumen teks yang dapat dipilih, dan halaman yang sangat panjang dapat terpotong.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FAQ Section -->
     <section class="faq" id="faq">
         <div class="container">
             <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
             <div class="faq-grid">
-                <div class="faq-item">
-                    <h3>Apakah ada aplikasi pembuka file HTML gratis untuk ponsel saya?</h3>
-                    <p>Ya, ada beberapa aplikasi yang tersedia, tetapi cara termudah adalah cukup menggunakan pembuka file html online kami. Tool ini bekerja dengan sempurna di browser seluler Anda.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Bagaimana cara membuka file HTML di browser?</h3>
-                    <p>Jika file tidak terbuka otomatis di browser Anda, klik kanan file, pilih "Open With", lalu pilih browser Anda. Atau, seret file ke tool online kami.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Bisakah saya melihat CSS bersama HTML?</h3>
-                    <p>Ya. Penampil html, css kami akan merender CSS inline dengan sempurna. Perlu diingat bahwa jika file HTML merujuk ke file CSS eksternal lokal di komputer Anda, browser mungkin tidak dapat memuatnya karena sandbox keamanan.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Bagaimana cara kerja Pengubah HTML ke PDF Gambar Online?</h3>
-                    <p>Tool kami mengambil pratinjau visual yang dirender dari kode HTML Anda dan menggunakan pustaka JavaScript canggih untuk "mencetak" atau "menangkap layar" tampilan tersebut, lalu menggabungkannya menjadi dokumen PDF atau gambar JPG yang dapat diunduh.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah tool ini aman untuk dokumen bisnis rahasia?</h3>
-                    <p>Tentu saja. Tool kami memproses HTML sepenuhnya di dalam browser lokal Anda. Data Anda tidak pernah meninggalkan perangkat Anda.</p>
-                </div>
+                <div class="faq-item"><h3>Apakah JavaScript di file HTML saya dijalankan?</h3><p>Tidak. Pratinjau memakai iframe sandbox tanpa izin skrip, jadi halaman yang bergantung pada JavaScript dapat tampak tidak lengkap.</p></div>
+                <div class="faq-item"><h3>Mengapa tampilan pratinjau rusak?</h3><p>File mungkin merujuk CSS atau gambar eksternal. Alamat absolut dapat dimuat dari internet, tetapi file terpisah di komputer Anda tidak dapat diakses tool ini.</p></div>
+                <div class="faq-item"><h3>Apakah hasil PDF berisi teks yang dapat dipilih?</h3><p>Tidak. PDF dan JPG dibuat dari tangkapan gambar pratinjau, jadi teksnya tidak dapat dipilih atau dicari.</p></div>
+                <div class="faq-item"><h3>Apakah file saya diunggah?</h3><p>Tidak. File dibaca dan dirender di browser Anda. Perhatikan bahwa sumber daya eksternal beralamat absolut di dalam file dapat dimuat browser dari internet.</p></div>
+
             </div>
         </div>
     </section>
@@ -310,16 +283,16 @@
                 <div class="footer-section">
                     <h4>Hukum</h4>
                     <ul>
-                        <li><a href="/id/tentang-kami.html">Tentang Kami</a></li>
-                        <li><a href="/id/penafian.html">Penafian</a></li>
-                        <li><a href="/id/kebijakan-privasi.html">Kebijakan Privasi</a></li>
-                        <li><a href="/id/syarat-dan-ketentuan.html">Syarat Layanan</a></li>
-                        <li><a href="/id/hubungi-kami.html">Hubungi Kami</a></li>
+                        <li><a href="/id/tentang-kami">Tentang Kami</a></li>
+                        <li><a href="/id/penafian">Penafian</a></li>
+                        <li><a href="/id/kebijakan-privasi">Kebijakan Privasi</a></li>
+                        <li><a href="/id/syarat-dan-ketentuan">Syarat Layanan</a></li>
+                        <li><a href="/id/hubungi-kami">Hubungi Kami</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC Converter Tools. Hak cipta dilindungi.</p>
+                <p>&copy; 2026 Ashok Gupta — ENC to JPG Converter. Hak cipta dilindungi.</p>
             </div>
         </div>
     </footer>
@@ -327,7 +300,8 @@
     <!-- Libraries for PDF and Image Conversion -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-    <script src="/id/pembuka-file-html-online/html-viewer.js?v=7"></script>
+    <script src="/id/pembuka-file-html-online/html-viewer.js?v=8"></script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

@@ -73,29 +73,26 @@
     return out;
   }
 
-  function extractJpeg(arrayBuffer, password) {
+  function extractImage(arrayBuffer, password) {
     var data = new Uint8Array(arrayBuffer);
     if (password) data = xorDecrypt(data, password);
-    // Scan first 1000 bytes for the JPEG signature FF D8 FF
+    // Scan first 1000 bytes for a JPEG (FF D8 FF) or PNG signature,
+    // matching what the main converter can extract.
+    var pngSig = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A];
     var limit = Math.min(data.length - 3, 1000);
     for (var i = 0; i < limit; i++) {
       if (data[i] === 0xFF && data[i + 1] === 0xD8 && data[i + 2] === 0xFF) {
-        return data.slice(i);
+        return { bytes: data.slice(i), mime: 'image/jpeg' };
       }
-    }
-    // Try common header sizes
-    var headers = [0, 16, 32, 64, 128, 256, 512];
-    for (var h = 0; h < headers.length; h++) {
-      var off = headers[h];
-      if (data.length > off + 1 && data[off] === 0xFF && data[off + 1] === 0xD8) {
-        return data.slice(off);
+      if (i + 8 <= data.length && pngSig.every(function (b, k) { return data[i + k] === b; })) {
+        return { bytes: data.slice(i), mime: 'image/png' };
       }
     }
     return null;
   }
 
-  function decodeImage(bytes) {
-    var blob = new Blob([bytes], { type: 'image/jpeg' });
+  function decodeImage(found) {
+    var blob = new Blob([found.bytes], { type: found.mime });
     if (window.createImageBitmap) {
       return createImageBitmap(blob).catch(function () { return decodeViaElement(blob); });
     }
@@ -137,6 +134,7 @@
     var thumb = document.createElement('canvas');
     thumb.width = tw; thumb.height = th;
     var tctx = thumb.getContext('2d');
+    if (mime !== 'image/png') { tctx.fillStyle = '#ffffff'; tctx.fillRect(0, 0, tw, th); }
     tctx.drawImage(currentImage, 0, 0, tw, th);
     var thumbUrl = thumb.toDataURL(mime === 'image/png' ? 'image/png' : mime, q / 100);
     imgEl.src = thumbUrl;
@@ -154,7 +152,9 @@
 
     var full = document.createElement('canvas');
     full.width = currentW; full.height = currentH;
-    full.getContext('2d').drawImage(currentImage, 0, 0);
+    var fctx = full.getContext('2d');
+    if (mime !== 'image/png') { fctx.fillStyle = '#ffffff'; fctx.fillRect(0, 0, currentW, currentH); }
+    fctx.drawImage(currentImage, 0, 0);
     var done = function (blob) {
       if (token !== encodeToken) return; // a newer slider move superseded this
       if (!blob) { showUnavailable(); return; }
@@ -181,9 +181,9 @@
     currentImage = null;
     var pw = passwordInput ? passwordInput.value : '';
     file.arrayBuffer().then(function (buf) {
-      var jpeg = extractJpeg(buf, pw);
-      if (!jpeg) { showUnavailable(); return; }
-      return decodeImage(jpeg);
+      var found = extractImage(buf, pw);
+      if (!found) { showUnavailable(); return; }
+      return decodeImage(found);
     }).then(function (im) {
       if (!im) return;
       currentImage = im;

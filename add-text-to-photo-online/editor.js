@@ -1,1 +1,184 @@
-document.addEventListener("DOMContentLoaded",function(){const e=document.getElementById("dropzone"),t=document.getElementById("fileInput"),n=document.getElementById("editorWorkspace"),d=document.getElementById("errorMessage"),a=document.getElementById("photoCanvas"),o=a.getContext("2d"),l=document.getElementById("nameInput"),r=document.getElementById("dateInput"),s=document.getElementById("customText"),i=document.getElementById("fontSizeSlider"),c=document.getElementById("textColor"),h=document.getElementById("fontFamily"),u=document.getElementById("textPosition"),m=document.getElementById("addShadow"),g=document.getElementById("addBgBar"),f=document.getElementById("downloadBtn"),y=document.getElementById("resetBtn");let v=new Image;function E(t){if(!t.type.startsWith("image/"))return a="Please select a valid image file (PNG, JPG, WEBP).",d.textContent=a,void(d.style.display="block");var a;d.style.display="none";const o=new FileReader;o.onload=t=>{v.onload=()=>{e.style.display="none",n.style.display="grid",p()},v.src=t.target.result},o.readAsDataURL(t)}function p(){if(!v.src)return;a.width=v.width,a.height=v.height,o.drawImage(v,0,0);const e=[],t=l.value.trim(),n=r.value,d=s.value.trim();if(t&&e.push(t),n){const t=new Date(n).toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"});e.push(t)}if(d&&e.push(d),0===e.length)return;const f=a.width/1e3;let y=parseInt(i.value)*Math.max(.5,f);const E=h.value,p=c.value,w=m.checked,B=g.checked,I=u.value,L=1.4*y,x=y;o.font=`bold ${y}px '${E}', sans-serif`;let C,b,T="left";I.includes("center")&&(T="center"),I.includes("right")&&(T="right"),o.textAlign=T,C="left"===T?x:"center"===T?a.width/2:a.width-x;const k=e.length*L;if(b=I.startsWith("top")?x+y:"center"===I?(a.height-k)/2+y:a.height-k-x+y,B){const t=.5*y;let n=0;e.forEach(e=>{const t=o.measureText(e);t.width>n&&(n=t.width)});const d="left"===T?x-t:"center"===T?(a.width-n)/2-t:a.width-x-n-t,l=b-y-t/2,r=n+2*t,s=k+t;o.save(),o.fillStyle="rgba(0, 0, 0, 0.6)",o.beginPath(),function(e,t,n,d,a,o){e.moveTo(t+o,n),e.arcTo(t+d,n,t+d,n+a,o),e.arcTo(t+d,n+a,t,n+a,o),e.arcTo(t,n+a,t,n,o),e.arcTo(t,n,t+d,n,o),e.closePath()}(o,d,l,r,s,8),o.fill(),o.restore()}o.fillStyle=p,e.forEach((e,t)=>{const n=b+t*L;w&&!B&&(o.shadowColor="rgba(0,0,0,0.8)",o.shadowBlur=Math.max(4,.1*y),o.shadowOffsetX=Math.max(2,.05*y),o.shadowOffsetY=Math.max(2,.05*y)),o.fillText(e,C,n)}),o.shadowColor="transparent",o.shadowBlur=0,o.shadowOffsetX=0,o.shadowOffsetY=0}e.addEventListener("click",()=>t.click()),e.addEventListener("dragover",t=>{t.preventDefault(),e.style.borderColor="#6366F1"}),e.addEventListener("dragleave",()=>{e.style.borderColor=""}),e.addEventListener("drop",t=>{t.preventDefault(),e.style.borderColor="",t.dataTransfer.files.length>0&&E(t.dataTransfer.files[0])}),t.addEventListener("change",e=>{e.target.files.length>0&&E(e.target.files[0])}),[l,r,s].forEach(e=>e.addEventListener("input",p)),[i,c,h,u].forEach(e=>e.addEventListener("input",p)),m.addEventListener("change",p),g.addEventListener("change",p),f.addEventListener("click",()=>{if(!v.src)return;const e=document.createElement("a");e.download="photo_with_text.jpg",e.href=a.toDataURL("image/jpeg",.95),document.body.appendChild(e),e.click(),document.body.removeChild(e)}),y.addEventListener("click",()=>{t.value="",l.value="",s.value="",r.value="",n.style.display="none",e.style.display=""})});
+/* Add text / name & date to a photo. Canvas-based, runs locally.
+   Supports: name line, date line, extra text line, font, size, colour,
+   position, shadow, background bar, and centre-crop presets
+   (passport 3.5x4.5, US passport 2x2, square, 4x6). The crop is always
+   centred — there is no drag-to-move crop area. Output is a JPG. */
+document.addEventListener('DOMContentLoaded', function () {
+  var dropzone = document.getElementById('dropzone');
+  var fileInput = document.getElementById('fileInput');
+  var workspace = document.getElementById('editorWorkspace');
+  var errorBox = document.getElementById('errorMessage');
+  var canvas = document.getElementById('photoCanvas');
+  var ctx = canvas.getContext('2d');
+  var nameInput = document.getElementById('nameInput');
+  var dateInput = document.getElementById('dateInput');
+  var customText = document.getElementById('customText');
+  var fontSize = document.getElementById('fontSizeSlider');
+  var textColor = document.getElementById('textColor');
+  var fontFamily = document.getElementById('fontFamily');
+  var textPosition = document.getElementById('textPosition');
+  var addShadow = document.getElementById('addShadow');
+  var addBgBar = document.getElementById('addBgBar');
+  var downloadBtn = document.getElementById('downloadBtn');
+  var resetBtn = document.getElementById('resetBtn');
+  var img = new Image();
+  var loaded = false;
+  var cropRatio = null;
+  var ratios = { none: null, passport: 3.5 / 4.5, uspassport: 1, square: 1, photo46: 4 / 6 };
+
+  function showError(msg) { errorBox.textContent = msg; errorBox.style.display = 'block'; }
+
+  function loadFile(file) {
+    if (!file || file.type.indexOf('image/') !== 0) {
+      showError('Please select a valid image file (PNG, JPG, WEBP).');
+      return;
+    }
+    errorBox.style.display = 'none';
+    var reader = new FileReader();
+    reader.onload = function (e) {
+      img.onload = function () {
+        loaded = true;
+        dropzone.style.display = 'none';
+        workspace.style.display = 'block';
+        draw();
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function draw() {
+    if (!loaded) return;
+    var sx = 0, sy = 0, sw = img.width, sh = img.height;
+    if (cropRatio) {
+      if (img.width / img.height > cropRatio) {
+        sw = Math.round(img.height * cropRatio);
+        sx = Math.round((img.width - sw) / 2);
+      } else {
+        sh = Math.round(img.width / cropRatio);
+        sy = Math.round((img.height - sh) / 2);
+      }
+    }
+    canvas.width = sw;
+    canvas.height = sh;
+    ctx.drawImage(img, sx, sy, sw, sh, 0, 0, sw, sh);
+
+    var lines = [];
+    if (nameInput.value.trim()) lines.push(nameInput.value.trim());
+    if (dateInput.value) {
+      lines.push(new Date(dateInput.value + 'T00:00:00').toLocaleDateString('en-GB', {
+        day: '2-digit', month: '2-digit', year: 'numeric'
+      }));
+    }
+    if (customText.value.trim()) lines.push(customText.value.trim());
+    if (!lines.length) return;
+
+    var size = parseInt(fontSize.value, 10) * Math.max(0.5, sw / 1000);
+    ctx.font = 'bold ' + size + 'px "' + fontFamily.value + '", sans-serif';
+    var pos = textPosition.value;
+    var align = pos.indexOf('left') >= 0 ? 'left' : pos.indexOf('right') >= 0 ? 'right' : 'center';
+    ctx.textAlign = align;
+    var pad = size;
+    var x = align === 'left' ? pad : align === 'right' ? sw - pad : sw / 2;
+    var lineHeight = 1.4 * size;
+    var blockHeight = lines.length * lineHeight;
+    var top = pos.indexOf('top') === 0 ? pad
+      : pos === 'center' ? (sh - blockHeight) / 2
+      : sh - blockHeight - pad;
+
+    if (addBgBar && addBgBar.checked) {
+      var maxW = 0;
+      lines.forEach(function (line) { maxW = Math.max(maxW, ctx.measureText(line).width); });
+      var barPad = 0.5 * size;
+      var barX = align === 'left' ? x - barPad : align === 'right' ? x - maxW - barPad : x - maxW / 2 - barPad;
+      ctx.save();
+      ctx.fillStyle = 'rgba(255,255,255,0.92)';
+      ctx.beginPath();
+      var bx = barX, by = top - barPad / 2, bw = maxW + barPad * 2, bh = blockHeight + barPad, r = 8;
+      ctx.moveTo(bx + r, by);
+      ctx.arcTo(bx + bw, by, bx + bw, by + bh, r);
+      ctx.arcTo(bx + bw, by + bh, bx, by + bh, r);
+      ctx.arcTo(bx, by + bh, bx, by, r);
+      ctx.arcTo(bx, by, bx + bw, by, r);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    ctx.fillStyle = textColor.value;
+    lines.forEach(function (line, i) {
+      if (addShadow.checked && !(addBgBar && addBgBar.checked)) {
+        ctx.shadowColor = 'rgba(0,0,0,0.8)';
+        ctx.shadowBlur = Math.max(4, 0.1 * size);
+        ctx.shadowOffsetX = Math.max(2, 0.05 * size);
+        ctx.shadowOffsetY = Math.max(2, 0.05 * size);
+      }
+      ctx.fillText(line, x, top + size + i * lineHeight);
+    });
+    ctx.shadowColor = 'transparent';
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetX = 0;
+    ctx.shadowOffsetY = 0;
+  }
+
+  dropzone.addEventListener('click', function () { fileInput.click(); });
+  dropzone.addEventListener('dragover', function (e) { e.preventDefault(); dropzone.style.borderColor = '#6366F1'; });
+  dropzone.addEventListener('dragleave', function () { dropzone.style.borderColor = ''; });
+  dropzone.addEventListener('drop', function (e) {
+    e.preventDefault();
+    dropzone.style.borderColor = '';
+    if (e.dataTransfer.files.length) loadFile(e.dataTransfer.files[0]);
+  });
+  fileInput.addEventListener('change', function (e) {
+    if (e.target.files.length) loadFile(e.target.files[0]);
+  });
+  [nameInput, dateInput, customText, fontSize, textColor, fontFamily, textPosition].forEach(function (el) {
+    el.addEventListener('input', draw);
+  });
+  addShadow.addEventListener('change', draw);
+  if (addBgBar) addBgBar.addEventListener('change', draw);
+
+  document.querySelectorAll('.preset-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.preset-btn').forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      cropRatio = ratios[btn.dataset.crop] || null;
+      draw();
+    });
+  });
+
+  var nameDatePreset = document.getElementById('nameDatePreset');
+  if (nameDatePreset) {
+    nameDatePreset.addEventListener('click', function () {
+      textPosition.value = 'bottom-center';
+      if (addBgBar) addBgBar.checked = true;
+      if (!dateInput.value) dateInput.value = new Date().toISOString().split('T')[0];
+      draw();
+      nameInput.focus();
+    });
+  }
+
+  downloadBtn.addEventListener('click', function () {
+    if (!loaded) return;
+    var a = document.createElement('a');
+    a.download = 'photo_with_text.jpg';
+    a.href = canvas.toDataURL('image/jpeg', 0.95);
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  });
+
+  resetBtn.addEventListener('click', function () {
+    fileInput.value = '';
+    nameInput.value = '';
+    customText.value = '';
+    dateInput.value = '';
+    loaded = false;
+    cropRatio = null;
+    document.querySelectorAll('.preset-btn').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.crop === 'none');
+    });
+    workspace.style.display = 'none';
+    dropzone.style.display = '';
+  });
+});

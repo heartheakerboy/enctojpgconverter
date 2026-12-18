@@ -2,6 +2,17 @@
 <html lang="de">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -50,7 +61,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -72,28 +83,40 @@
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Wie groß ist die Druckgröße (Breite und Höhe) einer Aadhar-Karte?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Die Standard-Druckgröße für eine Aadhar-Karte (oder im Smartcard-Format) beträgt 8,5 cm Breite und 5,5 cm Höhe (oder 3,375 x 2,125 Zoll). Unser Tool skaliert Ihre Bilder automatisch auf genau diese Maße auf der A4-Seite."
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist dieses Tool sicher für meine Aadhar-Karte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Dieses Tool ist zu 100 % clientseitig. Das Zusammenführen der Bilder geschieht auf Ihrem eigenen Smartphone oder PC. Ihre Ausweisfotos werden niemals über das Internet übertragen oder in einem Cloud-Speicher gespeichert."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie groß ist die Aadhar-Karte Vorder- und Rückseite im A4-Format in cm?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das A4-Blatt selbst ist 21 cm × 29,7 cm groß. Die darauf gedruckte Aadhar-Karte sollte für jede Seite genau 8,5 cm × 5,5 cm messen. Unser Tool setzt diese Maße durch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich ein PDF mit Vorder- und Rückseite der Aadhar-Karte im A4-Format herunterladen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Sobald Sie auf “Erstellen” klicken, können Sie das A4-Blatt als JPG-Bild oder als PDF-Dokument herunterladen. PDF wird dringend empfohlen, um die Druckskalierung zu erhalten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum ist meine gedruckte Aadhar-Karte zu groß?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wenn Sie ein Bild direkt in Word einfügen, wird es oft gestreckt, um die Ränder auszufüllen. Wenn Sie unser Tool nutzen, um die Karte zuerst perfekt in eine A4-Fläche zu platzieren, respektiert Ihr Drucker die Größe von 8,5×5,5 cm."
+          }
         }
-      }, {
-        "@type": "Question",
-        "name": "Wie erstelle ich Vorder- und Rückseite der Aadhar-Karte online im A4-Format?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Laden Sie das Bild der Vorderseite hoch, dann das Bild der Rückseite. Das Tool platziert sie automatisch nebeneinander oder untereinander auf einer digitalen A4-Fläche. Sie können sie dann als druckfertiges JPG im A4-Format herunterladen."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Ist meine Aadhar-Karte sicher?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ja. Dieses Tool ist zu 100 % clientseitig. Die Bildverarbeitung erfolgt vollständig in Ihrem Webbrowser auf Ihrem eigenen Gerät. Ihre hochsensiblen Aadhar-Karten-Bilder werden niemals auf einen Server oder in einen Cloud-Speicher hochgeladen."
-        }
-      }]
+      ]
     }
     </script>
     
@@ -166,7 +189,7 @@
                         <circle cx="20" cy="20" r="3" fill="white" />
                         <defs><linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#6366F1" /><stop offset="1" stop-color="#A855F7" /></linearGradient></defs>
                     </svg>
-                    <span>ENC Converter Tools</span>
+                    <span>ENC to JPG Converter</span>
                 </a>
                 <input type="checkbox" id="navToggle" class="nav-toggle-input"><label for="navToggle" class="nav-toggle" aria-label="Menü">&#9776;</label>
                 <nav class="nav">
@@ -338,35 +361,36 @@
                             <circle cx="20" cy="20" r="3" fill="white" />
                             <defs><linearGradient id="logo-gradient-footer" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#6366F1" /><stop offset="1" stop-color="#A855F7" /></linearGradient></defs>
                         </svg>
-                        <span>ENC Converter Tools</span>
+                        <span>ENC to JPG Converter</span>
                     </a>
                     <p>Ihre Privatsphäre zählt. Wandeln Sie Dateien um, entschlüsseln und optimieren Sie sie sicher – ohne dass Ihre Daten jemals hochgeladen werden.</p>
                 </div>
                 <div class="footer-section">
                     <h4>Wichtige Links</h4>
                     <ul>
-                        <li><a href="#article">Druckanleitung</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                    </ul>
+<li><a href="#article">Druckanleitung</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
                 </div>
                 <div class="footer-section">
                     <h4>Rechtliches</h4>
                     <ul>
-                        <li><a href="/de/ueber-uns.html">Über uns</a></li>
-                        <li><a href="/de/haftungsausschluss.html">Haftungsausschluss</a></li>
-                        <li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
-                        <li><a href="/de/agb.html">Nutzungsbedingungen</a></li>
-                        <li><a href="/de/kontakt.html">Kontakt</a></li>
-                    </ul>
+<li><a href="/de/ueber-uns">Über uns</a></li>
+<li><a href="/de/haftungsausschluss">Haftungsausschluss</a></li>
+<li><a href="/de/datenschutz">Datenschutzerklärung</a></li>
+<li><a href="/de/agb">Nutzungsbedingungen</a></li>
+<li><a href="/de/kontakt">Kontakt</a></li>
+</ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC Converter Tools. Alle Rechte vorbehalten.</p>
+                <p>&copy; 2026 ENC to JPG Converter. Alle Rechte vorbehalten.</p>
             </div>
         </div>
     </footer>
 
-    <script src="/de/aadhar-karte-a4/builder.js?v=7"></script>
+    <script src="/de/aadhar-karte-a4/builder.js?v=8"></script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>

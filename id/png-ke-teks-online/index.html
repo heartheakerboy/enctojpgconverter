@@ -2,6 +2,17 @@
 <html lang="id">
 
 <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'wait_for_update': 500
+});
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFPKDG5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -17,28 +28,24 @@
     <link rel="alternate" hreflang="de" href="https://enctojpgconverter.com/de/png-in-text-umwandeln/">
     <link rel="alternate" hreflang="x-default" href="https://enctojpgconverter.com/png-to-text-converter-online/">
     <!-- Primary Meta Tags -->
-    <title>Pengubah PNG ke Teks Online – Ekstrak Teks dari Gambar Gratis</title>
-    <meta name="title" content="Pengubah PNG ke Teks Online – Ekstrak Teks dari Gambar Gratis">
-    <meta name="description"
-        content="Ekstrak teks dari gambar PNG, JPG, dan WEBP secara instan menggunakan tool OCR gratis, aman, dan sisi klien kami. Salin ke clipboard atau unduh sebagai Word secara instan.">
-    <meta name="keywords"
-        content="gambar ke teks, pengubah gambar ke teks online gratis, ekstrak teks dari gambar online, gambar ke teks word, pengubah gambar ke teks google, salin teks dari gambar, gambar ke teks gratis tanpa batas, cara menyalin teks dari gambar iphone, pengubah png ke teks online">
+    <title>Gambar ke Teks (OCR) Online – Ekstrak Teks dari PNG/JPG</title>
+    <meta name="title" content="Gambar ke Teks (OCR) Online – Ekstrak Teks dari PNG/JPG">
+    <meta name="description" content="Ekstrak teks dari gambar PNG, JPG, atau WebP dengan OCR Tesseract di browser, termasuk Bahasa Indonesia. Tanpa upload.">
+    <meta name="keywords" content="gambar ke teks, ocr online, png ke teks, ekstrak teks gambar">
     <meta name="author" content="ENC Converter Tool">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="id_ID">
     <meta property="og:url" content="https://enctojpgconverter.com/id/png-ke-teks-online/">
-    <meta property="og:title" content="Pengubah PNG ke Teks Online – Ekstrak Teks dari Gambar Gratis">
-    <meta property="og:description"
-        content="Ekstrak teks dari gambar PNG, JPG, dan WEBP secara instan menggunakan tool OCR gratis, aman, dan sisi klien kami. Tanpa perlu upload.">
+    <meta property="og:title" content="Gambar ke Teks (OCR) Online – Ekstrak Teks dari PNG/JPG">
+    <meta property="og:description" content="Ekstrak teks dari gambar PNG, JPG, atau WebP dengan OCR Tesseract di browser, termasuk Bahasa Indonesia. Tanpa upload.">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://enctojpgconverter.com/id/png-ke-teks-online/">
-    <meta property="twitter:title" content="Pengubah PNG ke Teks Online – Ekstrak Teks dari Gambar Gratis">
-    <meta property="twitter:description"
-        content="Ekstrak teks dari gambar PNG, JPG, dan WEBP secara instan menggunakan tool OCR gratis, aman, dan sisi klien kami. Tanpa perlu upload.">
+    <meta property="twitter:title" content="Gambar ke Teks (OCR) Online – Ekstrak Teks dari PNG/JPG">
+    <meta property="twitter:description" content="Ekstrak teks dari gambar PNG, JPG, atau WebP dengan OCR Tesseract di browser, termasuk Bahasa Indonesia. Tanpa upload.">
     <meta property="og:image" content="https://enctojpgconverter.com/assets/gds-guide-og.webp">
     <meta property="og:image:width" content="640">
     <meta property="og:image:height" content="640">
@@ -50,7 +57,7 @@
     <!-- Fonts -->
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="/styles.css?v=7">
+    <link rel="stylesheet" href="/styles.css?v=8">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -65,36 +72,48 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Tool OCR gratis, aman, dan sisi klien. Ekstrak teks dari gambar PNG, JPG, dan WEBP secara instan tanpa upload apa pun."
+      "description": "Tool OCR gratis di browser. Ekstrak teks dari gambar PNG, JPG, dan WebP tanpa upload."
     }
     </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Bisakah saya mengekstrak teks dari gambar online secara gratis?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ya. Tool OCR sisi klien kami memungkinkan Anda mengunggah PNG atau JPG apa pun dan langsung mengekstrak teksnya sepenuhnya gratis, tanpa biaya langganan tersembunyi."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Apakah aman mengunggah dokumen rahasia untuk OCR?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ya, jika Anda menggunakan tool sisi klien seperti milik kami. Pemrosesan OCR berlangsung sepenuhnya di memori lokal browser Anda. Gambar Anda tidak pernah diunggah ke server kami."
-        }
-      }, {
-        "@type": "Question",
-        "name": "Bagaimana cara menyalin teks dari gambar di iPhone?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Gunakan fitur Live Text bawaan di aplikasi Foto iOS 15+, atau buka Safari, kunjungi tool web gratis kami, dan unggah foto langsung dari rol kamera Anda untuk hasil yang lebih akurat."
-        }
-      }]
-    }
+      "mainEntity": [
+            {
+                  "@type": "Question",
+                  "name": "Bahasa apa saja yang didukung?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bahasa Indonesia, Inggris, Hindi, Spanyol, Prancis, Jerman, Tionghoa sederhana, Jepang, Korea, Arab, dan Portugis. Pilih bahasa yang sesuai dengan teksnya."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Bisakah OCR membaca tulisan tangan?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Umumnya tidak dengan andal. Tool ini dirancang untuk teks cetak yang jelas; tulisan tangan sering salah dikenali."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Mengapa hasil teks berantakan?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Gambar mungkin buram, miring, beresolusi rendah, atau berkolom kompleks. Coba gambar yang lebih tajam dan lurus, atau potong menjadi bagian yang lebih kecil."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "Apakah gambar saya diunggah?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tidak. OCR berjalan di browser Anda. Mesin OCR dan data bahasa diunduh ke browser, tetapi gambar Anda tidak dikirim ke server kami."
+                  }
+            }
+      ]
+}
     </script>
 </head>
 
@@ -141,9 +160,9 @@
                     Segera <strong>ekstrak teks dari gambar</strong> online secara gratis. Salin teks dari PNG, JPG, atau tangkapan layar — 100% sisi klien, tanpa upload.
                 </p>
                 <div class="hero-badges">
-                    <span class="badge">🛡️ 100% Aman Tanpa Upload</span>
+                    <span class="badge">🛡️ Tanpa Upload</span>
                     <span class="badge">✨ Didukung Tesseract OCR</span>
-                    <span class="badge">⚡ Penggunaan Gratis Tanpa Batas</span>
+                    <span class="badge">⚡ Gratis di Browser</span>
                 </div>
             </div>
         </div>
@@ -160,7 +179,8 @@
                     <div style="margin-bottom: 10px;">
                         <label style="display:block; margin-bottom: 8px; font-weight: 500;">Bahasa Teks:</label>
                         <select id="langSelect" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; background: var(--bg-primary);">
-                            <option value="eng" selected>English</option>
+                            <option value="ind" selected>Bahasa Indonesia</option>
+                            <option value="eng">English</option>
                             <option value="hin">Hindi</option>
                             <option value="spa">Spanish</option>
                             <option value="fra">French</option>
@@ -244,122 +264,24 @@
             <div class="about-content">
                 <div class="about-card" style="padding: 40px; margin-bottom: 40px; text-align: left;">
 
-                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Pengubah PNG ke Teks Online – Ekstrak Teks dari Gambar Gratis</h2>
-                    <p>Untuk mengubah gambar menjadi teks secara instan, cukup unggah foto Anda ke tool OCR (Optical Character Recognition) online gratis kami. Dalam waktu kurang dari satu detik, perangkat lunak akan memindai piksel, mengenali karakter, dan memungkinkan Anda menyalin teks yang diekstrak langsung ke clipboard atau mengunduhnya sebagai file teks—semuanya tanpa menginstal aplikasi apa pun atau mengunggah dokumen pribadi Anda ke server jarak jauh.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Apa Itu Pengubah Gambar ke Teks dan Mengapa Anda Membutuhkannya?</h2>
-                    <p><strong>Pengubah gambar ke teks online gratis</strong> adalah tool khusus yang menggunakan teknologi OCR untuk melihat gambar berisi teks (seperti foto buku, struk hasil pindaian, atau tangkapan layar email) dan menerjemahkan piksel visual tersebut menjadi karakter teks digital yang sebenarnya dan dapat diedit.</p>
-                    <p>Anda mungkin memerlukan tool ini untuk:</p>
-                    <ul>
-                        <li><strong>Mendigitalkan Catatan:</strong> Mengubah foto papan tulis atau catatan tulisan tangan menjadi file teks yang dapat Anda cari dan edit.</li>
-                        <li><strong>Entri Data:</strong> Mengekstrak nomor seri, alamat, atau data faktur dengan cepat dari PDF atau PNG hasil pindaian tanpa mengetik manual.</li>
-                        <li><strong>Menerjemahkan Papan Tanda:</strong> Memotret menu berbahasa asing dan mengekstrak teksnya untuk ditempel ke Google Translate.</li>
-                    </ul>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Cara Mengubah PNG ke Teks Online (Langkah demi Langkah)</h2>
-                    <ul>
-                        <li><strong>Langkah 1: Unggah Gambar Anda</strong> — Klik area upload atau seret dan letakkan gambar PNG, JPG, atau WEBP Anda.</li>
-                        <li><strong>Langkah 2: Pilih Bahasa</strong> — Jika dokumen Anda berisi teks dalam bahasa selain Inggris, pilih bahasa yang sesuai dari menu dropdown.</li>
-                        <li><strong>Langkah 3: Ekstrak Teks</strong> — Klik tombol "Ekstrak Teks". Mesin OCR Tesseract.js sisi klien akan memindai dokumen baris demi baris.</li>
-                        <li><strong>Langkah 4: Salin atau Unduh</strong> — Klik "Salin ke Clipboard" atau "Unduh sebagai TXT" untuk menyimpan teks yang diekstrak.</li>
-                    </ul>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Cara Menyalin Teks dari Gambar di iPhone dan Android</h2>
-                    <h3 style="font-size: 1.4rem; margin-top: 20px; margin-bottom: 10px;">iPhone (Fitur Live Text)</h3>
-                    <p>Jika Anda memiliki iPhone dengan iOS 15 atau lebih baru, Anda dapat menggunakan fitur "Live Text" bawaan di aplikasi Foto untuk mengetuk dan menahan teks di dalam gambar. Namun, Live Text kesulitan dengan format yang kompleks, spreadsheet, atau gambar beresolusi sangat rendah. Jika gagal, mengunggah foto ke tool web gratis kami memberikan mesin OCR yang jauh lebih andal.</p>
-
-                    <h3 style="font-size: 1.4rem; margin-top: 20px; margin-bottom: 10px;">Perangkat Android</h3>
-                    <p>Buka Google Photos, pilih gambar berisi teks, ketuk tombol "Lens", lalu ketuk "Text" dan "Select All". Perlu diingat: ini mengunggah foto pribadi Anda ke server cloud Google. Menggunakan tool <strong>gambar ke teks gratis tanpa batas</strong> sisi klien kami memastikan data Anda tetap berada di perangkat lokal Anda.</p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Keamanan Sisi Klien: Apakah Mengubah File Gambar Anda Aman?</h2>
-                    <blockquote style="border-left: 4px solid var(--accent-primary); padding-left: 20px; font-style: italic; background: var(--bg-secondary); padding: 15px;">
-                        <strong>Peringatan Privasi:</strong> Jangan pernah mengunggah gambar SPT pajak, paspor, atau kontrak hukum Anda ke server OCR online acak yang tidak terverifikasi. Anda tidak tahu siapa yang menyimpan salinan gambar tersebut.
-                    </blockquote>
-                    <p>Tool kami pada dasarnya berbeda. Tool ini memanfaatkan <strong>WebAssembly dan JavaScript Sisi Klien (Tesseract.js)</strong> untuk mengunduh mesin OCR langsung ke memori lokal browser Anda. Saat Anda mengunggah PNG, pengenalan teks berlangsung secara lokal di CPU komputer Anda. <strong>Gambar pribadi Anda tidak pernah diunggah ke server kami.</strong></p>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Perbandingan Format: PNG vs JPG vs WEBP untuk OCR</h2>
-                    <div style="overflow-x: auto;">
-                        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
-                            <thead>
-                                <tr style="background: var(--bg-secondary); text-align: left;">
-                                    <th style="padding: 12px; border: 1px solid var(--border-color);">Fitur</th>
-                                    <th style="padding: 12px; border: 1px solid var(--border-color);">PNG (Terbaik)</th>
-                                    <th style="padding: 12px; border: 1px solid var(--border-color);">JPG</th>
-                                    <th style="padding: 12px; border: 1px solid var(--border-color);">WEBP</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);"><strong>Kompresi</strong></td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Lossless (Tepi tajam)</td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Lossy (Artefak di sekitar teks)</td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Lossy atau Lossless</td>
-                                </tr>
-                                <tr>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);"><strong>Akurasi OCR</strong></td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Sangat Tinggi (99%+)</td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Tinggi, tetapi bisa kesulitan dengan font kecil</td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Tinggi</td>
-                                </tr>
-                                <tr>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);"><strong>Paling Cocok Untuk</strong></td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Tangkapan layar, dokumen hasil pindaian</td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Foto papan tanda atau buku</td>
-                                    <td style="padding: 12px; border: 1px solid var(--border-color);">Grafik web</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <h2 style="font-size: 1.8rem; margin-top: 40px; margin-bottom: 20px;">Mengatasi Error OCR Umum</h2>
-                    <h3 style="font-size: 1.4rem; margin-top: 20px; margin-bottom: 10px;">"Teks yang diekstrak berantakan atau tidak masuk akal."</h3>
-                    <p>Resolusi gambar kemungkinan terlalu rendah, atau teksnya terlalu buram. OCR membutuhkan tepi yang tajam dan kontras tinggi. Coba pertajam gambar atau tingkatkan kontrasnya sebelum mengunggah.</p>
-                    <h3 style="font-size: 1.4rem; margin-top: 20px; margin-bottom: 10px;">"Spasi atau jeda baris hilang."</h3>
-                    <p>Teks dalam gambar mungkin diformat dalam kolom yang kompleks (seperti koran). Potong gambar menjadi bagian-bagian satu kolom yang lebih kecil sebelum diproses.</p>
-                    <h3 style="font-size: 1.4rem; margin-top: 20px; margin-bottom: 10px;">Error "Tidak Ada Teks Ditemukan".</h3>
-                    <p>Warna teks mungkin terlalu mirip dengan latar belakang. Pastikan kontrasnya tinggi. Ubah gambar menjadi hitam putih murni sebelum mengunggah jika perlu.</p>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Mengekstrak teks dari gambar dengan OCR</h2>
+                    <p>Tool ini membaca teks pada gambar PNG, JPG, atau WebP menggunakan mesin OCR Tesseract yang berjalan di browser Anda. Pilih bahasa teksnya — Bahasa Indonesia tersedia — lalu salin hasil ekstraksi atau unduh sebagai file .txt. Gambar tidak diunggah ke server kami, tetapi mesin OCR dan data bahasa diunduh ke browser saat pertama kali dipakai.</p>
+                    <ol><li>Pilih bahasa yang sesuai dengan teks pada gambar.</li><li>Pilih gambar yang tajam dan berkontras tinggi.</li><li>Klik ekstrak, lalu periksa dan perbaiki hasilnya sebelum digunakan.</li></ol>
+                    <p>OCR paling akurat pada teks cetak yang lurus dan jelas. Tulisan tangan, teks kecil, foto miring, dan tata letak kolom kompleks sering menghasilkan kesalahan, dan spasi serta jeda baris dapat berubah. Angka penting seperti nomor rekening atau nomor identitas harus selalu diperiksa terhadap gambar aslinya.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FAQ Section -->
     <section class="faq" id="faq">
         <div class="container">
             <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
             <div class="faq-grid">
-                <div class="faq-item">
-                    <h3>Bisakah saya mengekstrak teks dari gambar online secara gratis?</h3>
-                    <p>Ya. Tool OCR sisi klien kami memungkinkan Anda mengunggah PNG atau JPG apa pun dan langsung mengekstrak teksnya sepenuhnya gratis, tanpa biaya langganan tersembunyi.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah ada batas jumlah gambar yang dapat saya ubah?</h3>
-                    <p>Tidak. Karena pemrosesan berlangsung secara lokal di CPU perangkat Anda, tool gambar ke teks gratis tanpa batas kami tidak membatasi penggunaan Anda atau membatasi Anda dengan batas server harian.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Bagaimana cara menyalin teks dari gambar di iPhone?</h3>
-                    <p>Anda dapat menggunakan fitur "Live Text" bawaan di aplikasi Foto iOS, atau cukup buka Safari, kunjungi tool web gratis kami, dan unggah foto langsung dari rol kamera Anda.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah aman mengunggah dokumen rahasia untuk OCR?</h3>
-                    <p>Aman jika Anda menggunakan tool sisi klien seperti milik kami. Pemrosesan OCR berlangsung sepenuhnya di memori lokal browser Anda. Gambar Anda tidak pernah diunggah ke server kami.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Bisakah tool ini mengenali tulisan tangan?</h3>
-                    <p>Mesin OCR kami dioptimalkan untuk teks cetak. Mesin ini dapat mengenali tulisan tangan blok yang rapi, tetapi kesulitan dengan tulisan kursif atau catatan yang berantakan.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah format gambar berpengaruh pada ekstraksi teks?</h3>
-                    <p>Ya. PNG adalah format terbaik karena lossless dan mempertahankan tepi teks yang tajam. JPG menerapkan kompresi yang dapat mengaburkan tepi huruf, sehingga sedikit mengurangi akurasi OCR.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Bisakah saya menerjemahkan teks yang diekstrak?</h3>
-                    <p>Meskipun tool kami berfokus murni pada ekstraksi, setelah Anda mengklik "Salin ke Clipboard", Anda dapat langsung menempel teks ke Google Translate atau perangkat lunak terjemahan lainnya.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah tool ini berfungsi di Mac dan Windows?</h3>
-                    <p>Ya. Karena ini adalah aplikasi web yang dibangun dengan HTML5 dan JavaScript, tool ini berjalan dengan sempurna di sistem operasi apa pun, termasuk Windows, macOS, Linux, iOS, dan Android.</p>
-                </div>
+                <div class="faq-item"><h3>Bahasa apa saja yang didukung?</h3><p>Bahasa Indonesia, Inggris, Hindi, Spanyol, Prancis, Jerman, Tionghoa sederhana, Jepang, Korea, Arab, dan Portugis. Pilih bahasa yang sesuai dengan teksnya.</p></div>
+                <div class="faq-item"><h3>Bisakah OCR membaca tulisan tangan?</h3><p>Umumnya tidak dengan andal. Tool ini dirancang untuk teks cetak yang jelas; tulisan tangan sering salah dikenali.</p></div>
+                <div class="faq-item"><h3>Mengapa hasil teks berantakan?</h3><p>Gambar mungkin buram, miring, beresolusi rendah, atau berkolom kompleks. Coba gambar yang lebih tajam dan lurus, atau potong menjadi bagian yang lebih kecil.</p></div>
+                <div class="faq-item"><h3>Apakah gambar saya diunggah?</h3><p>Tidak. OCR berjalan di browser Anda. Mesin OCR dan data bahasa diunduh ke browser, tetapi gambar Anda tidak dikirim ke server kami.</p></div>
+
             </div>
         </div>
     </section>
@@ -397,23 +319,24 @@
                 <div class="footer-section">
                     <h4>Hukum</h4>
                     <ul>
-                        <li><a href="/id/tentang-kami.html">Tentang Kami</a></li>
-                        <li><a href="/id/penafian.html">Penafian</a></li>
-                        <li><a href="/id/kebijakan-privasi.html">Kebijakan Privasi</a></li>
-                        <li><a href="/id/syarat-dan-ketentuan.html">Syarat Layanan</a></li>
-                        <li><a href="/id/hubungi-kami.html">Hubungi Kami</a></li>
+                        <li><a href="/id/tentang-kami">Tentang Kami</a></li>
+                        <li><a href="/id/penafian">Penafian</a></li>
+                        <li><a href="/id/kebijakan-privasi">Kebijakan Privasi</a></li>
+                        <li><a href="/id/syarat-dan-ketentuan">Syarat Layanan</a></li>
+                        <li><a href="/id/hubungi-kami">Hubungi Kami</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ENC Converter Tools. Hak cipta dilindungi.</p>
+                <p>&copy; 2026 Ashok Gupta — ENC to JPG Converter. Hak cipta dilindungi.</p>
             </div>
         </div>
     </footer>
 
     <!-- Tesseract.js OCR Library (Client-Side) -->
     <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
-    <script src="/id/png-ke-teks-online/ocr.js?v=7"></script>
+    <script src="/id/png-ke-teks-online/ocr.js?v=8"></script>
+<script src="/consent.js?v=8" defer></script>
 </body>
 
 </html>
